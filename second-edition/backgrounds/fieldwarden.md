@@ -5,42 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Fieldwarden
+# Полевой Страж
 
-> Protectors of the harvest, defense against pests, thieves, and beasts. A position of great honor, while it lasts: many guardians do not live out their natural lives. Roll a second time on the **Bonds** table. 
+> Защитники урожая, оберегающие его от вредителей, воров и зверей. Почетная должность, но недолговечная: многие стражи не доживают до старости. Бросьте кубик еще раз на таблице **Связей**.
 
-## Names
+## Имена
 
-Seed, Thresh, Dibber, Sow, Stalk, Harrow, Cobb, Flax, Briar, Rye 
+Семя, Молотилка, Засев, Посев, Стебель, Борона, Початок, Лён, Тёрн, Рожь
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Brigandine (1 Armor, _bulky_)
-- Sling (d6)
-- Hand Axe (d6)
-- Repellent (pick the type, 3 uses)
- 
-## What got the better of you? Roll 1d6:
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Бригандина (1 броня, _громоздкая_)
+- Праща (d6)
+- Ручной топор (d6)
+- Репеллент (выберите тип, 3 использования)
 
-|       |                                                                         |
-| ----- | --------------------------------------------------------------- |
-| **1** | A voracious swarm of pests that swallowed crops and animals alike. With nothing to defend, you left. Take **Gale Seed Extract** (3 uses).  Ingesting it lets you sprint with a speed four times your regular rate. Afterward you add two **Fatigue**.        |
-| **2** | A crop spirit, angered by a poor tithing. The fires consumed nearly everything, and afterward you were able to gather a pouch of **Fireseeds** (d8, _blast_, 4 uses).        |
-| **3** | An antlered, toothy demon that nearly ended you. Take a blood-stained **Bone Knife** (d6). On **Critical Damage**, its next attack becomes _enhanced_ from contact with blood. |
-| **4** | _The Withering_, a type of stem rot from the **Roots**. Take a **Diseased Crop** (6 uses) that quickly decays any plant it touches.                        |
-| **5** | Wolves, or so you thought. You are now a **Werewolf** [8 HP, 15 STR, 14 DEX, claws (d6+d6), bite (d8)]. Your WIL remains the same. You can _turn_ at will (once per day) but must make a WIL save to revert. Anyone left alive from your attacks must make a WIL save to avoid infection. |
-| **6** | Crop thieves. Not all of them survived, but you were outnumbered. Start with +d4 HP and a **Cusped Falchion** (d8).  |
+## Что одолело вас? Бросьте 1d6:
 
-## What tool saved your life? Roll 1d6:
+|       |                                                                                                                                                                                                                                                                                                                              |
+|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | Жадный рой вредителей, пожравший урожай и животных. Защищать было нечего, и вы ушли. Возьмите **Экстракт семян бури** (3 использования). При проглатывании позволяет бежать в четыре раза быстрее обычного. После этого добавьте две **Усталости**.                                                                          |
+| **2** | Дух урожая, разгневанный скудной данью. Пожары уничтожили почти всё, но вы собрали мешочек **Огненных семян** (d8, _взрыв_, 4 использования).                                                                                                                                                                                |
+| **3** | Рогатый, зубастый демон, едва не прикончивший вас. Возьмите окровавленный **Костяной нож** (d6). При **Критическом уроне** его следующая атака становится _усиленной_ от контакта с кровью.                                                                                                                                  |
+| **4** | _Увядание_, вид стеблевой гнили из **Корней**. Возьмите **Зараженный урожай** (6 использований), который быстро разлагает любое растение при контакте.                                                                                                                                                                       |
+| **5** | Волки, как вы думали. Теперь вы **Оборотень** [8 ОЗ, 15 СИЛ, 14 ЛОВ, когти (d6+d6), укус (d8)]. ВОЛ остается прежней. Вы можете _превращаться_ по желанию (раз в день), но должны пройти проверку ВОЛ, чтобы вернуться в человеческий облик. Выжившие после ваших атак должны пройти проверку ВОЛ, чтобы избежать заражения. |
+| **6** | Воры урожая. Не все из них выжили, но вас было меньше. Начните с +d4 ОЗ и **Серповидным фалчионом** (d8).                                                                                                                                                                                                                    |
 
-|       |                    |                                                                                                                                               |
-| ----- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **Bloodvine Whip** | d8 damage. On **Critical Damage**, it drains the target's blood, granting the weapon's next attack the _blast_ quality             |
-| **2** | **Clatter Keeper** | A hand-cranked device that emits a loud noise, frightening away most creatures.                                                               |
-| **3** | **Sun Stick**      | Provides ample warmth and light for up to one hour. **Recharge**: Leave in heavy sunlight for a full day. 1 use. |
-| **4** | **Root Tether**    | When thrown, binds a creature as large as a wolf to the soil for a short time.                                                                        |
-| **5** | **Greenwhistle**   | A small flute that calms plants, making passage through areas heavy with plant life a bit easier.                                                   |
-| **6** | **Everbloom Band** | A circlet adorned with flowers that never wilt. On **Critical Damage**, the flowers dissolve into dust, but you act as if your save succeeded (STR loss still occurs). |
+## Какой инструмент спас вам жизнь? Бросьте 1d6:
+
+|       |                            |                                                                                                                                                                |
+|-------|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Кнут кровяной лозы**     | d8 урона. При **Критическом уроне** он высасывает кровь цели, добавляя следующей атаке свойство _взрыв_.                                                       |
+| **2** | **Шумелка**                | Ручное устройство, издающее громкий звук, отпугивающий большинство существ.                                                                                    |
+| **3** | **Солнечная палочка**      | Обеспечивает тепло и свет до одного часа. **Перезарядка**: Оставьте на ярком солнце на целый день. 1 использование.                                            |
+| **4** | **Корневой трос**          | При броске связывает существо размером до волка с почвой на короткое время.                                                                                    |
+| **5** | **Зеленый свисток**        | Маленькая флейта, успокаивающая растения, облегчая проход через густую растительность.                                                                         |
+| **6** | **Вечный цветочный венец** | Венец с неувядающими цветами. При **Критическом уроне** цветы рассыпаются в пыль, но вы действуете, как будто прошли проверку (потеря СИЛ все еще происходит). |

@@ -1,38 +1,38 @@
 ---
 layout: default
-title: Vald
-parent: Player's Guide
-grand_parent: Second Edition
+title: Вальд
+parent: Руководство игрока
+grand_parent: Второе издание
 ---
 
-# Vald
+# Вальд
 
-## Introduction
+## Введение
 
-The implied setting of Cairn is called **Vald**, encompassing all developed or settled lands, cities, towns, forests, etc. The specific ruler is irrelevant, as most adventures will take place in smaller towns and villages, the forest, and the margins of the realm. Most inhabitants (regardless of region) refer to the local centers of power as the _Cities_, occasionally as a pejorative. 
+Подразумеваемая игровая вселенная Cairn называется **Вальд** и охватывает все освоенные или заселенные земли, города, деревни, леса и т.д. Конкретный правитель не имеет значения, поскольку большинство приключений происходят в небольших городах и деревнях, в лесу и на окраинах королевства. Большинство жителей (независимо от региона) называют местные центры власти _Городами_, иногда используя это слово в пренебрежительном смысле.
 
-Towns and villages are built near water and lumber sources, within a day's walk of each other. Larger villages may rely on nearby farms and hunters. Settlements are often organized around specific industries like lumber, brewing, fishing, or mining, with a Fieldwarden or Beast Handler protecting their most valued assets. 
+Города и деревни строятся рядом с источниками воды и древесины, в пределах одного дня пути друг от друга. Более крупные деревни могут зависеть от близлежащих ферм и охотников. Поселения часто организованы вокруг определенных отраслей, таких как лесозаготовка, пивоварение, рыболовство или добыча полезных ископаемых, с Полевым Стражем или Укротителем Зверей, защищающих их наиболее ценные ресурсы.
 
-Established trails between larger towns are fairly common, while maintained roads are almost non-existent except to the distant cities. Itinerant merchants, Kettlewrights, and various peddlers pass through settlements on a semi-regular basis, sometimes hiring Outriders to protect and escort larger caravans, or Rill Runners to help ferry passengers in the Riverlands.
+Между крупными городами существуют налаженные тропы, тогда как ухоженные дороги практически отсутствуют, за исключением путей, ведущих к далеким городам. Странствующие торговцы, Котелыцики и различные коробейники регулярно проходят через поселения, иногда нанимая Наездников для защиты и сопровождения больших караванов или Речных Бегунов для перевозки пассажиров в Речных землях.
 
-Even the smallest village may play host to scholarly types from the cities: a Scrivener, Aurifex, or Greenwise with keen interest in nearby tombs, barrows, and Gates. Often a Bonekeeper or Fungal Forager will be hired for their expertise, while clever adventurers will ensure that a Barber-Surgeon is never far away, or a Cutpurse if there is unsavory business that needs tending to. Of course, Mountebanks and Jongleurs often accompany these sorts, riding their coattails in hopes that they too will benefit from the next major discovery.
+Даже самая маленькая деревня может принимать ученых из городов: Писца, Золотых Дел Мастера или Зеленого Мудреца, проявляющих живой интерес к близлежащим гробницам, курганам и Вратам. Часто нанимают Хранителя Костей или Грибного Сборщика за их экспертизу, тогда как умные авантюристы всегда держат под рукой Цирюльника-Хирурга или Карманника, если требуется заняться чем-то неблаговидным. Конечно, Шарлатаны и Жонглеры часто сопровождают таких людей, надеясь поживиться за их счет в ожидании следующего великого открытия.
 
-Those who enter the Wood hire a guide familiar with the territory, such as a Prowler or Fletchwind, while the truly determined traveler will seek the wisdom of a Half Witch or Foundling with some connection to its darker secrets. Closer to the border, the Marchguard work to keep the realm free of outside influence, while the Hexenbane seek to protect it from forces within.
+Те, кто отправляется в Лес, нанимают проводника, знакомого с территорией, например, Бродягу или Летящего Стрелка, а по-настоящему решительные путешественники ищут мудрости Полуведьмы или Найденыша, связанного с темными тайнами Леса. Ближе к границе Стражи Пограничья работают над тем, чтобы держать королевство свободным от внешнего влияния, в то время как Охотники на Ведьм стремятся защитить его от внутренних сил.
 
-## The Wood
+## Лес
 
-The **Wood** surrounds and divides the realm, representing not just one forest, but _all_ forests. Denizens of the Wood are fiercely independent, believing they are subject solely to its rules. Its various peoples, creatures, and unrelenting natural elements have kept the outside world at bay since time immemorial. 
+**Лес** окружает и разделяет королевство, представляя собой не просто один лес, а _все_ леса. Обитатели Леса крайне независимы и считают, что подчиняются исключительно его законам. Его различные народы, существа и неумолимые природные стихии с незапамятных времен держат внешний мир на расстоянии.
 
-At the core of each forest is a Heart Tree, the place where the forest is at its most powerful as well as its most dangerous. Each Heart Tree is born from a single Heartseed, acquired exclusively from a Heart Tree that is dying or dead. 
+В центре каждого леса находится Сердце Древа, место, где лес наиболее могущественен и одновременно наиболее опасен. Каждое Сердце Древа рождается из единственного Сердцевика, который можно добыть только из умирающего или мертвого Сердца Древа.
 
-The Wood is populated by creatures strange and wondrous, such as Goblins, Spirits, Treants, Trolls, Werewolves, Witches, and even talking plants and animals. Most are openly hostile to outsiders (particularly humans), but others will (on occasion) parley with those that have shown respect for the Wood. Of course, all demonstrate utter respect for the Fae (sometimes called the **Pale Folk**, or the **Neighbors**).
+Лес населен странными и удивительными существами, такими как Гоблины, Духи, Древени, Тролли, Оборотни, Ведьмы и даже говорящие растения и животные. Большинство из них открыто враждебны к чужакам (особенно к людям), но некоторые иногда соглашаются на переговоры с теми, кто проявил уважение к Лесу. Конечно, все они демонстрируют полное почтение к Фэям (иногда называемым **Бледный Народ** или **Соседи**).
 
-Of course, the Wood is not empty of people. Those who can survive (or even thrive) in such places learn to live according to the rules of the forest, for those who ignore or foolishly oppose these rules often meet grisly ends. 
+Лес, разумеется, не пустует без людей. Те, кто способен выживать (или даже процветать) в таких местах, учатся жить по законам леса, ибо те, кто игнорирует или безрассудно противостоит этим законам, часто встречают ужасный конец.
 
-## The Roots
+## Корни
 
-The **Roots** is a realm of mystery and horror underground, where vast caves loom as large as an emptied ocean, without even a hint of sunlight. The various creatures and wild animals that survive there have developed natural means to live in the utter darkness, adapting their eyesight to function in even the dimmest light or eschewing vision altogether.
+**Корни** — это подземное царство тайн и ужасов, где огромные пещеры простираются так же широко, как опустевший океан, без малейшего намека на солнечный свет. Различные существа и дикие животные, выживающие там, развили естественные способы существования в полной темноте, адаптировав свое зрение для работы даже при самом слабом свете или полностью отказавшись от зрения.
 
-Entrances to the Roots, known as Gates, are scattered across the lands and are usually hidden or protected by powerful forces. Once opened, Gates permit dangerous creatures to pass through, giving them free reign over the weak and vulnerable.
+Входы в Корни, известные как Врата, разбросаны по землям и обычно скрыты или защищены могущественными силами. После открытия Врата позволяют опасным существам проникать наружу, предоставляя им свободу действий над слабыми и уязвимыми.
 
-Only the brave and foolish enter the Roots, and most do not return. The few that do whisper of the indescribable horrors and evil intelligence guarding these lost treasures. Still, there will always be those who cannot resist the draw of forgotten Relics, profound wealth, or knowledge, for there are rumors that creatures far more interesting than wild beasts make their home in the depths below.
+Только храбрые и безрассудные входят в Корни, и большинство из них не возвращаются. Те немногие, что возвращаются, шепчутся о неописуемых ужасах и злобном разуме, охраняющем эти потерянные сокровища. Тем не менее, всегда найдутся те, кто не сможет устоять перед притягательностью забытых Реликвий, огромного богатства или знаний, ибо ходят слухи, что в глубинах обитают существа куда более интересные, чем дикие звери.

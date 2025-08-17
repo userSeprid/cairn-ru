@@ -1,36 +1,36 @@
 ---
 layout: default
-title: Creating Backgrounds
-parent: Warden's Guide
-grand_parent: Second Edition
+title: Создание предысторий
+parent: Руководство для Ведущего
+grand_parent: Второе издание
 ---
 
-# Creating Backgrounds
+# Создание предысторий
 
-## Introduction
+## Введение
 
-In Cairn, a PC's Background is the most important element of their character, representing their past as well as their present. Backgrounds can influence a character's knowledge, expertise, their connection with the setting, and much more. Backgrounds are also a filter for interpreting the results of a dice roll, or a reason to not roll at all. A Greenwise doesn't need to save DEX when cutting leaves from a poisonous plant, just as a Scrivener knows how to read the older form of a local tongue. Most importantly, Backgrounds tell a story through the character's starting gear and unique history, connecting the PC to a setting and its themes.
+В Cairn предыстория персонажа является наиболее важным элементом его характера, отражая как его прошлое, так и настоящее. Предыстории могут влиять на знания и навыки персонажа, его связь с игровым миром и многое другое. Предыстории также служат фильтром для интерпретации результатов бросков кубиков или поводом вообще не делать бросок. Зеленомудрому не нужно проходить спасбросок ЛОВ при срезании листьев с ядовитого растения, так же как Писец знает, как читать старые формы местного языка. Самое важное — предыстории рассказывают историю через начальное снаряжение персонажа и его уникальную историю, связывая персонажа с игровым миром и его темами.
 
-## Principles
+## Принципы
 
-- Players should be excited about rolling on the Background tables.
-- Backgrounds can be archetypal and familiar, but leave room for alternative interpretations!
-- Backgrounds should tell the player something about the implied setting.
-- Each table result should be unique, so that characters with the same Background are still distinct from one another.
+- Игроки должны быть воодушевлены бросками на таблицах предысторий.
+- Предыстории могут быть архетипичными и знакомыми, но должны оставлять пространство для альтернативных интерпретаций!
+- Предыстории должны сообщать игроку что-то о подразумеваемом игровом мире.
+- Каждый результат таблицы должен быть уникальным, чтобы персонажи с одинаковой предысторией всё равно отличались друг от друга.
 
-## Anatomy of a Background
+## Анатомия предыстории
 
-### Theme
+### Тема
 
-Prepare a list of common adjectives that describe your new Background. If designing a profession, ask yourself what would lead someone to take on such a career. If writing something more unique (such as the Half-Witch, for example), consider how such a person's strangeness would alienate them from others or bring them closer. And as you write the Background's starting gear and tables, keep in mind how the game world's implied setting, inspirational materials (books, film, etc.), and existing tropes might influence the results.
+Подготовьте список общих прилагательных, которые описывают новую предысторию. Если вы разрабатываете профессию, подумайте, что могло бы подтолкнуть человека к выбору такой карьеры. Если создаёте что-то более уникальное (например, Полуведьму), подумайте, как странность такого человека могла бы отталкивать окружающих или, наоборот, сближать с ними. И при написании начального снаряжения и таблиц предыстории учитывайте, как подразумеваемый игровой мир, вдохновляющие материалы (книги, фильмы и т.д.) и существующие тропы могут повлиять на результаты.
 
-### Starting Gear
+### Начальное снаряжение
 
-Characters in Cairn are largely defined by their inventory, so starting gear should be the first place to start painting a Background's unique canvas. Each Background has:
-- Gold, food, and some kind of light source. These should still be unique; a Background might start with unusual Rations, a candle helmet, and so on.
-- Up to four _unique_ items that reinforce the overarching theme. At least one of these items should be a weapon of some kind.
-- Starting items should occupy no more than seven slots in total, so as to not overburden a character's inventory.
+Персонажи в Cairn во многом определяются своим инвентарём, поэтому начальное снаряжение должно быть первым шагом в создании уникального образа предыстории. Каждая предыстория включает:
+- Золото, еду и какой-либо источник света. Они должны быть уникальными: предыстория может начинаться с необычных рационов, свечного шлема и так далее.
+- До четырёх _уникальных_ предметов, которые подкрепляют общую тему. По крайней мере один из этих предметов должен быть каким-либо оружием.
+- Начальные предметы должны занимать не более семи слотов в инвентаре, чтобы не перегружать персонажа.
 
-### Tables
+### Таблицы
 
-Tables are where a character's unique story really starts to come together. They also provide a level of diversity so that no two characters are alike. Each Background has a defining question, followed by six rows of answers. The first table question should be tailored around the character's distant or recent past and what experiences led to their present circumstances. The first table should offer the character a unique item, ability, or combination of the two. The second table question focuses on who the character is _today_, and the answers are typically related to a specific item or skill that broadly defines the character.
+Таблицы — это то, где уникальная история персонажа начинает обретать форму. Они также обеспечивают разнообразие, чтобы два персонажа не были похожи. Каждая предыстория имеет определяющий вопрос, за которым следуют шесть строк ответов. Первый вопрос таблицы должен быть связан с далёким или недавним прошлым персонажа и с тем, какие события привели к его текущим обстоятельствам. Первая таблица должна предлагать персонажу уникальный предмет, способность или их комбинацию. Второй вопрос таблицы сосредоточен на том, кем персонаж является _сегодня_, и ответы обычно связаны с конкретным предметом или навыком, который в общих чертах определяет персонажа.

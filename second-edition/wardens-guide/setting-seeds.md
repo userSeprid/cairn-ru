@@ -1,677 +1,677 @@
 ---
 layout: default
-title: Setting Seeds
-parent: Warden's Guide 
-grand_parent: Second Edition
+title: Семена мира
+parent: Руководство Хранителя
+grand_parent: Второе издание
 ---
 
-# Setting Seeds
+# Семена мира
 
-## Overview
+## Обзор
 
-The following procedure is designed to help create the _seed_ of a setting: the unique topography, natural features, people, and paths that an adventuring party may encounter as they travel throughout a region. We'll start by developing the people that live there, their ambitions and resources, and the factions that affect them. Then we'll generate the terrain of your region, followed by its various points of interest, landmarks, roads, trails, and so on. As with any other rule, if you don't like a table result, roll again or tweak as desired!
+Следующая процедура предназначена для создания *семени* мира: уникальной топографии, природных особенностей, народов и путей, с которыми может столкнуться группа искателей приключений, путешествуя по региону. Мы начнем с создания жителей региона, их амбиций и ресурсов, а также фракций, которые на них влияют. Затем мы сформируем местность региона, после чего определим его ключевые точки интереса, ориентиры, дороги, тропы и так далее. Как и в случае с любым другим правилом, если результат таблицы вам не нравится, бросьте кубик снова или измените результат по своему усмотрению!
 
-## Example
+## Пример
 
-Before you begin please check out this example (click on it):
+Перед началом ознакомьтесь с этим примером (нажмите на него):
 
-[![Click Me!](/img/2e/setting-seed-example.webp "Click to embiggen"){:height="60%" width="60%"}](/img/2e/setting-seed-example.webp)
+[![Нажми меня!](/img/2e/setting-seed-example.webp "Нажми, чтобы увеличить"){:height="60%" width="60%"}](/img/2e/setting-seed-example.webp)
 
-## The Realm
+## Королевство
 
-A **Realm** is a general term for a related collection of regions, potentially encompassing hundreds of places for the player characters to visit and interact with.
+**Королевство** — это общий термин для связанной совокупности регионов, потенциально включающей сотни мест, которые персонажи игроков могут посетить и с которыми могут взаимодействовать.
 
-### Materials Required
+### Необходимые материалы
 
-- A sheet of paper and a notebook. Letter/A4 is OK, but the larger the better. Going forward, we will refer to the sheet of paper as the **map**.
-- Pencils and erasers. Colored pencils if you want to make it pretty or want to indicate terrain with color.
-- At least one d6 and one d20, but 6d6 and 2d20 would be ideal.
+- Лист бумаги и блокнот. Формат Letter/A4 подойдет, но чем больше, тем лучше. Далее мы будем называть лист бумаги **картой**.
+- Карандаши и ластики. Цветные карандаши, если хотите сделать карту красивой или обозначить типы местности цветом.
+- Как минимум один кубик d6 и один d20, но идеально иметь 6d6 и 2d20.
 
-## Theme
+## Тема
 
-### People
+### Народ
 
-The most important aspect of a region is its _people_: their character, ambitions, and the resources that tie them to this land. Roll on the [Culture](#culture) and [Resources](#resources) tables, then note the results in your notebook.    
+Самый важный аспект региона — это его *жители*: их характер, амбиции и ресурсы, связывающие их с этой землей. Бросьте кубик на таблицах [Культура](#культура) и [Ресурсы](#ресурсы), затем запишите результаты в блокнот.
 
-#### Culture
+#### Культура
 
-Roll 1d20 for each column and combine the results.
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
-|         |               |                 |
-| ------- | ------------- | --------------- |
-| **d20** | **Character** | **Ambition**    |
-| **1**   | Altruistic    | Bounty          |
-| **2**   | Artistic      | Conquest        |
-| **3**   | Curious       | Control         |
-| **4**   | Devious       | Conversion      |
-| **5**   | Enlightened   | Division        |
-| **6**   | Hardy         | Dominance       |
-| **7**   | Harmonious    | Exploration     |
-| **8**   | Inventive     | Fealty          |
-| **9**   | Mercantile    | Independence    |
-| **10**  | Nomadic       | Knowledge       |
-| **11**  | Reclusive     | Natural Harmony |
-| **12**  | Religious     | Peace           |
-| **13**  | Resilient     | Power           |
-| **14**  | Scholarly     | Purity          |
-| **15**  | Stoic         | Recognition     |
-| **16**  | Struggling    | Return          |
-| **17**  | Traditional   | Security        |
-| **18**  | War-like      | Stability       |
-| **19**  | Wealthy       | Unification     |
-| **20**  | Xenophobic    | Wealth          |
-
-#### Resources
-
-Roll 1d20 for each column and combine the results.
-
-|         |               |               |
-| ------- | ------------- | ------------- |
-| **d20** | **Abundance** | **Scarcity**  |
-| **1**   | Food          | Food          |
-| **2**   | Fuel          | Fuel          |
-| **3**   | Gemstones     | Gemstones     |
-| **4**   | Herbs         | Herbs         |
-| **5**   | Horses        | Horses        |
-| **6**   | Knowledge     | Knowledge     |
-| **7**   | Land          | Land          |
-| **8**   | Livestock     | Livestock     |
-| **9**   | Medicine      | Medicine      |
-| **10**  | Ore           | Ore           |
-| **11**  | Skilled Labor | Skilled Labor |
-| **12**  | Spices        | Spices        |
-| **13**  | Stone         | Stone         |
-| **14**  | Textiles      | Textiles      |
-| **15**  | Tools         | Tools         |
-| **16**  | Trade Goods   | Trade Goods   |
-| **17**  | Vessels       | Vessels       |
-| **18**  | Water         | Water         |
-| **19**  | Weapons       | Weapons       |
-| **20**  | Wood          | Wood          |
-
-### Factions
-
-A region is typically dominated by one or more factions, each with their own unique **Advantages**, **Agenda**, and **Obstacles**. Each faction should also have one or more representatives, or **Agents**, tasked with helping complete their agenda. Smaller regions with fewer POIs should have 1-2 factions, while larger regions could have as many as 5-6 factions. 
-
-Agents are often in charge of completing one or more of the goals of the Agenda of a faction. Particularly large factions may have additional agents, each in charge of a distinct goal. Agents may have personal motivations that differ from the faction's main agenda, a fact that canny PCs can exploit for their own gain.
-
-#### Advantages
-
-Factions possess advantages that assist them in accomplishing their agenda. Advantages reflect a faction's influence, materials, wealth, and other unique features. Factions leverage their advantages as much as possible when trying to achieve their goals, and at the same time continually work to acquire _more_ advantages.
-
-#### Agendas
-
-Factions will work to complete their agendas independently, enlisting the help of PCs only when that would strengthen their agenda. Agendas are defined by a series of 3-5 goals that build toward a clear objective. Goals are _progressive_, building on the previous successes (or failures) of earlier goals. 
-
-Goals should focus on acquiring a distinct advantage in order to proceed to the next goal. At least one goal should deal with the faction's primary obstacle. This may be the first goal, or the last. All agendas have at least one obstacle that stands in the way of their completion. Additional obstacles can arise through faction Actions (see below) or through developments in the fiction. 
-
-Completing a faction's agendas should be a significant event, potentially changing the political or natural landscape of a region.
-
-> The region map should continually reflect the impact of factions as they work on completing their agendas and acquiring more advantages.
-
-#### Creating factions
-
-Roll one or more times on the [Faction Types](#faction-types), [Faction Traits](#faction-traits), [Faction Advantages](#faction-advantages) and [Faction Agendas](#faction-agendas) tables.
-
-#### Faction Types
-
-Roll 1d20 for each column and combine the results.
-
-|         |                 |             |
-| ------- | --------------- | ----------- |
-| **d20** | **Type**        | **Agent**   |
-| **1**   | Artisans        | Academic    |
-| **2**   | Commoners       | Assassin    |
-| **3**   | Criminals       | Blacksmith  |
-| **4**   | Cultists        | Farmer      |
-| **5**   | Exiles          | General     |
-| **6**   | Explorers       | Gravedigger |
-| **7**   | Industrialists  | Guard       |
-| **8**   | Merchants       | Healer      |
-| **9**   | Military        | Jailer      |
-| **10**  | Nobles          | Laborer     |
-| **11**  | Nomads          | Lord        |
-| **12**  | Pilgrims        | Merchant    |
-| **13**  | Protectors      | Monk        |
-| **14**  | Religious       | Mystic      |
-| **15**  | Revolutionaries | Outlander   |
-| **16**  | Rulers          | Peddler     |
-| **17**  | Scholars        | Politician  |
-| **18**  | Settlers        | Spy         |
-| **19**  | Spies           | Thief       |
-| **20**  | Tribe           | Thug        |
-
-#### Faction Traits
-
-Roll 1d20 for each column and combine the results.
-
-|         |               |               |
-| ------- | ------------- | ------------- |
-| **d20** | **Trait 1**   | **Trait 2**   |
-| **1**   | Cautious      | Adaptable     |
-| **2**   | Connected     | Bankrupt      |
-| **3**   | Decadent      | Brutal        |
-| **4**   | Disciplined   | Collaborative |
-| **5**   | Discreet      | Corrupt       |
-| **6**   | Dogmatic      | Craven        |
-| **7**   | Enigmatic     | Cruel         |
-| **8**   | Fierce        | Cunning       |
-| **9**   | Incorruptible | Cynical       |
-| **10**  | Intellectual  | Deceptive     |
-| **11**  | Judicious     | Generous      |
-| **12**  | Keen          | Incompetent   |
-| **13**  | Loyal         | Manipulative  |
-| **14**  | Meticulous    | Mercurial     |
-| **15**  | Popular       | Repressed     |
-| **16**  | Pragmatic     | Ruthless      |
-| **17**  | Resourceful   | Selfish       |
-| **18**  | Secretive     | Stealthy      |
-| **19**  | Shrewd        | Threatened    |
-| **20**  | Tenacious     | Xenophobic    |
-
-#### Faction Advantages
-
-Roll 1d20 to determine the number of advantages the faction has, then roll 1d20 again for each of the corresponding advantages. For example, if a result of “2” was received from the “# of Advantages” column, you would roll on the “Type” column twice, noting each result. Reroll repeated results.
-
-|         |                     |                |
-| ------- | ------------------- | -------------- |
-| **d20** | **# of Advantages** | **Advantage**  |
-| **1**   | 1                   | Alliances      |
-| **2**   | 1                   | Anonymity      |
-| **3**   | 1                   | Apparatus      |
-| **4**   | 1                   | Beliefs        |
-| **5**   | 1                   | Charisma       |
-| **6**   | 1                   | Conviction     |
-| **7**   | 1                   | Fealty         |
-| **8**   | 2                   | Force          |
-| **9**   | 2                   | Information    |
-| **10**  | 2                   | Lineage        |
-| **11**  | 2                   | Magic          |
-| **12**  | 2                   | Members        |
-| **13**  | 3                   | Popularity     |
-| **14**  | 3                   | Position       |
-| **15**  | 3                   | Renown         |
-| **16**  | 3                   | Resources      |
-| **17**  | 3                   | Ruthlessness   |
-| **18**  | 4                   | Specialization |
-| **19**  | 4                   | Subterfuge     |
-| **20**  | 4                   | Wealth         |
-
-#### Faction Agendas
-
-Roll 1d20 for each column and combine the results.
-
-|         |                            |                                                         |
-| ------- | -------------------------- | ------------------------------------------------------- |
-| **d20** | **Agenda**                 | **Obstacle**                                            |
-| **1**   | Ascend to a Higher Plane   | A geographic barrier or impassable terrain.             |
-| **2**   | Collect Artifacts          | A key piece of information must first be discovered.    |
-| **3**   | Cultivate a Rare Resource  | A particular object or Relic is required.               |
-| **4**   | Defend Something           | A powerful figure or foe must be eliminated.            |
-| **5**   | Destroy Something          | A rare but necessary resource must first be acquired.   |
-| **6**   | Dominate Others            | A serious debt forces the faction to make dire choices. |
-| **7**   | Enrich Themselves          | A well-known prophecy predicts imminent failure.        |
-| **8**   | Establish a Colony         | An alliance with an enemy must first be brokered.       |
-| **9**   | Establish a New Order      | An internal schism threatens to tear the faction apart. |
-| **10**  | Explore Uncharted Lands    | Another faction has the same goal.                      |
-| **11**  | Forge an Alliance          | Another faction stands in opposition.                   |
-| **12**  | Infiltrate Another Faction | Commoners stand openly in opposition.                   |
-| **13**  | Preserve the Status Quo    | Considerable capital is required.                       |
-| **14**  | Protect a Secret           | Contravenes an established code, with a heavy penalty.  |
-| **15**  | Purge the Land             | Hindered by cultural taboos.                            |
-| **16**  | Reveal a Secret            | Many must die, either as a necessity or consequence.    |
-| **17**  | Revenge                    | Must be carried out at a rare or exact moment.          |
-| **18**  | Revive a Former Power      | Must be carried out in absolute secrecy.                |
-| **19**  | Seek New Leadership        | Requires a specialist of an uncommon sort.              |
-| **20**  | Spread a Belief            | The outcome would lead to unavoidable war.              |
-
-#### Example Faction
-
-#### Type
-
-- **Academics**: _Royal Cartographer's Guild_. Respected and feared, even by the royal family. 
-
-### Advantages
-
-- **Apparatus**: A _Map of the Dead_. Legend tells that the map reveals a Gate to the land of the dead.  
-- **Renown**: None would dare defy the _Guild_ publicly. Their voice carries great weight in the Cities.
-
-### Agents
-
-- Horatia Confi, first of her order. Recovered the _Map of the Dead_ for the _Guild_. WIL 15.  
-
-#### Agenda
-
-- Hire a skilled party to escort Horatia to a location written on the map.
-- Travel through the lands of the dead in search of the _Order_'s original founder.
-- Bring the founder back to the Cities. Overthrow the ruler of the Realm.
-
-#### Obstacle
-
-The _Guild_ has been warned that a well-placed operative moves within their ranks.
-
-#### Faction Rules
-
-- By default, factions operate independent of the player character's actions. If the PCs do nothing, the faction should still act to achieve their aims.
-- The **Warden** should rely on the fiction to determine whether a faction is positioned to advance their agenda. 
-- Some goals may be time-sensitive or depend on explicit circumstances. Other times it might be more appropriate to introduce a new goal after a major event, alliance, or friction between one or more factions, etc.
-- Whenever a faction is positioned to advance a goal in their agenda, roll a **d6** on the [Faction Actions](#faction-actions) table. 
-- If two factions are _opposed_, the faction _most at risk_ makes a WIL save, using the score of its highest-ranking agent. On a fail, the faction does not roll on the Faction Actions table at this time.
-
-#### Faction Actions
-
-|        |                   |                                                                 |
-| ------ | ----------------- | --------------------------------------------------------------- |
-| **d6** | **Consequence**   | **Impact**                                                      |
-| **1**  | **Failure**       | A new **Obstacle** is introduced, and an **Advantage** is lost. |
-| **2**  | **Setback**       | An **Advantage** is lost.                                       |
-| **3**  | **Status Quo**    | Nothing is gained, but nothing is lost.                         |
-| **4**  | **Mixed Success** | A **goal** is achieved,  but an **Advantage** is lost.          |
-| **5**  | **Success**       | A **goal** is achieved, and no **Advantages** are lost.         |
-| **6**  | **Major Success** | A **goal** is achieved, and a new **Advantage** is found.       |
-
-> The actions of the PCs can always overrule the necessity for a **faction** action, or in some cases shift the outcome of the roll in a favorable or unfavorable direction. 
-
-### Topography
-
-A region's terrain and natural features are an essential part of any map, affecting the local history, resources, settlements, culture, and more.
-
-#### Landmarks 
-
-**Landmarks** are unique, visible POIs that can also be used as geographic reference points: towers, mountains, tall buildings, and so on. They help orient travelers around the map, and are _especially_ visible from areas with higher elevation or a clear viewpoint. Landmarks are _represented on the map by a triangle_.
-
-#### Draw Terrain
-
-1. Roll **1d6**, then roll an amount of dice equal to that number on the map. Collect any dice that roll off the page and set them aside.
-2. Note the face-up result for each die, then use the [Terrain Die Drop Table](#terrain-die-drop-table) to mark the terrain type on the map. For example, a die showing a 4 would indicate Tough terrain.
-3. Draw long, curvy lines across the page, carving up the map around each die.
-4. Roll on the appropriate table for each result, writing the terrain and landmark results on the map.
-  - Replace the die with a triangle, writing the landmark result on the map.
-  - Roll any dice that fell off the map page, repeating the last step until none remain.
-  - If there are any empty spaces in need of terrain, roll a die anywhere you like and use the face-up result as before.
-
-### Terrain Die Drop Table
-
-|         |                |
-| ------- | -------------- |
-| **d6**  | **Difficulty** |
-| **1-3** | Easy           |
-| **4-5** | Tough          |
-| **6**   | Perilous       |
-
-### Easy
-
-Roll 1d20 for each column and combine the results.
-
-|         |             |                    |
-| ------- | ----------- | ------------------ |
-| **d20** | **Terrain** | **Landmark**       |
-| **1**   | Bluffs      | Broken Sundial     |
-| **2**   | Dells       | Circle of Menhirs  |
-| **3**   | Farmlands   | Circular Maze      |
-| **4**   | Fells       | Cloud Stairway     |
-| **5**   | Foothills   | Dead Aqueduct      |
-| **6**   | Glens       | Enormous Footprint |
-| **7**   | Grasslands  | Fallen Column      |
-| **8**   | Gulleys     | False Oasis        |
-| **9**   | Heaths      | Giant's Throne     |
-| **10**  | Lowlands    | Glittering Cascade |
-| **11**  | Meadows     | Golden Bridge      |
-| **12**  | Moors       | Great Stone Face   |
-| **13**  | Pampas      | Great Waterwheel   |
-| **14**  | Pastures    | Heart Tree         |
-| **15**  | Plains      | Opaque Lake        |
-| **16**  | Plateaus    | Petrified Forest   |
-| **17**  | Prairies    | Pit of Cold Fire   |
-| **18**  | Savannas    | Silver Face        |
-| **19**  | Steppes     | Sinkhole           |
-| **20**  | Valleys     | Titanic Gate       |
-
-### Tough
-
-Roll 1d20 for each column and combine the results.
-
-|         |             |                     |
-| ------- | ----------- | ------------------- |
-| **d20** | **Terrain** | **Landmark**        |
-| **1**   | Barrens     | Algae Falls         |
-| **2**   | Canyons     | Basalt Columns      |
-| **3**   | Chaparral   | Behemoth Graveyard  |
-| **4**   | Coral Reefs | Canyon Bridge       |
-| **5**   | Deserts     | Cinder Cones        |
-| **6**   | Dunes       | Flame Pits          |
-| **7**   | Estuaries   | Forest of Arrows    |
-| **8**   | Fens        | Frozen Waterfall    |
-| **9**   | Forests     | Fungal Forest       |
-| **10**  | Heathlands  | Half-Buried Ark     |
-| **11**  | Hills       | Hanging Valley      |
-| **12**  | Mangroves   | Inverted Lighthouse |
-| **13**  | Marshlands  | Leviathan Bones     |
-| **14**  | Moorlands   | Massive Crater      |
-| **15**  | Rainforests | Massive Dung Ball   |
-| **16**  | Scrublands  | Salt Flat Mirrors   |
-| **17**  | Taiga       | Shrouded Ziggurat   |
-| **18**  | Thickets    | Stalagmite Forest   |
-| **19**  | Tundra      | Sunken Colossus     |
-| **20**  | Woodlands   | Titan's Table       |
-
-### Perilous
-
-Roll 1d20 for each column and combine the results.
-
-|         |                |                     |
-| ------- | -------------- | ------------------- |
-| **d20** | **Terrain**    | **Landmark**        |
-| **1**   | Alpine Meadows | Active Volcano      |
-| **2**   | Bogs           | Ammonia Caves       |
-| **3**   | Boulders       | Bone Mountain       |
-| **4**   | Caverns        | Crystalline Forest  |
-| **5**   | Cliffs         | Dome of Darkness    |
-| **6**   | Craters        | Enormous Hive       |
-| **7**   | Crevasses      | Floating Object     |
-| **8**   | Geysers        | Inactive Automaton  |
-| **9**   | Glaciers       | Land Scar           |
-| **10**  | Gorges         | Large Vents         |
-| **11**  | Hollows        | Magma Sculptures    |
-| **12**  | Ice Fields     | Man on the Mountain |
-| **13**  | Jungles        | Meteor Garden       |
-| **14**  | Lava Fields    | Obsidian Needle     |
-| **15**  | Mountains      | Reverse Waterfall   |
-| **16**  | Peatlands      | River of Sulfur     |
-| **17**  | Quagmires      | Siren Stones        |
-| **18**  | Ravine         | Sky-Root            |
-| **19**  | Swamps         | Titanic Ribcage     |
-| **20**  | Wastelands     | Weeping Bubble      |
-
-#### Rivers, Seas, and Lakes
-
-Every region should have some kind of water source. Otherwise, where would the locals get their drinking water or receive news from the rest of the realm? 
-- To create waterways, draw a wiggly line from the highest elevation point (e.g. Mountains) to the lowest (e.g. Grassways). 
-- If the river runs through terrain that is higher in elevation, it might terminate in a **lake**. If your map has a sea, it might terminate there. Otherwise, the river can continue on off the map page.
-
-### Weather
-
-The weather can have a great impact on the people, culture, and terrain of a region. It impacts what kinds of clothes the adventurers need to wear, what sorts of tools they'll have to bring, and how tough the journey might be. To determine the average weather of a region, roll on the [Seasonal Weather](#seasonal-weather) table once for each season. Optionally, you may also roll on the [Unusual Weather](#unusual-weather) table around particular landmarks or terrain.
-
-#### Seasonal Weather
-
-|        |                  |                      |                   |                      |
-| ------ | ---------------- | -------------------- | ----------------- | -------------------- |
-| **d6** | **Spring**       | **Summer**           | **Fall**          | **Winter**           |
-| **1**  | Mild and sunny   | Hot and sunny        | Nice and breezy   | Mild and clear       |
-| **2**  | Nice and drizzly | Nice and cloudy      | Mild and windy    | Cool and windy       |
-| **3**  | Cool and breezy  | Mild and rainy       | Cool and foggy    | Cold and raining     |
-| **4**  | Mild and cloudy  | Cool and stormy      | Cold and cloudy   | Frigid and stormy    |
-| **5**  | Cold and windy   | Hot and humid        | Cool and rainy    | Freezing and snowing |
-| **6**  | Cold and rainy   | Sweltering and humid | Chilly and stormy | Freezing and hailing |
-
-#### Unusual Weather
-
-|         |                                                                                                             |
-| ------- | ----------------------------------------------------------------------------------------------------------- |
-| **d20** | **Weather**                                                                                                 |
-| **1**   | An annual fog appears randomly, turning metallic surfaces to gold on contact.                               |
-| **2**   | An aurora that is visible even during the day.                                                              |
-| **3**   | Birds fly backwards, yet somehow still move forward.                                                        |
-| **4**   | Days are erratic. The Sun goes backwards for a time, then jumps forward as night rapidly sets in.           |
-| **5**   | Distant chimes instead of thunder. A smoky, sweet wind blows in from the West.                              |
-| **6**   | Enormous, fleshy eyes peer down from the skies, their pupils lighting up the night sky.                     |
-| **7**   | Flashes of movement in the periphery that always amount to nothing.                                         |
-| **8**   | Fog that fills the belly (no need for rations). Tomorrow, vomiting.                                         |
-| **9**   | Lakes and streams evaporate in minutes, filling storm clouds that drench the landscape.                     |
-| **10**  | Periodic rains of small aquatic creatures (tadpoles, frogs, small fish). No one knows where they come from. |
-| **11**  | Rainbows lack most of their colors and occasionally flicker. Raindrops fall in various colors.             |
-| **12**  | Rolling dust clouds that smell of cinnamon. The coughing lasts long after they've moved on.                 |
-| **13**  | Shadows disappear at random. Animals become more reluctant.                                                 |
-| **14**  | The air is thicker than usual, and breathing is difficult.                                                  |
-| **15**  | The clouds are shaped like faces. They appear to be laughing.                                               |
-| **16**  | The moon appears larger and softly hums at night.                                                           |
-| **17**  | The rain glows gently at night. It can be gathered, but the light eventually fades.                         |
-| **18**  | The stars rearrange themselves in intricate patterns, making navigation difficult.                          |
-| **19**  | The winds carry whispers. Some say they tell hints of the future.                                 |
-| **20**  | When it snows, the flakes are warm and dry.                                                                 |
-
-## Points of Interest
-
-Points of Interest on a map (or POIs) are generally divided into the following categories:  
-- **Heart**: The primary settlement in a region. It isn't necessarily the largest or most important place, but it should always be significant to the region's history and people. 
-- **Settlements**: Permanent, largely self-sufficient population centers, typically governed by a political body or faction. 
-- **Waypoints**: A safe place to refill supplies, get a good night's sleep, or get directions.
-- **Curiosities**: A wilderness locale of note, somewhere remarkable or strange. It may indeed be hazardous, but only if the PCs interact with it.
-- **Lairs**: An enemy encampment, hive, or source of heightened monster activity.
-- **Dungeons**: An explicitly dangerous locale, dungeon, or adventure site.
-
-### Draw Points of Interest
-
-- Draw the letter **H** close to a water source on the map. 
-- Roll 3-8 d6 dice on the map, collecting any dice that roll off the page and setting them aside.
-- Note the face-up result for each die, then use the [POI Die Drop Table](#poi-die-drop-table) to mark the type of POI on the map. For example, a die showing a 4 would indicate a Lair, denoted by the letter "L" on the page.
-- Roll any dice that fell off the map page, repeating the last step until none remain.
-- Starting with the Heart, number each POI on the map.
-- Roll on the relevant tables for each POI, including the Heart (usually a Waypoint or Settlement). Note the results for each in your notebook.
-
-> Some POIs may allow the PCs to see more of the world than what appears on their map.
-
-### POI Die Drop Table
-
-|         |                        |
-| ------- | ---------------------- |
-| **d6**  | **POI**                |
-| **1**   | Waypoint or Settlement |
-| **2-3** | Curiosity              |
-| **4**   | Lair                   |
-| **5-6** | Dungeon                |
- 
-### Settlements
-
-Roll 1d20 for each column and combine the results.
-
-|         |                 |                               |
-| ------- | --------------- | ----------------------------- |
-| **d20** | **Settlements** | **Feature**                   |
-| **1**   | Academy         | Built Atop Ruins              |
-| **2**   | Caravan         | Built on Bones of Giants      |
-| **3**   | Citadel         | Center of Learning            |
-| **4**   | City            | Close-Knit                    |
-| **5**   | Commune         | Divided                       |
-| **6**   | Compound        | Emits a Mysterious Hum        |
-| **7**   | Convent         | Famous for its Artisans       |
-| **8**   | Farmstead       | Famous for its Festivals      |
-| **9**   | Fortress        | Guarded by Trained Beasts     |
-| **10**  | Garrison        | Hides a Dangerous Portal      |
-| **11**  | Hamlet          | High Population Density       |
-| **12**  | Keep            | Impregnable                   |
-| **13**  | Monastery       | Integrated with Nature        |
-| **14**  | Outpost         | Known for its Hospitality     |
-| **15**  | Plantation      | Location of a Legendary Forge |
-| **16**  | Prison          | Moves or Revolves             |
-| **17**  | Stronghold      | Protected by a Great Warrior  |
-| **18**  | Town            | Ruled by a Powerful Faction   |
-| **19**  | Villa           | Steeped in Tradition          |
-| **20**  | Village         | Trading Hub                   |
-
-### Waypoints
-
-Roll 1d20 for each column and combine the results.
-
-|         |               |                                  |
-| ------- | ------------- | -------------------------------- |
-| **d20** | **Waypoints** | **Feature**                      |
-| **1**   | Archive       | A Haven for Outcasts             |
-| **2**   | Asylum        | Built on Sacred Grounds          |
-| **3**   | Bazaar        | Contains a Powerful Artifact     |
-| **4**   | Beacon Tower  | Cursed By Previous Occupants     |
-| **5**   | Bunker        | Decrepit Buildings               |
-| **6**   | Cabin         | Distrustful Occupants            |
-| **7**   | Campground    | Does Not Appear on Any Map       |
-| **8**   | Guildhall     | Front for Illegal Operations     |
-| **9**   | Hospice       | Host to a Renowned Artisan       |
-| **10**  | Hunting Lodge | Known for its Elaborate Defenses |
-| **11**  | Inn           | Occupants Are Lawful to a Fault  |
-| **12**  | Observatory   | Occupants Are Overly Formal      |
-| **13**  | Reservoir     | Outsiders Are Barred             |
-| **14**  | Sanatorium    | Outsiders Cannot Carry Weapons   |
-| **15**  | Sanctuary     | Part of an Illegal Trade Route   |
-| **16**  | Shrine        | Popular Pilgrim Destination      |
-| **17**  | Temple        | Protects a Powerful Object       |
-| **18**  | Trading Post  | Reclusive Occupants              |
-| **19**  | Watchtower    | Sits on Natural Deposits         |
-| **20**  | Work Camp     | Technologically Advanced         |
-
-### Curiosities
-
-Roll 1d20 for each column and combine the results.
+|         |                 |                     |
+|---------|-----------------|---------------------|
+| **d20** | **Характер**    | **Амбиции**         |
+| **1**   | Альтруистичный  | Изобилие            |
+| **2**   | Артистичный     | Завоевание          |
+| **3**   | Любознательный  | Контроль            |
+| **4**   | Коварный        | Обращение           |
+| **5**   | Просвещённый    | Разделение          |
+| **6**   | Выносливый      | Господство          |
+| **7**   | Гармоничный     | Исследование        |
+| **8**   | Изобретательный | Верность            |
+| **9**   | Торговый        | Независимость       |
+| **10**  | Кочевой         | Знание              |
+| **11**  | Замкнутый       | Гармония с природой |
+| **12**  | Р religious     | Мир                 |
+| **13**  | Стойкий         | Власть              |
+| **14**  | Учёный          | Чистота             |
+| **15**  | Стоический      | Признание           |
+| **16**  | Борющийся       | Возвращение         |
+| **17**  | Традиционный    | Безопасность        |
+| **18**  | Воинственный    | Стабильность        |
+| **19**  | Богатый         | Объединение         |
+| **20**  | Ксенофобный     | Богатство           |
+
+#### Ресурсы
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                        |                        |
+|---------|------------------------|------------------------|
+| **d20** | **Изобилие**           | **Нехватка**           |
+| **1**   | Еда                    | Еда                    |
+| **2**   | Топливо                | Топливо                |
+| **3**   | Драгоценные камни      | Драгоценные камни      |
+| **4**   | Травы                  | Травы                  |
+| **5**   | Лошади                 | Лошади                 |
+| **6**   | Знания                 | Знания                 |
+| **7**   | Земля                  | Земля                  |
+| **8**   | Скот                   | Скот                   |
+| **9**   | Медицина               | Медицина               |
+| **10**  | Руда                   | Руда                   |
+| **11**  | Квалифицированный труд | Квалифицированный труд |
+| **12**  | Специи                 | Специи                 |
+| **13**  | Камень                 | Камень                 |
+| **14**  | Текстиль               | Текстиль               |
+| **15**  | Инструменты            | Инструменты            |
+| **16**  | Торговые товары        | Торговые товары        |
+| **17**  | Суда                   | Суда                   |
+| **18**  | Вода                   | Вода                   |
+| **19**  | Оружие                 | Оружие                 |
+| **20**  | Дерево                 | Дерево                 |
+
+### Фракции
+
+Регион обычно находится под влиянием одной или нескольких фракций, каждая из которых обладает своими уникальными **Преимуществами**, **Целями** и **Препятствиями**. У каждой фракции также должен быть один или несколько представителей, или **Агентов**, которым поручено содействовать выполнению целей фракции. В небольших регионах с меньшим количеством точек интереса (POI) должно быть 1–2 фракции, тогда как в крупных регионах их может быть до 5–6.
+
+Агенты часто отвечают за выполнение одной или нескольких целей фракции. У крупных фракций может быть несколько агентов, каждый из которых отвечает за отдельную цель. Личные мотивы агентов могут отличаться от основной цели фракции, что хитроумные персонажи игроков могут использовать в своих интересах.
+
+#### Преимущества
+
+Фракции обладают преимуществами, которые помогают им достигать своих целей. Преимущества отражают влияние фракции, её материальные ресурсы, богатство и другие уникальные особенности. Фракции максимально используют свои преимущества для достижения целей и постоянно работают над приобретением *новых* преимуществ.
+
+#### Цели
+
+Фракции будут работать над выполнением своих целей независимо, привлекая персонажей игроков только в том случае, если это укрепит их позиции. Цели определяются серией из 3–5 задач, которые ведут к чёткой конечной цели. Задачи являются *прогрессивными*, опираясь на предыдущие успехи (или неудачи). 
+
+Задачи должны быть направлены на получение конкретного преимущества для продвижения к следующей задаче. По крайней мере одна задача должна касаться основного препятствия фракции. Это может быть первая или последняя задача. У всех целей есть как минимум одно препятствие, мешающее их выполнению. Дополнительные препятствия могут возникать из действий фракции (см. ниже) или из развития сюжета.
+
+Завершение целей фракции должно быть значительным событием, потенциально изменяющим политический или природный ландшафт региона.
+
+> Карта региона должна постоянно отражать влияние фракций по мере того, как они работают над выполнением своих целей и приобретением новых преимуществ.
+
+#### Создание фракций
+
+Бросьте один или несколько раз на таблицах [Типы фракций](#типы-фракций), [Черты фракций](#черты-фракций), [Преимущества фракций](#преимущества-фракций) и [Цели фракций](#цели-фракций).
+
+#### Типы фракций
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                |           |
+|---------|----------------|-----------|
+| **d20** | **Тип**        | **Агент** |
+| **1**   | Ремесленники   | Академик  |
+| **2**   | Простолюдины   | Убийца    |
+| **3**   | Преступники    | Кузнец    |
+| **4**   | Культисты      | Фермер    |
+| **5**   | Изгнанники     | Генерал   |
+| **6**   | Исследователи  | Могильщик |
+| **7**   | Индустриалисты | Страж     |
+| **8**   | Торговцы       | Целитель  |
+| **9**   | Военные        | Тюремщик  |
+| **10**  | Дворяне        | Рабочий   |
+| **11**  | Кочевники      | Лорд      |
+| **12**  | Паломники      | Торговец  |
+| **13**  | Защитники      | Монах     |
+| **14**  | Религиозные    | Мистик    |
+| **15**  | Революционеры  | Чужеземец |
+| **16**  | Правители      | Лавочник  |
+| **17**  | Учёные         | Политик   |
+| **18**  | Поселенцы      | Шпион     |
+| **19**  | Шпионы         | Вор       |
+| **20**  | Племя          | Головорез |
+
+#### Черты фракций
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                    |                  |
+|---------|--------------------|------------------|
+| **d20** | **Черта 1**        | **Черта 2**      |
+| **1**   | Осторожная         | Адаптивная       |
+| **2**   | Связанная          | Обанкротившаяся  |
+| **3**   | Декадентская       | Жестокая         |
+| **4**   | Дисциплинированная | Коллаборативная  |
+| **5**   | Сдержанная         | Коррумпированная |
+| **6**   | Догматичная        | Трусливая        |
+| **7**   | Загадочная         | Безжалостная     |
+| **8**   | Яростная           | Хитроумная       |
+| **9**   | Неподкупная        | Циничная         |
+| **10**  | Интеллектуальная   | Обманчивая       |
+| **11**  | Рассудительная     | Щедрая           |
+| **12**  | Проницательная     | Некомпетентная   |
+| **13**  | Лояльная           | Манипулятивная   |
+| **14**  | Скрупулёзная       | Непостоянная     |
+| **15**  | Популярная         | Подавленная      |
+| **16**  | Прагматичная       | Бескомпромиссная |
+| **17**  | Находчивая         | Эгоистичная      |
+| **18**  | Секретная          | Скрытная         |
+| **19**  | Проницательная     | Угрожаемая       |
+| **20**  | Упорная            | Ксенофобная      |
+
+#### Преимущества фракций
+
+Бросьте 1d20, чтобы определить количество преимуществ фракции, затем бросьте 1d20 для каждого соответствующего преимущества. Например, если результат в столбце «Количество преимуществ» равен «2», вы бросите кубик в столбце «Тип» дважды, записывая каждый результат. Повторяющиеся результаты перебросьте.
+
+|         |                        |                        |
+|---------|------------------------|------------------------|
+| **d20** | **Кол-во преимуществ** | **Преимущество**       |
+| **1**   | 1                      | Альянсы                |
+| **2**   | 1                      | Анонимность            |
+| **3**   | 1                      | Аппарат                |
+| **4**   | 1                      | Убеждения              |
+| **5**   | 1                      | Харизма                |
+| **6**   | 1                      | Убеждённость           |
+| **7**   | 1                      | Верность               |
+| **8**   | 2                      | Сила                   |
+| **9**   | 2                      | Информация             |
+| **10**  | 2                      | Происхождение          |
+| **11**  | 2                      | Магия                  |
+| **12**  | 2                      | Члены                  |
+| **13**  | 3                      | Популярность           |
+| **14**  | 3                      | Положение              |
+| **15**  | 3                      | Известность            |
+| **16**  | 3                      | Ресурсы                |
+| **17**  | 3                      | Безжалостность         |
+| **18**  | 4                      | Специализация          |
+| **19**  | 4                      | Подрывная деятельность |
+| **20**  | 4                      | Богатство              |
+
+#### Цели фракций
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                                |                                                               |
+|---------|--------------------------------|---------------------------------------------------------------|
+| **d20** | **Цель**                       | **Препятствие**                                               |
+| **1**   | Вознестись на высший план      | Географический бар nighttime или непроходимая местность       |
+| **2**   | Собрать артефакты              | Сначала нужно найти ключевую информацию                       |
+| **3**   | Вырастить редкий ресурс        | Требуется особый объект или реликвия                          |
+| **4**   | Защитить что-либо              | Необходимо устранить влиятельную фигуру или врага             |
+| **5**   | Уничтожить что-либо            | Сначала нужно добыть редкий, но необходимый ресурс            |
+| **6**   | Доминировать над другими       | Серьёзный долг вынуждает фракцию принимать трудные решения    |
+| **7**   | Обогатиться                    | Известное пророчество предсказывает скорую неудачу            |
+| **8**   | Основать колонию               | Сначала нужно заключить союз с врагом                         |
+| **9**   | Установить новый порядок       | Внутренний раскол угрожает разорвать фракцию                  |
+| **10**  | Исследовать неизведанные земли | Другая фракция преследует ту же цель                          |
+| **11**  | Заключить союз                 | Другая фракция выступает против                               |
+| **12**  | Проникнуть в другую фракцию    | Простолюдины открыто выступают против                         |
+| **13**  | Сохранить статус-кво           | Требуется значительный капитал                                |
+| **14**  | Защитить секрет                | Противоречит установленному кодексу с суровым наказанием      |
+| **15**  | Очистить землю                 | Препятствуют культурные табу                                  |
+| **16**  | Раскрыть секрет                | Многим придётся погибнуть, по необходимости или как следствие |
+| **17**  | Отомстить                      | Должно быть выполнено в редкий или точный момент              |
+| **18**  | Возродить былую силу           | Должно быть выполнено в абсолютной тайне                      |
+| **19**  | Найти новое руководство        | Требуется специалист редкого типа                             |
+| **20**  | Распространить веру            | Результат приведёт к неизбежной войне                         |
+
+#### Пример фракции
+
+#### Тип
+
+- **Учёные**: _Гильдия Королевских Картографов_. Уважаемая и внушающая страх, даже королевской семье.
+
+### Преимущества
+
+- **Аппарат**: _Карта Мёртвых_. Легенда гласит, что карта указывает на Врата в страну мёртвых.
+- **Известность**: Никто не осмелится открыто противостоять _Гильдии_. Их голос имеет большой вес в городах.
+
+### Агенты
+
+- Горация Конфи, первая в своём ордене. Отыскала _Карту Мёртвых_ для _Гильдии_. ВОЛ 15.
+
+#### Цель
+
+- Нанять опытную группу для сопровождения Горации к месту, указанному на карте.
+- Путешествовать через земли мёртвых в поисках изначального основателя _Ордена_.
+- Вернуть основателя в города. Свергнуть правителя Королевства.
+
+#### Препятствие
+
+_Гильдию_ предупредили, что в их рядах действует высокопоставленный шпион.
+
+#### Правила фракций
+
+- По умолчанию фракции действуют независимо от действий персонажей игроков. Если игроки бездействуют, фракция всё равно должна стремиться к достижению своих целей.
+- **Хранитель** должен опираться на сюжет, чтобы определить, готова ли фракция продвинуться в выполнении своих целей.
+- Некоторые цели могут быть ограничены по времени или зависеть от конкретных обстоятельств. В других случаях может быть уместно ввести новую цель после крупного события, альянса или конфликта между фракциями.
+- Каждый раз, когда фракция готова продвинуться к выполнению цели, бросьте **d6** на таблице [Действия фракций](#действия-фракций).
+- Если две фракции *противостоят* друг другу, фракция, *находящаяся в наибольшей опасности*, делает спасбросок ВОЛ, используя показатель своего старшего агента. В случае неудачи фракция не бросает кубик на таблице действий фракций в этот момент.
+
+#### Действия фракций
+
+|        |                     |                                                              |
+|--------|---------------------|--------------------------------------------------------------|
+| **d6** | **Последствие**     | **Влияние**                                                  |
+| **1**  | **Неудача**         | Появляется новое **Препятствие**, теряется **Преимущество**. |
+| **2**  | **Задержка**        | Теряется **Преимущество**.                                   |
+| **3**  | **Статус-кво**      | Ничего не получено, но ничего не потеряно.                   |
+| **4**  | **Смешанный успех** | Достигается **цель**, но теряется **Преимущество**.          |
+| **5**  | **Успех**           | Достигается **цель**, и **Преимущества** не теряются.        |
+| **6**  | **Крупный успех**   | Достигается **цель**, и находится новое **Преимущество**.    |
+
+> Действия персонажей игроков всегда могут отменить необходимость действия **фракции** или в некоторых случаях сместить результат броска в благоприятную или неблагоприятную сторону.
+
+### Топография
+
+Местность и природные особенности региона являются важной частью любой карты, влияя на местную историю, ресурсы, поселения, культуру и многое другое.
+
+#### Ориентиры
+
+**Ориентиры** — это уникальные, заметные точки интереса, которые также могут служить географическими ориентирами: башни, горы, высокие здания и так далее. Они помогают путешественникам ориентироваться на карте и *особенно* заметны с возвышенностей или с мест с хорошим обзором. Ориентиры обозначаются на карте *треугольником*.
+
+#### Отрисовка местности
+
+1. Бросьте **1d6**, затем бросьте на карту количество кубиков, равное этому числу. Соберите кубики, которые скатились с листа, и отложите их в сторону.
+2. Запишите результат, показанный каждым кубиком, затем используйте [Таблицу бросков кубиков для местности](#таблица-бросков-кубиков-для-местности), чтобы отметить тип местности на карте. Например, кубик с результатом 4 указывает на сложную местность.
+3. Нарисуйте длинные, извилистые линии по карте, разделяя её вокруг каждого кубика.
+4. Бросьте кубик на соответствующей таблице для каждого результата, записывая тип местности и ориентира на карте.
+   - Замените кубик треугольником, записав результат ориентира на карте.
+   - Бросьте кубики, которые скатились с карты, повторяя последний шаг, пока не останется ни одного.
+   - Если на карте остались пустые пространства, требующие местности, бросьте кубик в любом месте по вашему выбору и используйте результат, как указано ранее.
+
+### Таблица бросков кубиков для местности
+
+|         |               |
+|---------|---------------|
+| **d6**  | **Сложность** |
+| **1-3** | Лёгкая        |
+| **4-5** | Сложная       |
+| **6**   | Опасная       |
+
+### Лёгкая
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                    |                          |
+|---------|--------------------|--------------------------|
+| **d20** | **Местность**      | **Ориентир**             |
+| **1**   | Утёсы              | Сломанные солнечные часы |
+| **2**   | Лощины             | Круг менгиров            |
+| **3**   | Пашни              | Круглый лабиринт         |
+| **4**   | Пустоши            | Облачная лестница        |
+| **5**   | Предгорья          | Мёртвый акведук          |
+| **6**   | Лощины             | Огромный след            |
+| **7**   | Луга               | Поваленная колонна       |
+| **8**   | Овраги             | Ложный оазис             |
+| **9**   | Вересковые пустоши | Трон великана            |
+| **10**  | Низины             | Сверкающий водопад       |
+| **11**  | Луга               | Золотой мост             |
+| **12**  | Болота             | Великое каменное лицо    |
+| **13**  | Пампасы            | Большое водяное колесо   |
+| **14**  | Пастбища           | Сердце-дерево            |
+| **15**  | Равнины            | Непрозрачное озеро       |
+| **16**  | Плато              | Окаменелый лес           |
+| **17**  | Прерии             | Яма холодного огня       |
+| **18**  | Саванны            | Серебряное лицо          |
+| **19**  | Степи              | Воронка                  |
+| **20**  | Долины             | Титанические врата       |
+
+### Сложная
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
 |         |                    |                        |
-| ------- | ------------------ | ---------------------- |
-| **d20** | **Curiosities**    | **Feature**            |
-| **1**   | Ancient Tree       | Abandoned Vessel       |
-| **2**   | Broken Tower       | Ancient Trash Heap     |
-| **3**   | Buried Megalith    | Buried Ley Line        |
-| **4**   | Collapsed Mill     | Buried Library         |
-| **5**   | Cracked Bell       | Carnivorous Plants     |
-| **6**   | Crystal Spire      | Celestial Mirror       |
-| **7**   | Dripping Archway   | Cult Ritual Site       |
-| **8**   | Echoing Fields     | Edible Fungus          |
-| **9**   | Enormous Fist      | Floating Debris        |
-| **10**  | Enormous Footprint | Hidden Market          |
-| **11**  | Floating Island    | Illusory               |
-| **12**  | Frozen Graveyard   | Impossible Music       |
-| **13**  | Hanging Bridges    | Infested With Vermin   |
-| **14**  | Illegible Signpost | Irregular Gravity      |
-| **15**  | Leviathan Skeleton | Isolated Weather       |
-| **16**  | Oddly-Shaped Lake  | Only Appears at Night  |
-| **17**  | Petrified Trees    | Perpetual Mist         |
-| **18**  | Purple Geysers     | Perpetual Shadows      |
-| **19**  | Singing Stones     | Site of Ancient Battle |
-| **20**  | Sunken City        | Unstable Ground        |
+|---------|--------------------|------------------------|
+| **d20** | **Местность**      | **Ориентир**           |
+| **1**   | Пустоши            | Водопад с водорослями  |
+| **2**   | Каньоны            | Базальтовые колонны    |
+| **3**   | Чапарраль          | Кладбище гигантов      |
+| **4**   | Коралловые рифы    | Мост через каньон      |
+| **5**   | Пустыни            | Конусы пепла           |
+| **6**   | Дюны               | Огненные ямы           |
+| **7**   | Эстуарии           | Лес стрел              |
+| **8**   | Топь               | Замёрзший водопад      |
+| **9**   | Леса               | Грибной лес            |
+| **10**  | Вересковые пустоши | Полузакопанная ладья   |
+| **11**  | Холмы              | Висячая долина         |
+| **12**  | Мангры             | Перевёрнутый маяк      |
+| **13**  | Болотистые земли   | Кости левиафана        |
+| **14**  | Болота             | Огромный кратер        |
+| **15**  | Тропические леса   | Огромный навозный шар  |
+| **16**  | Кустарники         | Зеркала соляных равнин |
+| **17**  | Тайга              | Закрытый зиккурат      |
+| **18**  | Заросли            | Лес сталактитов        |
+| **19**  | Тundra             | Затонувший колосс      |
+| **20**  | Лесистая местность | Стол титана            |
 
-### Lairs
+### Опасная
 
-Roll 1d20 for each column and combine the results.
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
-|         |                     |                     |
-| ------- | ------------------- | ------------------- |
-| **d20** | **Lair**            | **Feature**         |
-| **1**   | Abandoned Tower     | Abandoned           |
-| **2**   | Ancient Prison      | At Crossroads       |
-| **3**   | Collapsed Mine      | Baited Entrance     |
-| **4**   | Colossal Hive       | Bioluminescence     |
-| **5**   | Crashed Ship        | Constant Screaming  |
-| **6**   | Crumbling Fort      | Entry Forbidden     |
-| **7**   | Dry Aqueduct        | Faction Hideout     |
-| **8**   | Enormous Stump      | Hidden Exit         |
-| **9**   | Forgotten Graveyard | Odd Machinery       |
-| **10**  | Hidden Burrow       | Piles of Bones      |
-| **11**  | Hollow Obelisk      | Previously Occupied |
-| **12**  | Overgrown Garden    | Religious Graffiti  |
-| **13**  | Primeval Menhirs    | Scattered Traps     |
-| **14**  | Primitive Bridge    | Scavengers Prowl    |
-| **15**  | Rotted Mill         | Signs Posted        |
-| **16**  | Ruined Town         | Something Sleeps    |
-| **17**  | Rusted Construct    | Symbiotic Entity    |
-| **18**  | Spiked Cave         | Training Camp       |
-| **19**  | Sunken Grotto       | Underwater          |
-| **20**  | Unruly Copse        | Waste Pit           |
+|         |                 |                             |
+|---------|-----------------|-----------------------------|
+| **d20** | **Местность**   | **Ориентир**                |
+| **1**   | Альпийские луга | Активный вулкан             |
+| **2**   | Топь            | Аммиачные пещеры            |
+| **3**   | Валуны          | Костяная гора               |
+| **4**   | Пещеры          | Кристальный лес             |
+| **5**   | Скалы           | Купол тьмы                  |
+| **6**   | Кратеры         | Огромный улей               |
+| **7**   | Трещины         | Парящий объект              |
+| **8**   | Гейзеры         | Неактивный автомат          |
+| **9**   | Ледники         | Земной шрам                 |
+| **10**  | Ущелья          | Большие жерла               |
+| **11**  | Лощины          | Магмовые скульптуры         |
+| **12**  | Ледяные поля    | Человек на горе             |
+| **13**  | Джунгли         | Метеоритный сад             |
+| **14**  | Лавовые поля    | Обсидиановая игла           |
+| **15**  | Горы            | Обратный водопад            |
+| **16**  | Торфяники       | Река серы                   |
+| **17**  | Трясины         | Сиренные камни              |
+| **18**  | Овраг           | Небесный корень             |
+| **19**  | Болота          | Титаническая грудная клетка |
+| **20**  | Пустоши         | Плачущий пузырь             |
 
-### Dungeons
+#### Реки, моря и озёра
 
-Roll 1d20 for each column and combine the results.
+Каждый регион должен иметь какой-либо источник воды. Иначе, где бы местные жители брали питьевую воду или получали новости из остальной части королевства?
+- Чтобы создать водные пути, нарисуйте извилистую линию от самой высокой точки (например, горы) до самой низкой (например, луга).
+- Если река проходит через местность с более высокой высотой, она может заканчиваться **озером**. Если на карте есть море, река может впадать в него. В противном случае река может продолжаться за пределы карты.
 
-|         |               |              |
-| ------- | ------------- | ------------ |
-| **d20** | **Type**      | **Feature**  |
-| **1**   | Burial Ground | Abandoned    |
-| **2**   | Cave          | Buried       |
-| **3**   | Cellar        | Burnt        |
-| **4**   | Crypt         | Clockwork    |
-| **5**   | Den           | Collapsed    |
-| **6**   | Estate        | Crumbling    |
-| **7**   | Fort          | Crystalline  |
-| **8**   | Great Hall    | Floating     |
-| **9**   | Laboratory    | Flooded      |
-| **10**  | Manor         | Fungal       |
-| **11**  | Mine          | Inverted     |
-| **12**  | Outpost       | Isolated     |
-| **13**  | Palace        | Mirrored     |
-| **14**  | Prison        | Otherworldly |
-| **15**  | Ruined City   | Overgrown    |
-| **16**  | Stronghold    | Petrified    |
-| **17**  | Temple        | Remote       |
-| **18**  | Tomb          | Sealed       |
-| **19**  | Tower         | Toxic        |
-| **20**  | Workshop      | Warped       |
+### Погода
 
-> See the [Dungeon Seeds](/wip/dungeon-seeds) chapter (p.x) for how to flesh out each Dungeon POI for your setting.
+Погода может сильно влиять на жителей, культуру и местность региона. Она определяет, какую одежду должны носить искатели приключений, какие инструменты им нужно взять и насколько сложным будет путешествие. Чтобы определить среднюю погоду региона, бросьте кубик на таблице [Сезонная погода](#сезонная-погода) для каждого сезона. По желанию, вы также можете бросить кубик на таблице [Необычная погода](#необычная-погода) для определённых ориентиров или местности.
 
-## Paths
+#### Сезонная погода
 
-**Paths** act as geographic connectors on the map, ranging from well-traveled roads and trails to rough wilderness routes. Paths should provide compelling choices between POIs, where factors such as safety, speed, and travel difficulty must be weighed. 
+|        |                       |                     |                        |                       |
+|--------|-----------------------|---------------------|------------------------|-----------------------|
+| **d6** | **Весна**             | **Лето**            | **Осень**              | **Зима**              |
+| **1**  | Мягкая и солнечная    | Жаркая и солнечная  | Приятная и ветреная    | Мягкая и ясная        |
+| **2**  | Приятная и моросит    | Приятная и облачная | Мягкая и ветреная      | Прохладная и ветреная |
+| **3**  | Прохладная и ветреная | Мягкая и дождливая  | Прохладная и туманная  | Холодная и дождливая  |
+| **4**  | Мягкая и облачная     | Прохладная и бурная | Холодная и облачная    | Ледяная и бурная      |
+| **5**  | Холодная и ветреная   | Жаркая и влажная    | Прохладная и дождливая | Морозная и снежная    |
+| **6**  | Холодная и дождливая  | Знойная и влажная   | Холодная и бурная      | Морозная и с градом   |
 
-### Path Types
+#### Необычная погода
 
-- **Standard** paths are obvious or well-trod routes between two POIs. _Represented by a thick line._
-- **Hidden** paths do not appear on any known maps. Their discovery always requires some kind of cost. _Represented by a dashed line._
-- **Conditional** paths may be blocked or require specialized tools (boats, climbing gear, etc.) to cross. Others may even be impossible to navigate without a map or guide. _Represented by a crossed line._
+|         |                                                                                                               |
+|---------|---------------------------------------------------------------------------------------------------------------|
+| **d20** | **Погода**                                                                                                    |
+| **1**   | Ежегодный туман появляется случайно, превращая металлические поверхности в золото при контакте.               |
+| **2**   | Полярное сияние, видимое даже днём.                                                                           |
+| **3**   | Птицы летают задом наперёд, но всё равно движутся вперёд.                                                     |
+| **4**   | Дни нестабильны. Солнце движется назад, затем резко прыгает вперёд, когда ночь наступает быстро.              |
+| **5**   | Далёкие перезвоны вместо грома. Дует сладкий, дымный ветер с запада.                                          |
+| **6**   | Огромные мясистые глаза смотрят с небес, их зрачки освещают ночное небо.                                      |
+| **7**   | Вспышки движения на периферии, которые всегда оказываются ничем.                                              |
+| **8**   | Туман, наполняющий желудок (нет нужды в пайках). На следующий день — рвота.                                   |
+| **9**   | Озёра и ручьи испаряются за минуты, наполняя грозовые тучи, которые заливают ландшафт.                        |
+| **10**  | Периодические дожди из мелких водных существ (головастики, лягушки, мелкая рыба). Никто не знает, откуда они. |
+| **11**  | Радуги теряют большинство цветов и иногда мерцают. Капли дождя падают разных цветов.                          |
+| **12**  | Катящиеся облака пыли, пахнущие корицей. Кашель длится долго после их ухода.                                  |
+| **13**  | Тени исчезают случайно. Животные становятся более пугливыми.                                                  |
+| **14**  | Воздух гуще обычного, дышать трудно.                                                                          |
+| **15**  | Облака имеют форму лиц. Кажется, что они смеются.                                                             |
+| **16**  | Луна кажется больше и тихо гудит по ночам.                                                                    |
+| **17**  | Дождь мягко светится ночью. Его можно собрать, но свет со временем угасает.                                   |
+| **18**  | Звёзды перестраиваются в сложные узоры, затрудняя навигацию.                                                  |
+| **19**  | Ветры несут шёпоты. Некоторые говорят, что они намекают на будущее.                                           |
+| **20**  | Когда идёт снег, снежинки тёплые и сухие.                                                                     |
 
-### Draw Paths
+## Точки интереса
 
-- Starting with the Heart, create 1-4 paths between each location. 
-  - Create loops, branching paths, dead-ends, and shortcuts between POIs.
-  - Some paths may be parts of a chain and tied to a particular terrain (mountain passes, rivers, etc.).
-  - Some paths are Conditional, represented by a crossed line.
-  - Some paths are Hidden, represented by a dashed line.
-- Designate each path using the number of a POI and its connecting point, e.g. 1 &harr; 3. Indicate this in your notebook under the originating POI or in a separate section.  
-- Decide whether a path represents a road, a trail, or a wilderness route, and write the results in your notebook.
-- Roll on the [Path Features](#path-features) table for each path, writing the results in your notebook. 
-- Determine the path distances between POIs, and note the duration on the map:
-  - A Watch is 8 hours long. Denote days between POIs wherever possible (typically two Watches and one rest per day of travel).
-  - A short distance between POIs takes one Watch to traverse, a medium distance takes two Watches, and a long distance takes three Watches. 
-  - For Trails, add 1 more Watch, and for Wilderness routes, add 2 additional Watches.
+Точки интереса на карте (или POI) обычно делятся на следующие категории:
+- **Сердце**: Главное поселение региона. Не обязательно самое большое или важное место, но оно всегда должно быть значимым для истории и жителей региона.
+- **Поселения**: Постоянные, в основном самодостаточные населённые пункты, обычно управляемые политическим органом или фракцией.
+- **Промежуточные пункты**: Безопасное место для пополнения припасов, хорошего ночлега или получения указаний.
+- **Диковины**: Примечательное место в дикой местности, что-то необычное или странное. Оно может быть опасным, но только если персонажи с ним взаимодействуют.
+- **Логова**: Вражеский лагерь, улей или источник повышенной активности монстров.
+- **Подземелья**: Явно опасное место, подземелье или приключенческий участок.
 
-### Path Features
+### Отрисовка точек интереса
 
-Roll 1d20 for each column and combine the results.
+- Нарисуйте букву **С** рядом с источником воды на карте.
+- Бросьте 3–8 кубиков d6 на карту, собирая кубики, которые скатились с листа, и откладывая их в сторону.
+- Запишите результат, показанный каждым кубиком, затем используйте [Таблицу бросков кубиков для POI](#таблица-бросков-кубиков-для-poi), чтобы отметить тип точки интереса на карте. Например, кубик с результатом 4 указывает на Логово, обозначаемое буквой "Л" на карте.
+- Бросьте кубики, которые скатились с карты, повторяя последний шаг, пока не останется ни одного.
+- Начиная с Сердца, пронумеруйте каждую точку интереса на карте.
+- Бросьте кубик на соответствующих таблицах для каждой точки интереса, включая Сердце (обычно Промежуточный пункт или Поселение). Запишите результаты для каждой в блокноте.
 
-|         |                       |                              |
-| ------- | --------------------- | ---------------------------- |
-| **d20** | **Feature**           | **Condition**                |
-| **1**   | Abandoned Fields      | Bandit Ambushes              |
-| **2**   | Blood-Red             | Blocked by Giant Boulder     |
-| **3**   | Buried Charms         | Collapsed Bridge             |
-| **4**   | Cattle Prints         | Confusing to Navigate        |
-| **5**   | Constant Patrols      | Dense Bramble                |
-| **6**   | Dead Vegetation       | Divided by Political Dispute |
-| **7**   | Disappearing          | Erratic Weather              |
-| **8**   | Diseased Animals      | Frequent Flash Floods        |
-| **9**   | Follows the Stars     | Gets Extremely Cold          |
-| **10**  | Frequent Pilgrims     | Heavy Toll Required          |
-| **11**  | Massive Grooves       | Labyrinthine Canyons         |
-| **12**  | Mile Markers          | Night Predators              |
-| **13**  | Mineral Flecks        | Occasional Stampedes         |
-| **14**  | Newly Made            | Overcrowded                  |
-| **15**  | Overgrown             | Passes over Rapids           |
-| **16**  | Rusted Tools          | Poisonous Fruit              |
-| **17**  | Shriveled Away        | Smoke-filled                 |
-| **18**  | Shredded              | Steep Climb                  |
-| **19**  | Twisted               | Thick Evening Mist           |
-| **20**  | Ubiquitous Footprints | Uneven, Soggy Ground         |
+> Некоторые точки интереса могут позволить персонажам увидеть больше мира, чем отображено на их карте.
 
-### Put It All Together
+### Таблица бросков кубиков для POI
 
-Ask yourself the following questions:
+|         |                                   |
+|---------|-----------------------------------|
+| **d6**  | **POI**                           |
+| **1**   | Промежуточный пункт или Поселение |
+| **2-3** | Диковина                          |
+| **4**   | Логово                            |
+| **5-6** | Подземелье                        |
 
-- What would draw people to this region? What keeps them here?
-- How do the people here think of outsiders? How do outsiders think of them?
-- What power do the Factions have over the people who live here?
-- Who or what threatens their agendas?
-- How would a faction interact with any newcomers (e.g. an adventuring party)?
-- How does the region's terrain and weather affect the people that live here? 
+### Поселения
 
-You should now have a sufficient idea about the people and terrain of this region, and your first region is now complete. To expand your realm, repeat the process as many times as you wish.
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
-For example, if my results described a people that were religious and sought conversion, I'd assume they were a proud folk, prone to religious extremes and proselytizing. And if their primary resource was land, yet spices were rare, I'd assume they grew their own food, but due to a religious prohibition their cuisine was often bland.
+|         |               |                                     |
+|---------|---------------|-------------------------------------|
+| **d20** | **Поселения** | **Особенность**                     |
+| **1**   | Академия      | Построена на руинах                 |
+| **2**   | Караван       | Построена на костях гигантов        |
+| **3**   | Цитадель      | Центр обучения                      |
+| **4**   | Город         | Сплочённая                          |
+| **5**   | Коммуна       | Разделённая                         |
+| **6**   | Укрепление    | Издаёт загадочный гул               |
+| **7**   | Монастырь     | Славится своими ремесленниками      |
+| **8**   | Ферма         | Славится своими фестивалями         |
+| **9**   | Крепость      | Охраняется дрессированными зверями  |
+| **10**  | Гарнизон      | Скрывает опасный портал             |
+| **11**  | Деревушка     | Высокая плотность населения         |
+| **12**  | Замок         | Неприступная                        |
+| **13**  | Монастырь     | Интегрирована с природой            |
+| **14**  | Аванпост      | Известна своим гостеприимством      |
+| **15**  | Плантация     | Место легендарной кузницы           |
+| **16**  | Тюрьма        | Движется или вращается              |
+| **17**  | Твердыня      | Защищена великим воином             |
+| **18**  | Городок       | Управляется могущественной фракцией |
+| **19**  | Вилла         | Погружена в традиции                |
+| **20**  | Деревня       | Торговый центр                      |
 
-Presume that for a faction the result was a group of Nomads, with conviction their primary advantage. I could then assume that their elites were a class of religious chiefs. If the faction's agenda was to cultivate a rare resource, but they were hindered by cultural taboos, I might decide that they had hired the party to take on the task instead. Perhaps the object of their quest was a unique plant, only grown in a distant place, and that the mission must remain a secret!
- 
-Finally, the party would meet with one of the faction agents: a spy posing as a peddler. Only she could tell them where the plant grew, and how to cultivate it. I keep in mind that this person should likely appear in an important place such as the region's **Heart**.
+### Промежуточные пункты
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                          |                                    |
+|---------|--------------------------|------------------------------------|
+| **d20** | **Промежуточные пункты** | **Особенность**                    |
+| **1**   | Архив                    | Убежище для изгоев                 |
+| **2**   | Приют                    | Построен на священных землях       |
+| **3**   | Базар                    | Содержит могущественный артефакт   |
+| **4**   | Маяк                     | Проклят предыдущими обитателями    |
+| **5**   | Бункер                   | Ветхие здания                      |
+| **6**   | Хижина                   | Недоверчивые обитатели             |
+| **7**   | Лагерь                   | Не отображается на картах          |
+| **8**   | Гильдейский зал          | Прикрытие для нелегальных операций |
+| **9**   | Госпиталь                | Дом для известного ремесленника    |
+| **10**  | Охотничий домик          | Известен сложной обороной          |
+| **11**  | Таверна                  | Обитатели чрезмерно законопослушны |
+| **12**  | Обсерватория             | Обитатели излишне формальны        |
+| **13**  | Водохранилище            | Посторонним вход запрещён          |
+| **14**  | Санаторий                | Посторонние не могут носить оружие |
+| **15**  | Святилище                | Часть нелегального торгового пути  |
+| **16**  | Храм                     | Популярное место паломничества     |
+| **17**  | Храм                     | Защищает могущественный объект     |
+| **18**  | Торговый пост            | Замкнутые обитатели                |
+| **19**  | Сторожевая башня         | Расположен на природных залежах    |
+| **20**  | Рабочий лагерь           | Технологически продвинутый         |
+
+### Диковины
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                         |                          |
+|---------|-------------------------|--------------------------|
+| **d20** | **Диковины**            | **Особенность**          |
+| **1**   | Древнее дерево          | Заброшенное судно        |
+| **2**   | Сломанная башня         | Древняя мусорная куча    |
+| **3**   | Погребённый мегалит     | Погребённая линия лей    |
+| **4**   | Обрушившаяся мельница   | Погребённая библиотека   |
+| **5**   | Треснувший колокол      | Хищные растения          |
+| **6**   | Кристальный шпиль       | Небесное зеркало         |
+| **7**   | Сочащаяся арка          | Место культового ритуала |
+| **8**   | Эхо-поля                | Съедобные грибы          |
+| **9**   | Огромный кулак          | Парящий мусор            |
+| **10**  | Огромный след           | Скрытый рынок            |
+| **11**  | Парящий остров          | Иллюзорный               |
+| **12**  | Замёрзшее кладбище      | Невозможная музыка       |
+| **13**  | Висячие мосты           | Заражено паразитами      |
+| **14**  | Неразборчивый указатель | Нерегулярная гравитация  |
+| **15**  | Скелет левиафана        | Изолированная погода     |
+| **16**  | Странной формы озеро    | Появляется только ночью  |
+| **17**  | Окаменевшие деревья     | Постоянный туман         |
+| **18**  | Пурпурные гейзеры       | Постоянные тени          |
+| **19**  | Поющие камни            | Место древней битвы      |
+| **20**  | Затонувший город        | Нестабильная почва       |
+
+### Логова
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                     |                         |
+|---------|---------------------|-------------------------|
+| **d20** | **Логово**          | **Особенность**         |
+| **1**   | Заброшенная башня   | Заброшенное             |
+| **2**   | Древняя тюрьма      | На перекрёстке          |
+| **3**   | Обрушившаяся шахта  | Приманка на входе       |
+| **4**   | Колоссальный улей   | Биолюминесценция        |
+| **5**   | Разбившийся корабль | Постоянные крики        |
+| **6**   | Разрушенный форт    | Вход запрещён           |
+| **7**   | Высохший акведук    | Убежище фракции         |
+| **8**   | Огромный пень       | Скрытый выход           |
+| **9**   | Забытое кладбище    | Странные механизмы      |
+| **10**  | Скрытая нора        | Груды костей            |
+| **11**  | Полый обелиск       | Ранее занято            |
+| **12**  | Заросший сад        | Религиозные граффити    |
+| **13**  | Первобытные менгиры | Разбросанные ловушки    |
+| **14**  | Первобытный мост    | Бродят падальщики       |
+| **15**  | Сгнившая мельница   | Вывески                 |
+| **16**  | Разрушенный городок | Что-то спит             |
+| **17**  | Ржавый конструкт    | Симбиотическое существо |
+| **18**  | Шипастая пещера     | Тренировочный лагерь    |
+| **19**  | Затонувший грот     | Под водой               |
+| **20**  | Буйный перелесок    | Яма с отходами          |
+
+### Подземелья
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                   |                 |
+|---------|-------------------|-----------------|
+| **d20** | **Тип**           | **Особенность** |
+| **1**   | Могильник         | Заброшенный     |
+| **2**   | Пещера            | Погребённый     |
+| **3**   | Подвал            | Сгоревший       |
+| **4**   | Склеп             | Механический    |
+| **5**   | Логово            | Обрушенный      |
+| **6**   | Усадьба           | Разрушающийся   |
+| **7**   | Форт              | Кристальный     |
+| **8**   | Большой зал       | Парящий         |
+| **9**   | Лаборатория       | Затопленный     |
+| **10**  | Поместье          | Грибной         |
+| **11**  | Шахта             | Перевёрнутый    |
+| **12**  | Аванпост          | Изолированный   |
+| **13**  | Дворец            | Зеркальный      |
+| **14**  | Тюрьма            | Потусторонний   |
+| **15**  | Разрушенный город | Заросший        |
+| **16**  | Твердыня          | Окаменевший     |
+| **17**  | Храм              | Удалённый       |
+| **18**  | Гробница          | Запечатанный    |
+| **19**  | Башня             | Токсичный       |
+| **20**  | Мастерская        | Искажённый      |
+
+> См. главу [Семена подземелий](/wip/dungeon-seeds) (стр. x) для детальной проработки каждого подземелья в вашем мире.
+
+## Пути
+
+**Пути** служат географическими соединителями на карте, варьируясь от хорошо протоптанных дорог и троп до сложных маршрутов через дикую местность. Пути должны предоставлять интересные выборы между точками интереса, где нужно учитывать такие факторы, как безопасность, скорость и сложность путешествия.
+
+### Типы путей
+
+- **Стандартные** пути — это очевидные или хорошо протоптанные маршруты между двумя точками интереса. _Обозначаются толстой линией._
+- **Скрытые** пути не отображаются на известных картах. Их обнаружение всегда требует какой-либо платы. _Обозначаются пунктирной линией._
+- **Условные** пути могут быть заблокированы или требовать специальных инструментов (лодки, альпинистское снаряжение и т.д.) для прохождения. Некоторые могут быть даже непроходимыми без карты или проводника. _Обозначаются перечёркнутой линией._
+
+### Отрисовка путей
+
+- Начиная с Сердца, создайте 1–4 пути между каждой локацией.
+  - Создавайте петли, разветвляющиеся пути, тупики и короткие маршруты между точками интереса.
+  - Некоторые пути могут быть частью цепи и привязаны к определённой местности (горные перевалы, реки и т.д.).
+  - Некоторые пути являются Условными, обозначаются перечёркнутой линией.
+  - Некоторые пути являются Скрытыми, обозначаются пунктирной линией.
+- Обозначьте каждый путь, используя номер точки интереса и её соединяющей точки, например, 1 ↔ 3. Укажите это в блокноте под исходной точкой интереса или в отдельном разделе.
+- Решите, представляет ли путь дорогу, тропу или маршрут через дикую местность, и запишите результаты в блокнот.
+- Бросьте кубик на таблице [Особенности путей](#особенности-путей) для каждого пути, записывая результаты в блокнот.
+- Определите расстояния между точками интереса и укажите длительность на карте:
+  - Смена длится 8 часов. По возможности указывайте дни между точками интереса (обычно две смены и один отдых в день путешествия).
+  - Короткое расстояние между точками интереса занимает одну смену, среднее — две смены, а длинное — три смены.
+  - Для троп добавьте ещё одну смену, а для маршрутов через дикую местность — две дополнительные смены.
+
+### Особенности путей
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                        |                                  |
+|---------|------------------------|----------------------------------|
+| **d20** | **Особенность**        | **Условие**                      |
+| **1**   | Заброшенные поля       | Засады бандитов                  |
+| **2**   | Кроваво-красный        | Заблокирован огромным валуном    |
+| **3**   | Погребённые амулеты    | Обрушенный мост                  |
+| **4**   | Следы скота            | Сложно ориентироваться           |
+| **5**   | Постоянные патрули     | Густые заросли                   |
+| **6**   | Мёртвая растительность | Разделён политическим спором     |
+| **7**   | Исчезающий             | Нестабильная погода              |
+| **8**   | Больные животные       | Частые внезапные наводнения      |
+| **9**   | Следует за звёздами    | Сильный холод                    |
+| **10**  | Частые паломники       | Требуется высокая пошлина        |
+| **11**  | Огромные борозды       | Лабиринтные каньоны              |
+| **12**  | Километровые столбы    | Ночные хищники                   |
+| **13**  | Минеральные вкрапления | Периодические панические бегства |
+| **14**  | Недавно проложенный    | Переполненный                    |
+| **15**  | Заросший               | Проходит над порогами            |
+| **16**  | Ржавые инструменты     | Ядовитые плоды                   |
+| **17**  | Усохший                | Наполненный дымом                |
+| **18**  | Изодранный             | Крутой подъём                    |
+| **19**  | Извилистый             | Густой вечерний туман            |
+| **20**  | Повсеместные следы     | Неровная, сырая почва            |
+
+### Сведение воедино
+
+Задайте себе следующие вопросы:
+
+- Что привлекает людей в этот регион? Что удерживает их здесь?
+- Как местные жители относятся к чужакам? Как чужаки относятся к ним?
+- Какую власть имеют фракции над местными жителями?
+- Кто или что угрожает их целям?
+- Как фракция будет взаимодействовать с новоприбывшими (например, группой искателей приключений)?
+- Как местность и погода региона влияют на живущих здесь людей?
+
+Теперь у вас должно быть достаточно информации о жителях и местности региона, и ваш первый регион завершён. Чтобы расширить королевство, повторите процесс столько раз, сколько пожелаете.
+
+Например, если мои результаты описали религиозный народ, стремящийся к обращению, я бы предположил, что это гордый народ, склонный к религиозным крайностям и проповедям. Если их основным ресурсом была земля, но специи были редкостью, я бы предположил, что они выращивают собственную еду, но из-за религиозного запрета их кухня часто пресная.
+
+Предположим, что для фракции результатом оказались кочевники, с убеждённостью как основным преимуществом. Тогда я мог бы предположить, что их элита — это класс религиозных вождей. Если цель фракции — вырастить редкий ресурс, но им мешают культурные табу, я мог бы решить, что они наняли группу искателей приключений для выполнения этой задачи. Возможно, объектом их квеста является уникальное растение, растущее только в далёком месте, и миссия должна оставаться в тайне!
+
+Наконец, группа встретится с одним из агентов фракции: шпионом, выдающим себя за торговца. Только она может рассказать, где растёт растение и как его вырастить. Я держу в уме, что этот персонаж, скорее всего, должен появиться в важном месте, таком как **Сердце** региона.

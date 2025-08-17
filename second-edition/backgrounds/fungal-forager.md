@@ -5,42 +5,41 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Fungal Forager
+# Грибной Собиратель
 
-> You follow the whisperings of the deep earth, the rhythmic pulse of the mycelium forest that grows beneath the surface. The dark holds no terror for you. Also, you really love mushrooms.
+> Вы следуете шепоту глубин земли, ритмичному пульсу мицелиевого леса, что растет под поверхностью. Тьма не внушает вам страха. И да, вы действительно обожаете грибы.
 
-## Names
+## Имена
 
-Unther, Woozy, Hilda, Current, Leif, Ratan, Mourella, Lal, Per, Madrigal
+Унтер, Вузи, Хильда, Каррент, Лейф, Ратан, Моурелла, Лал, Пер, Мадригал
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Sharpened Trowel (d6)
-- Candle Helmet (+1 Armor, dim, 6 uses)
-- Rope (25ft)
-- Metal Pail
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Заточенная лопатка (d6)
+- Шлем-свеча (+1 броня, тусклый свет, 6 использований)
+- Веревка (25 футов)
+- Металлическое ведро
 
-## What strange fungus did you discover? Roll 1d6:
+## Какой странный гриб вы открыли? Бросьте 1d6:
 
-|       |                                                                                                                                                                                |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **1** | **Shrieking Trumpet**. When exposed to light, it screams so loudly that all nearby attacks (including your own) are _impaired_. 2 uses.                                        |
-| **2** | **Torch Fungus**. When crushed, it creates a cold blue light for a short while. 2 uses.                                                                                        |
-| **3** | **Murderous Truffle**. Pungent, highly toxic, and very rare (worth 50gp to assassins).  Illegal pretty much everywhere. 1 use.                                                 |
-| **4** | **Hellcap**. Exposure to its aroma causes intense nausea and vomiting. Either way, it clears the room. Bottled (1 use).                                                        |
-| **5** | **Sproutcup**. Ingest to shrink down to the size of a mouse. (Your belongings stay the same size.) You return to normal size within the hour, often in fits and starts. 1 use. |
-| **6** | **Rootflower**. A white fungus found only on corpses deep underground. Ingest to restore d6 WIL. You will dream of the dead and their stories. 1 use.                          |
-|       |                                                                                                                                                                                |
+|       |                                                                                                                                                                                               |
+|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Визжащая труба**. При воздействии света издает такой громкий крик, что все атаки поблизости (включая ваши) становятся _ослабленными_. 2 использования.                                      |
+| **2** | **Факельный гриб**. При раздавливании создает холодный голубой свет на короткое время. 2 использования.                                                                                       |
+| **3** | **Убийственный трюфель**. Едкий, крайне токсичный и очень редкий (стоит 50зм для наемных убийц). Запрещен почти повсюду. 1 использование.                                                     |
+| **4** | **Адская шляпка**. Ее аромат вызывает сильную тошноту и рвоту. В любом случае очищает помещение. В бутылке (1 использование).                                                                 |
+| **5** | **Ростковая чаша**. При проглатывании уменьшает до размера мыши. (Ваши вещи остаются того же размера.) Вы возвращаетесь к нормальному размеру в течение часа, часто рывками. 1 использование. |
+| **6** | **Корнецвет**. Белый гриб, найденный только на трупах глубоко под землей. При проглатывании восстанавливает d6 ВОЛ. Вы будете видеть сны о мертвых и их историях. 1 использование.            |
 
-## What keeps you sane, even in utter darkness? Roll 1d6:
+## Что сохраняет ваше здравомыслие даже в кромешной тьме? Бросьте 1d6:
 
-|       |                     |                                                                                                |
-| ----- | ------------------- | ---------------------------------------------------------------------------------------------- |
-| **1** | **Glowsnail**       | Casts a soft, bioluminescent light. Feeds on one ration every two days.                        |
-| **2** | **Silk Moth Shawl** | A weatherproof blanket, it can also douse a fire without being damaged.                        |
-| **3** | **Milkflower**      | A gentle stimulant. Chewing it makes you immune to _panic_ for the next hour. 3 uses.          |
-| **4** | **Luxcompass**      | Hums softly as it moves closer to the Sun. Eventually the noise becomes unbearably loud.       |
-| **5** | **Sloth-Tarp**      | A tough and weatherproof fabric, useful for hanging off trees. When inside, you have +1 Armor. |
-| **6** | **Miner's Grease**  | Great for dislodging a gem, tool, or limb from a tight crack. Highly explosive. 3 uses.        |
+|       |                               |                                                                                                                                    |
+|-------|-------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Светящаяся улитка**         | Излучает мягкий биолюминесцентный свет. Питается одной порцией провизии каждые два дня.                                            |
+| **2** | **Шелковая мотыльковая шаль** | Непромокаемое одеяло, способное потушить огонь, не повреждаясь.                                                                    |
+| **3** | **Молочный цвет**             | Мягкий стимулятор. Жевание делает вас невосприимчивым к _панике_ на следующий час. 3 использования.                                |
+| **4** | **Светокомпас**               | Тихо гудит, приближаясь к солнцу. Со временем шум становится невыносимо громким.                                                   |
+| **5** | **Ленивцевый брезент**        | Прочная и непромокаемая ткань, удобная для подвешивания на деревьях. Внутри дает +1 броню.                                         |
+| **6** | **Шахтерская смазка**         | Отлично подходит для извлечения драгоценностей, инструментов или конечностей из узких щелей. Крайне взрывоопасна. 3 использования. |

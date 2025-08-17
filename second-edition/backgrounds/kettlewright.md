@@ -5,44 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Kettlewright
+# Котельщик
 
-> You are known by the smell of molten metal and the jingle of tin. You are no mere merchant but an artisan of fire and metal. 
+> Вас узнают по запаху расплавленного металла и звону олова. Вы не просто торговец, а мастер огня и металла.
 
-## Names
+## Имена
 
-Fergus, Eon, Bram, Idris, Hester, Darragh, Seren, Rónán, Berek, Lorenz
+Фергус, Эон, Брам, Идрис, Хестер, Дарра, Серен, Ронан, Берек, Лоренц
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Pincers
-- Roll of Tin
-- Gloves (_petty_)
-- Hammer (d6)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Щипцы
+- Рулон олова
+- Перчатки (_мелочь_)
+- Молот (d6)
 
-## What is your trade? Roll 1d6:
+## Каков ваш промысел? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                                 |
-| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | You build small contraptions for local guilds (and don't ask too many questions). Take an extra 40gp and a wanted poster with your face on it. Given time and materials, you can open almost any door or vault. |
-| **2** | You deal in home goods and tools, hawking your wares to townspeople across the lands. Take 20gp worth of items from the [gear](/second-edition/players-guide/marketplace#gear) table. You are fluent in the _Traveler's Cant_.       |
-| **3** | You were a military smelter, before peace destroyed your livelihood. Take a **smelting hammer** (d10, _bulky_) and a **tin helm** (+1 Armor). Given time and adequate materials, you can repair armor.          |
-| **4** | You sell rare and quality items to monasteries and nobles alike. Take a **Spyglass**, a **Necklace** (_petty_) worth 20gp, and a **Scroll** of [Mirrorwalk](/second-edition/players-guide/spellbooks) (_petty_).                      |
-| **5** | You offer protection as a service, quietly watching for threats as money exchanges hands. You start with **+d4 HP**, and carry a **Long Sword** (d10, _bulky_) and a **Gambeson** (+1 Armor).         |
-| **6** | You scavenge raw tin and iron from battlefields, pulling teeth from still-twitching corpses. Start with a young **Donkey** (+4 slots, slow), a **Crossbow** (d8 damage, _bulky_), and a **Saw** (d6).           |
+|       |                                                                                                                                                                                                                                           |
+|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | Вы создаете мелкие механизмы для местных гильдий (и не задаете лишних вопросов). Возьмите дополнительные 40зм и разыскной плакат с вашим лицом. При наличии времени и материалов вы можете открыть почти любую дверь или сейф.            |
+| **2** | Вы торгуете домашней утварью и инструментами, продавая свои товары горожанам по всем землям. Возьмите предметы на 20зм из таблицы [снаряжения](/second-edition/players-guide/marketplace#gear). Вы свободно владеете _Языком странников_. |
+| **3** | Вы были военным плавильщиком, пока мир не разрушил ваш промысел. Возьмите **плавильный молот** (d10, _громоздкий_) и **оловянный шлем** (+1 броня). При наличии времени и подходящих материалов вы можете ремонтировать броню.            |
+| **4** | Вы продаете редкие и качественные изделия монастырям и дворянам. Возьмите **Подзорную трубу**, **Ожерелье** (_мелочь_) стоимостью 20зм и **Свиток** [Зеркалохода](/second-edition/players-guide/spellbooks) (_мелочь_).                   |
+| **5** | Вы предлагаете защиту как услугу, незаметно следя за угрозами во время сделок. Начните с **+d4 ОЗ**, возьмите **Длинный меч** (d10, _громоздкий_) и **Гамбезон** (+1 броня).                                                              |
+| **6** | Вы собираете сырое олово и железо с полей сражений, выдергивая зубы из еще дергающихся тел. Начните с молодого **Ослика** (+4 слота, медленный), **Арбалета** (d8 урона, _громоздкий_) и **Пилы** (d6).                                   |
 
-## What never fails to get you out of trouble? Roll 1d6:
+## Что всегда выручает вас из беды? Бросьте 1d6:
 
-|     |                    |                                                                                                                                                                  |
-| --- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | **Fire Eggs**      | Six small pellets made of sea salt, wood, and crockery-dust. They explode at low heat (d8, _blast_) but the flames dissipate quickly.                            |
-| 2   | **Black Tar**      | Versatile: both sticky and highly flammable. 3 uses.                                                                                                             |
-| 3   | **Spiked Boots**   | Cracks heads (d8) as easily as it does ice and muck. Travel is also a bit slower, but easier.                                                                    |
-| 4   | **Tinker's Paste** | Seals shut any fist-sized opening. 3 uses.                                                                                                                       |
-| 5   | **Fireworks**      | A dazzling albeit dangerous display. Enough explosive material to blow off a finger or three. 2 uses remain.                                                    |
-| 6   | **Carrion Cat**    | A clever pet, small enough to hide in your pack (_bulky_), but strong enough to scare off smaller predators. Requires one **Ration** a day, and it must be meat. |
-|     |                    |                                                                                                                                                                  |
-
+|   |                       |                                                                                                                                                                                                       |
+|---|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | **Огненные яйца**     | Шесть маленьких гранул из морской соли, дерева и керамической пыли. Взрываются при низком нагреве (d8, _взрыв_), но пламя быстро гаснет.                                                              |
+| 2 | **Черная смола**      | Универсальна: липкая и легко воспламеняется. 3 использования.                                                                                                                                         |
+| 3 | **Шипованные сапоги** | Разбивают головы (d8) так же легко, как лед и грязь. Путешествие немного медленнее, но легче.                                                                                                         |
+| 4 | **Клейкая паста**     | Закрывает любое отверстие размером с кулак. 3 использования.                                                                                                                                          |
+| 5 | **Фейерверки**        | Ослепительное, но опасное зрелище. Достаточно взрывчатки, чтобы оторвать один-два пальца. 2 использования.                                                                                            |
+| 6 | **Мясной кот**        | Умный питомец, достаточно маленький, чтобы прятаться в вашей сумке (_громоздкий_), но достаточно сильный, чтобы отпугивать мелких хищников. Требует одну **Провизию** в день, и это должно быть мясо. |

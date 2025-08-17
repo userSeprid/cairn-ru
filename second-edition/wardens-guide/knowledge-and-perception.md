@@ -1,48 +1,48 @@
 ---
 layout: default
-title: Knowledge And Perception
-parent: Warden's Guide 
+title: Знания и восприятие
+parent: Warden's Guide
 grand_parent: Second Edition
 ---
 
-# Knowledge And Perception
+# Знания и восприятие
 
-## Introduction
+## Введение
 
-Cairn differs from many modern roleplaying games by not including mechanics for knowledge or expertise. Instead, it is assumed that a character has the necessary knowledge so long as it can be justified in the fiction. Similarly, there are no mechanics that govern a character's perception or ability to "detect" important details in their environment. Instead, the Warden should provide unlimited relevant information about every detail a character can perceive with their basic senses.
+Cairn отличается от многих современных ролевых игр тем, что в ней отсутствуют механики для знаний или экспертизы. Вместо этого предполагается, что персонаж обладает необходимыми знаниями, если это можно обосновать в рамках игрового повествования. Аналогично, в игре нет механик, регулирующих восприятие персонажа или его способность "обнаруживать" важные детали в окружающей среде. Вместо этого Мастер (Warden) должен предоставлять неограниченную информацию о всех деталях, которые персонаж может воспринять своими основными чувствами.
 
-## Knowledge
+## Знания
 
-Character knowledge is limited only by what can be explained by elements in the fiction. If it is known that a PC comes from an impoverished background and learned how to survive by any means necessary, then their player may argue that their character is better able to track down a notable NPC hiding in the slums. They may know whom to speak to and what sorts of trades might be required to collect the information they need about their target's whereabouts. 
+Знания персонажа ограничены только тем, что можно объяснить элементами игрового повествования. Если известно, что персонаж (PC) происходит из бедной среды и научился выживать любыми средствами, игрок может утверждать, что его персонаж лучше способен выследить известного NPC, скрывающегося в трущобах. Он может знать, с кем поговорить и какие сделки могут потребоваться, чтобы собрать информацию о местонахождении цели.
 
-If a character has no justifiable knowledge of a subject, then they simply do not know anything about it! However, the Warden may decide to roll the **Die of Fate** to determine if the character has a chance of knowing _something_. The higher the result, the more they might (reasonably) know.
+Если у персонажа нет обоснованных знаний по какому-либо предмету, он просто ничего об этом не знает! Однако Мастер может решить бросить **Die of Fate**, чтобы определить, есть ли у персонажа шанс знать _что-то_. Чем выше результат, тем больше (в разумных пределах) персонаж может знать.
 
-### Relics
+### Реликты
 
-When a character first acquires a Relic they are not familiar with, they can either spend time learning more about it (using a Downtime action) or experiment with it. The latter carries some dangers and may even require a successful WIL save to avoid negative consequences. However, it is often more interesting to allow the player to ask as many questions as they like about it and (eventually) to simply _tell them how it works_.
+Когда персонаж впервые получает Реликт, с которым он не знаком, он может либо потратить время на его изучение (используя действие Downtime), либо экспериментировать с ним. Последнее связано с определёнными опасностями и может даже потребовать успешного спасброска WIL, чтобы избежать негативных последствий. Однако часто интереснее позволить игроку задавать столько вопросов о Реликте, сколько он пожелает, и (в конечном итоге) просто _рассказать, как он работает_.
 
-## Perception
+## Восприятие
 
-When informing the players of what their PCs can perceive, the Warden should provide maximal sensory information pertaining to the objects, characters, dangers, and interactive elements in the given situation. Consider what can be gained by limiting what the PCs know or do not know. Do secrets help create interesting choices and decision points? Do they raise interesting questions? Do they give the players a sense of control over their own actions? The answer to these questions is almost always an emphatic _No_. 
+Информируя игроков о том, что их персонажи могут воспринять, Мастер должен предоставлять максимум сенсорной информации об объектах, персонажах, опасностях и интерактивных элементах в данной ситуации. Подумайте, что можно выиграть, ограничивая знания персонажей? Помогают ли секреты создавать интересные выборы и моменты принятия решений? Порождают ли они интересные вопросы? Дают ли игрокам ощущение контроля над своими действиями? Ответ на эти вопросы почти всегда категорическое _Нет_.
 
-Players should feel that the consequences of their character's actions are _earned_, and that they are _deserved_, even if the results aren't always in their favor. True agency comes from providing the players with everything they need to know to make an interesting decision, even if that is simply asking a question about what their character might perceive. 
+Игроки должны чувствовать, что последствия действий их персонажей _заслужены_ и _справедливы_, даже если результаты не всегда в их пользу. Настоящая свобода действий возникает, когда игрокам предоставляется вся необходимая информация для принятия интересного решения, даже если это просто вопрос о том, что их персонаж может воспринять.
 
-Take for example the following keyed location:
+Рассмотрим, например, следующую локацию с описанием:
 
-A colony of **bees** furiously circles a massive hive hanging from the branch of a large oak tree. A **man** observes in the shadows beneath the tree, and a rusted **sword** lies on the ground not far from the tree.
+Колония **пчёл** яростно кружит вокруг огромного улья, свисающего с ветки большого дуба. **Человек** наблюдает в тени под деревом, а ржавый **меч** лежит на земле неподалёку от дерева.
 
-- **Bees**: Their buzzing is nearly deafening, creating a wall of sound around the tree.
-  - The hive is dripping with honey. It is delicious, and mundane.
-  - Any attempt to take honey from the hive is met with an aggressive response from the colony [3 HP, 3 STR, 12 DEX, 4 WIL, sting (d6), _detachment_].
-- **Man**: Leans against a long staff, his gaze fixed on the hive. He appears unfazed by the swarm. 
-  - The man is a magical illusion created by the beekeeper as a means to drive away any potential predators. He will not react to any direct stimuli.
-  - If the hive is damaged in any way, the man will scream very loudly, then disappear.
-- **Sword**: Shoe prints in the earth lead towards it but stop abruptly a few feet away. 
-  - The weapon belongs to the skeleton buried just beneath the earth. It is a regular short sword (d6), strangely preserved.
-  - Bloodvines [3 HP, 4 STR, 13 DEX, 1 WIL, tendrils (d6, _blast_)] attack anyone that steps close to the sword, sapping 1 STR per round from their target (STR save to escape after the first round).
+- **Пчёлы**: Их жужжание почти оглушает, создавая звуковую стену вокруг дерева.
+  - Улей сочится мёдом. Он вкусный и обычный.
+  - Любая попытка взять мёд из улья встречает агрессивный ответ колонии [3 HP, 3 STR, 12 DEX, 4 WIL, жало (d6), _detachment_].
+- **Человек**: Опирается на длинный посох, его взгляд прикован к улью. Кажется, он не обращает внимания на рой.
+  - Человек — это магическая иллюзия, созданная пчеловодом, чтобы отпугивать потенциальных хищников. Он не реагирует на прямые раздражители.
+  - Если улей будет повреждён каким-либо образом, человек громко закричит, а затем исчезнет.
+- **Меч**: Следы обуви на земле ведут к нему, но резко обрываются в нескольких футах.
+  - Оружие принадлежит скелету, закопанному прямо под землёй. Это обычный короткий меч (d6), странно хорошо сохранившийся.
+  - Кровяные лозы [3 HP, 4 STR, 13 DEX, 1 WIL, щупальца (d6, _blast_)] атакуют любого, кто подойдёт близко к мечу, высасывая 1 STR за раунд у своей цели (спасбросок STR для побега после первого раунда).
 
-In this example, there are three potential dangers: the bees, the man, and the Bloodvine plant. The danger from bees is more obvious, as the PCs can clearly see the danger and are familiar with bees already. The man is an unknown entity and could be friend or foe, while the Bloodvines are hidden and act as a sort of trap. The Warden should therefore communicate exactly what the PCs can see, hear, and smell. 
+В этом примере есть три потенциальные опасности: пчёлы, человек и Кровяные лозы. Опасность от пчёл очевидна, поскольку персонажи ясно видят угрозу и уже знакомы с пчёлами. Человек — неизвестная сущность, он может быть как другом, так и врагом, тогда как Кровяные лозы скрыты и действуют как своего рода ловушка. Поэтому Мастер должен чётко сообщить, что персонажи могут видеть, слышать и чувствовать запахи.
 
-The PCs will likely try to interact with the man first or perhaps ask questions about the sword, as these are both fairly passive ways to engage with the scene. When the PCs realize that the man does not respond, they may try to get a closer look or perhaps toss a rock in his direction (avoiding the hive), and so on. If the PCs ask questions about the sword or try to interact with it, the Warden should tell them about the shoe prints in the grass right away. 
+Скорее всего, персонажи сначала попробуют взаимодействовать с человеком или зададут вопросы о мече, поскольку это достаточно пассивные способы взаимодействия со сценой. Когда персонажи поймут, что человек не отвечает, они могут попытаться подойти ближе или, например, бросить камень в его сторону (избегая улья) и так далее. Если персонажи задают вопросы о мече или пытаются с ним взаимодействовать, Мастер должен сразу сообщить о следах обуви в траве.
 
-If the PCs decide to engage with the bee hive, the Warden should "warn" them with a hint of some kind: the bees begin to fly in a more aggressive manner, or the noise they create gets louder, and so on. It is up to the players whether to ignore the clues in front of them and continue, or to stop and ask questions. 
+Если персонажи решат взаимодействовать с ульем, Мастер должен "предупредить" их каким-либо намёком: пчёлы начинают летать более агрессивно, или шум, который они создают, становится громче, и так далее. Игрокам решать, игнорировать ли подсказки перед ними и продолжать, или остановиться и задавать вопросы.

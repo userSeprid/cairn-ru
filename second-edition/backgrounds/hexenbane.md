@@ -5,42 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Hexenbane
+# Истребитель Ведьм
 
-> You are a mere digit on the unerring hand of justice. You go where others fear to tread, unyielding and unbroken.
+> Вы — лишь палец на неумолимой руке правосудия. Вы идете туда, куда другие боятся ступить, непреклонный и несокрушимый.
 
-## Names
+## Имена
 
-Percival, Felix, Isolde, Wolfram, Aldric, Eira, Oswin, Ivor, Brunhilda, Beatrix
+Персиваль, Феликс, Изольда, Вольфрам, Альдрик, Эйра, Освин, Айвор, Брунхильда, Беатрис
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Vestments of the Order (_petty_)
-- Blessed Tinctures
-- Silver Knife (d6)
-- Crossbow (d8, _bulky_)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Облачение Ордена (_мелочь_)
+- Благословенные настойки
+- Серебряный нож (d6)
+- Арбалет (d8, _громоздкий_)
 
-## To which order do you belong? Roll 1d6:
+## К какому ордену вы принадлежите? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                                |
-| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **Order of the Crossroads**. Take a **Pocket Leyfinder**. It points to nearby ley lines and other sources of arcane power. If you lose it, the punishment is death.                                            |
-| **2** | **Order of the Bleeding Star**. Take a **Star-Iron Mace** (d8). It shines faintly in darkness and becomes very hot in the presence of witchcraft.                                                   |
-| **3** | **Order of the Glass Sigil**. Take a short sword (d8) and chainmail (2 Armor, _bulky_). You have contacts in most towns (the more rural, the better) willing to provide aid, food, or even weapons.                 |
-| **4** | **Order of the Blank Eye**. Take a **Voidglass Shard**. Peer through it to see invisible marks, creatures, and other magical effects. Lose the use of your eye for an hour afterwards (you are _deprived_). |
-| **5** | **Order of Canaas**. Once per day, you can change into a wolf. Take a **Quicksilver Chain**. Without it, you are unable to shift back.                                                                           |
-| **6** | **Order of the Silent Veil**. Take a **Quell Stone** (2 uses) wrapped in burlap. Extinguishes any nearby flames once exposed to air.                                                                             |
+|       |                                                                                                                                                                                                                                      |
+|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Орден Перекрестков**. Возьмите **Карманный Лейфайндер**. Указывает на ближайшие лей-линии и другие источники магической силы. Если потеряете, наказание — смерть.                                                                  |
+| **2** | **Орден Кровоточащей Звезды**. Возьмите **Звездно-железную булаву** (d8). Слабо светится в темноте и сильно нагревается в присутствии колдовства.                                                                                    |
+| **3** | **Орден Стеклянного Знака**. Возьмите короткий меч (d8) и кольчугу (2 брони, _громоздкая_). У вас есть контакты в большинстве городов (чем деревеннее, тем лучше), готовые предоставить помощь, еду или даже оружие.                 |
+| **4** | **Орден Пустого Глаза**. Возьмите **Осколок пустотного стекла**. Загляните через него, чтобы увидеть невидимые знаки, существ и другие магические эффекты. После использования теряете зрение в одном глазу на час (вы _истощенны_). |
+| **5** | **Орден Канаас**. Раз в день вы можете превращаться в волка. Возьмите **Ртутную цепь**. Без нее вы не сможете вернуться в человеческий облик.                                                                                        |
+| **6** | **Орден Безмолвной Завесы**. Возьмите **Камень Успокоения** (2 использования), завернутый в мешковину. При воздействии воздуха гасит все ближайшие огни.                                                                             |
 
-## What was your vow? Roll 1d6:
+## Какой обет вы дали? Бросьте 1d6:
 
-|       |                                                                                                                                                                    |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **1** | **Honesty**. Choose a **weapon type** (blunt, blade, etc). Attacks against you of this type are _impaired_. If your vow is broken, you lose d4 WIL.                |
-| **2** | **Poverty**. You carry the _Disassemble_ **Spellbook**. Only you can use it. If your vow is broken, it explodes (d12 STR damage). Disassemble: Any of your body parts may be detached and reattached at will, without causing pain or damage. You can still control them. _Regenerates any torn or defaced pages._                                 |
-| **3** | **Selflessness**. You are immune to **mind-altering magical effects**, such as _charm_, _hatred_, _frenzy_, and so on. If you break this vow, you lose d6 WIL.       |
-| **4** | **Mercy**. Choose a **weapon type** (blunt, blade, etc). Attacks with this weapon are _enhanced_. If your vow is broken, you can never use that weapon type again. |
-| **5** | **Charity**. Once per day you can shrug off a **Fatigue**. If your vow is ever broken, you permanently lose one inventory slot.                                           |
-| **6** | **Valor**. The first time you inflict **Critical Damage**, you receive +d4 HP, returning to the previous limit at the end of combat. If your vow is broken, you die.             |
+|       |                                                                                                                                                                                                                                                                                                                                       |
+|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Честность**. Выберите **тип оружия** (ударное, клинковое и т.д.). Атаки этого типа против вас _ослаблены_. Если обет нарушен, вы теряете d4 ВОЛ.                                                                                                                                                                                    |
+| **2** | **Бедность**. Вы несете книгу заклинаний **Разборка**. Только вы можете ее использовать. Если обет нарушен, она взрывается (d12 урона СИЛ). Разборка: Любая часть вашего тела может быть отсоединена и присоединена по желанию без боли или урона. Вы все еще можете ею управлять. _Регенерирует порванные или испорченные страницы._ |
+| **3** | **Самоотречение**. Вы невосприимчивы к **магическим эффектам изменения сознания**, таким как _очарование_, _ненависть_, _безумие_ и т.д. Если обет нарушен, вы теряете d6 ВОЛ.                                                                                                                                                        |
+| **4** | **Милосердие**. Выберите **тип оружия** (ударное, клинковое и т.д.). Атаки этим оружием _усилены_. Если обет нарушен, вы никогда не сможете использовать этот тип оружия.                                                                                                                                                             |
+| **5** | **Милостыня**. Раз в день вы можете сбросить одну **Усталость**. Если обет нарушен, вы навсегда теряете один слот инвентаря.                                                                                                                                                                                                          |
+| **6** | **Доблесть**. При первом нанесении **Критического урона** вы получаете +d4 ОЗ, возвращаясь к прежнему лимиту после боя. Если обет нарушен, вы умираете.                                                                                                                                                                               |

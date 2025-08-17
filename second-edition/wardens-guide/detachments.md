@@ -1,68 +1,68 @@
 ---
 layout: default
 title: Detachments
-parent: Warden's Guide 
+parent: Warden's Guide
 grand_parent: Second Edition
 ---
 
-# Detachments
+# Отряды
 
-## Introduction
+## Введение
 
-Detachments are large groups of enemies treated as a single entity. They are more difficult to hit and deal damage to multiple opponents at the same time. Crucially, they remain a single unit until they take critical damage, after which they are broken up or defeated entirely. Occasionally, a large creature (such as a dragon or giant) will be treated as a detachment as well. 
+Отряды — это большие группы врагов, рассматриваемые как единое существо. Их сложнее поразить, и они наносят урон нескольким противникам одновременно. Ключевой момент: они остаются единым отрядом до тех пор, пока не получат критический урон, после чего распадаются или полностью побеждаются. Иногда большие существа (например, дракон или великан) также рассматриваются как отряды.
 
-## Example
+## Пример
 
-> The party is setting up camp deep in the forest, adjacent to a modest waterfall. It is nearly nightfall, and everyone is on high alert. Unbeknownst to the party, a colony of Traitor-Rats [3 HP, 5 STR, 15 DEX, 4 WIL, bite (d6), _detachment_] makes its home here.
+> Группа разбивает лагерь глубоко в лесу, рядом с скромным водопадом. Уже почти стемнело, и все в повышенной готовности. Группа не знает, что здесь обитает колония Предательских-Крыс [3 ОЗ, 5 СИЛ, 15 ЛОВ, 4 ВОЛ, укус (d6), _отряд_].
 
-**Warden**: _"Just as the sun finally dips behind the trees, you each hear an unusual noise, not unlike the tsk-tsk-tsk of an overbearing uncle. As you listen, it begins to grow both in volume and tempo, then quickly becomes somewhat uncomfortable to listen to. As you survey the perimeter of the campsite, you see dozens of small, rat-like creatures with enormous eyes watching your party. They appear to be the source of the strange sound, and they are moving closer! By the way, we're going to treat these creatures as a detachment until further notice."_
+**Хранитель**: _"Как только солнце наконец скрывается за деревьями, каждый из вас слышит необычный шум, похожий на цок-цок-цок неодобрительного дяди. По мере того как вы прислушиваетесь, он становится громче и быстрее, а затем быстро превращается в нечто неудобное для слуха. Осматривая периметр лагеря, вы видите десятки маленьких, похожих на крыс существ с огромными глазами, наблюдающих за вашей группой. Кажется, они являются источником странного звука и приближаются! Кстати, мы будем считать этих существ отрядом до дальнейшего уведомления."_
 
-**Freya**: _"Will we need to make DEX saves in order to attack before these things? Assuming they intend to do us harm, that is."_
+**Фрея**: _"Нам нужно будет сделать спасброски ЛОВ, чтобы атаковать до того, как эти твари? Предполагая, что они намерены причинить нам вред."_
 
-**Warden**: _"No, you have enough time to make the first move."_
+**Хранитель**: _"Нет, у вас достаточно времени, чтобы сделать первый ход."_
 
-**Freya**: _"OK. I'm going to see how many of these things I can take out at once."_
+**Фрея**: _"Хорошо. Я посмотрю, сколько этих тварей смогу уничтожить за раз."_
 
-**Wolfram**: _"I'm going to find their queen and shoot her. Assuming there even is a queen!"_
+**Вольфрам**: _"Я найду их королеву и выстрелю в нее. Предполагая, что королева вообще есть!"_
 
-**Lucius**: _"I hate to do this, but I am going to sacrifice 1 use of my bandages to use as stuffing for my ears. Just in case._"
+**Луций**: _"Ненавижу это делать, но я пожертвую 1 использованием моих бинтов, чтобы заткнуть ими уши. На всякий случай."_
 
-**Warden**: _"Let's start with Lucius, who sacrifices 1 use of bandages and stuffs them in his ears. The sound all but disappears. That ends his turn. Freya, go ahead and roll your attack dice."_
+**Хранитель**: _"Начнем с Луция, который жертвует 1 использованием бинтов и затыкает ими уши. Звук почти исчезает. Это заканчивает его ход. Фрея, давай, кидай кубики атаки."_
 
-> Freya rolls two d4 dice, resulting in a 2 and a 2.
+> Фрея кидает два кубика d4, результат — 2 и 2.
 
-**Warden**: _"Freya, you run into the mess of creatures, stabbing two of them with the Twins. They perish easily, but two more quickly fill their place. Even at the edge of the swarm, the sound they make is intense. You start to feel confused."_
+**Хранитель**: _"Фрея, ты вбегаешь в гущу существ, пронзая двух из них Близнецами. Они легко погибают, но два других быстро занимают их место. Даже на краю роя звук, который они издают, интенсивный. Ты начинаешь чувствовать замешательство."_
 
-**Warden**: _"Wolfram, you move into the colony, passing through the swarm as you search for any sign of a queen. You spend your entire turn searching and are unable to take another action. However, in the fading light, you see a taller creature in the distance, a white stripe on its stomach."_
+**Хранитель**: _"Вольфрам, ты входишь в колонию, проходя сквозь рой в поисках признаков королевы. Ты тратишь весь свой ход на поиски и не можешь совершить другое действие. Однако в угасающем свете ты видишь более высокое существо вдалеке, с белой полосой на животе."_
 
-**Wolfram**: _"Bingo. That's the one. A careful shot, that's all I need."_
+**Вольфрам**: _"Бинго. Это она. Нужен точный выстрел."_
 
-**Warden**: _"Standing amongst all the creatures, the sound becomes unbearable for both Freya and Wolfram. Please make a WIL save, each of you."_
+**Хранитель**: _"Стоя среди всех этих существ, звук становится невыносимым для Фреи и Вольфрама. Пожалуйста, сделайте спасбросок ВОЛ каждый."_
 
-**Freya**: _"Uh oh. I rolled a 15, a fail."_
+**Фрея**: _"Ох. Я выкинула 15, провал."_
 
-**Wolfram**: _"I roll an 11, a success!"_
+**Вольфрам**: _"Я выкинул 11, успех!"_
 
-**Warden**: _"Freya collapses on the ground, the noise in her ears has grown so loud it has become an explosion of agony. Wolfram, you grit your teeth and carry on. Lucius is unaffected."_
+**Хранитель**: _"Фрея падает на землю, шум в ее ушах стал таким громким, что превратился в взрыв агонии. Вольфрам, ты стискиваешь зубы и продолжаешь. Луций не затронут."_
 
-**Freya**: _"Eek. Do I lose my next turn?"_
+**Фрея**: _"Ик. Я теряю следующий ход?"_
 
-**Warden**: _"That's right, but you can try to succeed at a WIL save to snap out of it. A few of the creatures nearby begin to nibble at your clothes as you writhe around. Finally, they attack both you and Wolfram!"_
+**Хранитель**: _"Верно, но ты можешь попытаться успешно пройти спасбросок ВОЛ, чтобы прийти в себя. Несколько ближайших существ начинают грызть твою одежду, пока ты корчишься. Наконец, они атакуют и тебя, и Вольфрама!"_
 
-> As a detachment, the Traitor-Rats have both the _blast_ property and deal _enhanced_ damage. The Warden rolls a d12 twice, dealing 1 damage to Freya and 6 to Wolfram.
+> Как отряд, Предательские-Крысы обладают свойством _взрыв_ и наносят _усиленный_ урон. Хранитель кидает d12 дважды, нанося 1 урон Фрее и 6 Вольфраму.
 
-**Warden**: _"Freya, you do not have HP as you are prone. However, your leather armor has protected you from taking any damage from the rats nipping at your back. Wolfram, you take 6 damage, but your HP and armor absorb the bulk of it. Next time you might not be so lucky."_
+**Хранитель**: _"Фрея, у тебя нет ОЗ, так как ты лежишь. Однако твоя кожаная броня защищает тебя от урона от крыс, грызущих твою спину. Вольфрам, ты получаешь 6 урона, но твои ОЗ и броня поглощают большую часть. В следующий раз тебе может не так повезти."_
 
-**Wolfram**: "_That's OK, because there won't be a next time! I take aim at the taller creature and fire. I realize I have to roll a d4, but that's the best we've got!"_
+**Вольфрам**: _"Ничего, потому что следующего раза не будет! Я прицеливаюсь в более высокое существо и стреляю. Я понимаю, что должен кидать d4, но это лучшее, что у нас есть!"_
 
-**Freya**: "_All I can do is make a WIL save... and it's a success! Phew."_
+**Фрея**: _"Все, что я могу сделать, — это спасбросок ВОЛ... и это успех! Фух."_
 
-**Lucius**: _"I rush towards Freya and try to drag her out of that mess."_
+**Луций**: _"Я бегу к Фрее и пытаюсь вытащить ее из этой кучи."_
 
-> Wolfram rolls a 2, which is enough to deal damage to STR. The detachment must now make a Critical Damage save using its STR Attribute. The Warden rolls a 7, a fail.
+> Вольфрам кидает 2, что достаточно для нанесения урона СИЛ. Отряд теперь должен сделать спасбросок от Критического Урона, используя свой атрибут СИЛ. Хранитель кидает 7, провал.
 
-**Warden**: _"The crossbow bolt zings through the air, striking the white-furred creature in the heart. It screeches and keels over, and immediately the terrible noise stops, as the creatures begin to run off! Lucius, you pull Freya out of the danger zone just as she is coming around."_
+**Хранитель**: _"Болт арбалета проносится по воздуху, поражая существо с белым мехом в сердце. Оно визжит и падает, и сразу же ужасный шум прекращается, а существа начинают разбегаться! Луций, ты вытаскиваешь Фрею из опасной зоны как раз в тот момент, когда она приходит в себя."_
 
-**Wolfram**: _"Thank goodness that's done with. I'm going to go grab whatever I just shot, though. Might make for a good dinner."_ 
+**Вольфрам**: _"Слава богу, с этим покончено. Я пойду заберу то, во что только что выстрелил. Может, сойдет за хороший ужин."_
 
-> The party rests for the night, and dines well.
+> Группа отдыхает ночью и хорошо ужинает.

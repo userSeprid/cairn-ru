@@ -1,301 +1,302 @@
 ---
 layout: default
-title: Procedures
-parent: Player's Guide
-grand_parent: Second Edition
+title: Процедуры
+parent: Руководство игрока
+grand_parent: Второе издание
 ---
 
-# Procedures
+# Процедуры
 
-## Dungeon Exploration
+## Исследование подземелий
 
-### The Basics
+### Основы
 
-- The dungeon exploration cycle (see below) is divided into a series of **Turns**, **Actions**, and their consequences. 
-- On their **turn**, a character can move a distance equal to their torchlight's perimeter (about 40ft), and perform one **action**. Players can use their **action** to move up to three times that distance though that will increase the chance of triggering a roll on the [**Dungeon Events**](#dungeon-events) table.
-- The **Warden** should present obvious information about an area and its dangers freely and at no cost. Moving quickly or without caution may increase the chance of encountering a wandering monster, springing a trap, or triggering a roll on the [**Dungeon Events**](#dungeon-events) table.
+- Цикл исследования подземелий (см. ниже) делится на серию **ходов**, **действий** и их последствий.
+- В свой **ход** персонаж может переместиться на расстояние, равное периметру света факела (примерно 40 футов), и выполнить одно **действие**. Игроки могут использовать свое **действие** для перемещения на расстояние до трех таких дистанций, но это увеличивает вероятность срабатывания таблицы [**События подземелий**](#dungeon-events).
+- **Хранитель** должен предоставлять очевидную информацию об области и ее опасностях бесплатно и без усилий. Быстрое или неосторожное перемещение может увеличить шанс столкновения с бродячими монстрами, активации ловушки или срабатывания таблицы [**События подземелий**](#dungeon-events).
 
-> Although the term "dungeon" is used here, it can mean any dangerous locale (mansions, farmhouses, adventure site, etc).
+> Хотя здесь используется термин "подземелье", он может означать любое опасное место (особняки, фермы, места приключений и т.д.).
 
-### Dungeon Exploration Cycle
+### Цикл исследования подземелий
 
-1. The **Warden** describes the party's surroundings and any immediate dangers (combat, traps, surprises, etc.). The players then declare their character's intended movements and **actions**. 
-2. The Warden resolves the **actions** of each character simultaneously, along with any **actions** that are already in progress. Remember, the Die of Fate can be a useful tool whenever the Warden is in doubt!
-3. The players record any loss of resources and any new conditions (i.e. item use, _deprivation_, etc). The cycle then begins again. If appropriate, the **Warden** should roll on the [**Dungeon Events**](#dungeon-events) table. Keep common sense in mind when interpreting the results! 
+1. **Хранитель** описывает окружение группы и любые непосредственные опасности (бой, ловушки, сюрпризы и т.д.). Затем игроки объявляют предполагаемые перемещения и **действия** своих персонажей.
+2. Хранитель одновременно разрешает **действия** каждого персонажа, а также любые **действия**, которые уже находятся в процессе выполнения. Помните, что куб судьбы может быть полезным инструментом, когда Хранитель сомневается!
+3. Игроки фиксируют потерю ресурсов и любые новые состояния (например, использование предметов, _истощение_ и т.д.). Затем цикл начинается заново. При необходимости **Хранитель** должен бросить кубик на таблице [**События подземелий**](#dungeon-events). При интерпретации результатов учитывайте здравый смысл!
 
-### Dungeon Events
+### События подземелий
 
-Exploring a dungeon is always dangerous, and time must always be weighed against the risk of awakening the location's denizens, natural hazards, and worse.  
-When the party:
+Исследование подземелий всегда опасно, и время всегда следует соотносить с риском пробуждения обитателей локации, природных опасностей и худших угроз.  
+Когда группа:
 
-- Spends more than one dungeon cycle in a single room or location 
-- Moves quickly or haphazardly through a room
-- Moves into a new area, level, or zone
-- Creates a loud disturbance 
+- Проводит более одного цикла подземелий в одной комнате или локации
+- Быстро или беспорядочно перемещается через комнату
+- Переходит в новую область, уровень или зону
+- Создает громкий шум
 
-**Roll on the table below.**
+**Бросьте кубик на таблице ниже.**
 
-|       |                 |                                                                                                           |
-| :---: | :-------------: | :-------------------------------------------------------------------------------------------------------: |
-| **1** |  **Encounter**  |    Roll on an encounter table. Possibly **hostile**. (See [Reactions](/second-edition/players-guide/core-rules/#reactions).)    |
-| **2** |    **Sign**     |                  A clue, spoor, track, abandoned lair, scent, victim, etc is discovered.                  |
-| **3** | **Environment** |      Surroundings shift or escalate. Water rises, ceilings collapse, a ritual nears completion, etc.      |
-| **4** |    **Loss**     | Torches are blown out, an ongoing spell fizzles, etc. The party must resolve the effect before moving on. |
-| **5** | **Exhaustion**  |   The party must rest (triggering another roll on this table), add a **Fatigue**, or consume a ration.    |
-| **6** |    **Quiet**    |                          The party is left alone (and safe) for the time being.                           |
+|       |                  |                                                                                                                                  |
+|-------|:----------------:|:--------------------------------------------------------------------------------------------------------------------------------:|
+| **1** | **Столкновение** | Бросьте кубик на таблице встреч. Возможно, **враждебное**. (См. [Реакции](/second-edition/players-guide/core-rules/#reactions).) |
+| **2** |     **Знак**     |                         Обнаруживается подсказка, след, тропа, заброшенное логово, запах, жертва и т.д.                          |
+| **3** |  **Окружение**   |           Окружение меняется или усугубляется. Поднимается вода, рушатся потолки, ритуал близится к завершению и т.д.            |
+| **4** |    **Потеря**    |        Факелы гаснут, действующее заклинание исчезает и т.д. Группа должна устранить эффект, прежде чем двигаться дальше.        |
+| **5** |  **Истощение**   |           Группа должна отдохнуть (вызывая еще один бросок по этой таблице), добавить **Усталость** или съесть рацион.           |
+| **6** |    **Тишина**    |                                    Группа на время остается в одиночестве (и в безопасности).                                    |
 
-### Actions
+### Действия
 
-- **Actions** are any non-passive activities, such as _searching for traps_, _forcing open a door_, _listening for danger_, _disarming a trap_, _engaging an enemy in combat_, _casting a spell_, _dodging a trap_, _running away_, _resting_, etc. 
-- Some **actions** have special rules (see below), while others may take multiple **turns** to complete. 
-- Loud or noticeable **actions** may also trigger an **encounter** with the dungeon's denizens. 
+- **Действия** — это любые активные действия, такие как _поиск ловушек_, _взлом двери_, _прислушивание к опасности_, _обезвреживание ловушки_, _бой с врагом_, _произнесение заклинания_, _уклонение от ловушки_, _бегство_, _отдых_ и т.д.
+- Некоторые **действия** имеют специальные правила (см. ниже), в то время как другие могут занимать несколько **ходов** для завершения.
+- Громкие или заметные **действия** могут спровоцировать **столкновение** с обитателями подземелья.
 
-#### Searching
+#### Поиск
 
-- A character can spend a **turn** performing an _exhaustive_ search of **one** object or location in an area, revealing any relevant hidden treasure, traps, secret doors, etc. 
-- Larger rooms and difficult or complex dungeon terrain may take a few **turns** to properly search.
-- Searching a room _first_ is a safer way to explore the dungeon, but it has a steep cost: time.
+- Персонаж может потратить **ход** на _тщательный_ поиск **одного** объекта или локации в области, обнаруживая любые скрытые сокровища, ловушки, секретные двери и т.д.
+- Большие комнаты и сложный рельеф подземелья могут потребовать нескольких **ходов** для тщательного осмотра.
+- Сначала исследовать комнату — более безопасный способ изучения подземелья, но это требует значительных затрат времени.
 
-#### Resting
+#### Отдых
 
-- A character can spend a turn **resting** to restore all **HP**.
-- A light source and a _safe location_ are required to **rest**. Present or oncoming danger makes **rest** impossible.
-- **Resting** does not restore **Fatigue**, as it is impossible to safely **Make Camp** in a dungeon.
+- Персонаж может потратить ход на **отдых**, чтобы восстановить все **HP**.
+- Для **отдыха** требуется источник света и _безопасное место_. Присутствие или приближение опасности делает **отдых** невозможным.
+- **Отдых** не восстанавливает **Усталость**, так как в подземелье невозможно безопасно **Разбить лагерь**.
 
-## Panic
+## Паника
 
-- A character that is surrounded by enemies, enveloped by darkness, or facing their greatest fears may experience _panic_. A **WIL** **save** is typically required to avoid losing control and becoming _panicked_. 
-- A _panicked_ character must make a **WIL** **save** to overcome their condition as an **action** on their **turn**.
-- A _panicked_ character has 0 **HP**, does not act in the first round of combat, and all of their attacks are _impaired_.  
+- Персонаж, окруженный врагами, погруженный во тьму или столкнувшийся со своими величайшими страхами, может испытать _панику_. Обычно требуется **спасбросок ВОЛ** (**WIL**), чтобы избежать потери контроля и состояния _паники_.
+- Персонаж в состоянии _паники_ должен сделать **спасбросок ВОЛ**, чтобы преодолеть свое состояние в качестве **действия** на своем **ходу**.
+- Персонаж в состоянии _паники_ имеет 0 **HP**, не действует в первом раунде боя, и все его атаки _ослаблены_.
 
-### Dungeon Elements
+### Элементы подземелий
 
-#### Light
-- Torches and other radial sources of light illuminate 40ft of dungeon and beyond that only a dim outline of objects. Torches last until they are put out by a character or their environment.
-- A torch can be lit 3 times before permanently degrading. A lantern can be relit 6 times per oil can, but requires more inventory slots.
-- Characters without a light source may suffer from _panic_ until their situation is remedied. 
+#### Свет
 
-#### Doors
+- Факелы и другие радиальные источники света освещают 40 футов подземелья, за пределами чего видны лишь смутные очертания объектов. Факелы горят, пока не будут потушены персонажем или окружающей средой.
+- Факел можно зажечь 3 раза, прежде чем он окончательно износится. Лампа может быть зажжена 6 раз на одну канистру масла, но занимает больше слотов инвентаря.
+- Персонажи без источника света могут впасть в _панику_, пока их положение не будет исправлено.
 
-- Doors and entryways may be locked, stuck, or blocked entirely. Characters can try to force a door open (or wedge it shut) using available resources (spikes, glue) or through raw ability. 
-- The party's marching order determines who is most impacted by whatever lies beyond a door.
-- A character can detect, through careful observation (listening, smelling, etc.), signs of life and other hazards through nearby doors and walls.
+#### Двери
 
-#### Traps 
+- Двери и проходы могут быть заперты, заклинены или полностью заблокированы. Персонажи могут попытаться взломать дверь (или заклинить ее) с помощью доступных ресурсов (шипы, клей) или с использованием чистой силы.
+- Порядок марша группы определяет, кто наиболее подвержен влиянию того, что находится за дверью.
+- Персонаж может обнаружить признаки жизни и других опасностей за близлежащими дверями и стенами с помощью тщательного наблюдения (слушания, обоняния и т.д.).
 
-- A cautious character should be presented with any and all information that would allow them the opportunity to _avoid_ springing a trap. An unwitting character will trigger a trap according to the fiction, or otherwise will have a 2-in-6 chance.
-- **Traps** can usually be detected by carefully **searching** a room.
-- Damage from traps is taken from Attributes (usually **STR** or **DEX**) and _not_ from **HP**. Armor can reduce damage, but only if applicable (e.g. a shield would not reduce damage from noxious gas).
+#### Ловушки
 
-## Wilderness Exploration
+- Осторожный персонаж должен получить всю информацию, которая позволяет ему _избежать_ активации ловушки. Неосторожный персонаж активирует ловушку в соответствии с вымыслом или с вероятностью 2 из 6.
+- **Ловушки** обычно можно обнаружить, тщательно **исследуя** комнату.
+- Урон от ловушек снимается с атрибутов (обычно **СИЛ** или **ЛОВ**), а не с **HP**. Броня может уменьшить урон, но только если это применимо (например, щит не уменьшит урон от ядовитого газа).
 
-### Watches
+## Исследование дикой местности
 
-- A day is divided into three **watches**, called _morning_, _afternoon_, and _night_. 
-- Each character can choose _one_ [**Wilderness Action**](#wilderness-actions) per **watch**. 
-- If the characters split up, each group is treated as an independent entity.
+### Дозоры
 
-### Points
+- День делится на три **дозора**, называемых _утро_, _день_ и _ночь_.
+- Каждый персонаж может выбрать _одно_ [**Действие в дикой местности**](#wilderness-actions) за **дозор**.
+- Если персонажи разделяются, каждая группа рассматривается как независимая единица.
 
-- Potential destinations on a map are called **points**. 
-- One or more **watches** may be required to journey between two **points** on a map, depending on the path, terrain, weather, and party status.
-- The party has a rough idea of the challenges involved to get to their destination, but rarely any specifics. 
+### Точки
 
-### Travel Duration
+- Потенциальные пункты назначения на карте называются **точками**.
+- Для путешествия между двумя **точками** на карте может потребоваться один или несколько **дозоров**, в зависимости от пути, местности, погоды и состояния группы.
+- Группа имеет общее представление о сложностях пути к месту назначения, но редко знает детали.
 
-Travel time in Cairn is counted in watches, divided into three eight-hour segments per day. However, as most parties elect to spend the third watch of the day resting, one can use "days" as a shorthand for travel time.
+### Продолжительность путешествия
 
-To determine the distance between two points, combine all penalties from the path, terrain, and weather difficulty tables, taking into account any changes to those elements along the route. For travel via waterways, refer to the surrounding terrain difficulty. For especially vast terrain, assign a penalty of up to +2 watches to the journey.
+Время путешествия в Cairn измеряется в дозорах, разделенных на три восьмичасовых сегмента в день. Однако, поскольку большинство групп предпочитают отдыхать в третий дозор дня, можно использовать "дни" как сокращение для времени путешествия.
 
-The weather, terrain, darkness, injured party members, and other obstacles can impact travel or even make it impossible! In some cases, the party may need to add **Fatigue** or expend resources in order to sustain their pace. Mounts, guides, and maps can increase the party’s travel speed or even negate certain penalties.
+Чтобы определить расстояние между двумя точками, сложите все штрафы из таблиц сложности пути, местности и погоды, учитывая любые изменения этих элементов на маршруте. Для путешествий по водным путям ориентируйтесь на сложность окружающей местности. Для особенно обширных территорий добавьте штраф до +2 дозоров к путешествию.
 
-### Path Difficulty
+Погода, местность, темнота, раненые члены группы и другие препятствия могут повлиять на путешествие или даже сделать его невозможным! В некоторых случаях группе может потребоваться добавить **Усталость** или потратить ресурсы, чтобы поддерживать темп. Лошади, проводники и карты могут увеличить скорость передвижения группы или даже нейтрализовать определенные штрафы.
 
-|            |             |                          |
-| ---------- | ----------- | ------------------------ |
-| **Path**   | **Penalty** | **Odds of Getting Lost** |
-| Roads      | None        | None                     |
-| Trails     | +1 Watch    | 2-in-6                   |
-| Wilderness | +2 Watches  | 3-in-6                   |
+### Сложность пути
 
-|                   |             |
-| ----------------- | ----------- |
-| **Path Distance** | **Penalty** |
-| Short             | +1 Watch    |
-| Medium            | +2 Watches  |
-| Long              | +3 Watches  |
+|                 |             |                      |
+|-----------------|-------------|----------------------|
+| **Путь**        | **Штраф**   | **Шанс заблудиться** |
+| Дороги          | Отсутствует | Отсутствует          |
+| Тропы           | +1 Дозор    | 2 из 6               |
+| Дикая местность | +2 Дозора   | 3 из 6               |
 
-## Terrain Difficulty
+|                |           |
+|----------------|-----------|
+| **Длина пути** | **Штраф** |
+| Короткий       | +1 Дозор  |
+| Средний        | +2 Дозора |
+| Длинный        | +3 Дозора |
 
-|                |                               |             |                                                                                                       |
-| -------------- | ----------------------------- | ----------- | ----------------------------------------------------------------------------------------------------- |
-| **Difficulty** | **Terrain**                   | **Penalty** | **Factors**                                                                                           |
-| **Easy**       | **Plains, plateaus, valleys** | none        | _Safe areas for rest, fellow travelers, good visibility_                                              |
-| **Tough**      | **Forests, deserts, hills**   | +1 Watch    | _Wild animals, flooding, broken equipment, falling rocks, unsafe shelters, hunter's traps_            |
-| **Perilous**   | **Mountains, jungles, swamp** | +2 Watches  | _Quicksand, sucking mud, choking vines, unclean water, poisonous plants and animals, poor navigation_ |
+## Сложность местности
 
-### Weather
+|               |                            |             |                                                                                                               |
+|---------------|----------------------------|-------------|---------------------------------------------------------------------------------------------------------------|
+| **Сложность** | **Местность**              | **Штраф**   | **Факторы**                                                                                                   |
+| **Легкая**    | **Равнины, плато, долины** | Отсутствует | _Безопасные места для отдыха, попутчики, хорошая видимость_                                                   |
+| **Сложная**   | **Леса, пустыни, холмы**   | +1 Дозор    | _Дикие животные, наводнения, поломанное снаряжение, падающие камни, небезопасные укрытия, ловушки охотников_  |
+| **Опасная**   | **Горы, джунгли, болота**  | +2 Дозора   | _Зыбучие пески, вязкая грязь, удушающие лианы, нечистая вода, ядовитые растения и животные, плохая навигация_ |
 
-Each day, the Warden should roll on the weather table for the appropriate season. If the "**Extreme**" weather result is rolled twice in a row, the weather turns to "**Catastrophic**". A squall becomes a hurricane, a storm floods the valley, etc.
+### Погода
 
-#### Weather Type
+Каждый день Хранитель должен бросить кубик на таблице погоды для соответствующего сезона. Если результат "**Экстремальная**" погода выпадает дважды подряд, погода становится "**Катастрофической**". Шквал превращается в ураган, буря затопляет долину и т.д.
 
-|        |            |            |            |            |
-| :----: | :--------: | :--------: | :--------: | :--------: |
-| **d6** | **Spring** | **Summer** |  **Fall**  | **Winter** |
-| **1**  |    Nice    |    Nice    |    Fair    |    Fair    |
-| **2**  |    Fair    |    Nice    |    Fair    | Unpleasant |
-| **3**  |    Fair    |    Fair    | Unpleasant | Inclement  |
-| **4**  | Unpleasant | Unpleasant | Inclement  | Inclement  |
-| **5**  | Inclement  | Inclement  | Inclement  |  Extreme   |
-| **6**  |  Extreme   |  Extreme   |  Extreme   |  Extreme   |
+#### Тип погоды
 
-#### Weather Difficulty
+|        |               |               |               |               |
+|:------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| **d6** |   **Весна**   |   **Лето**    |   **Осень**   |   **Зима**    |
+| **1**  |    Хорошая    |    Хорошая    |  Приемлемая   |  Приемлемая   |
+| **2**  |  Приемлемая   |    Хорошая    |  Приемлемая   |  Неприятная   |
+| **3**  |  Приемлемая   |  Приемлемая   |  Неприятная   |   Ненастная   |
+| **4**  |  Неприятная   |  Неприятная   |   Ненастная   |   Ненастная   |
+| **5**  |   Ненастная   |   Ненастная   |   Ненастная   | Экстремальная |
+| **6**  | Экстремальная | Экстремальная | Экстремальная | Экстремальная |
 
-|                  |                                                                                                         |                                                           |
-| :--------------: | ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-|   **Weather**    | **Effect**                                                                                              | **Examples**                                              |
-|     **Nice**     | Favorable conditions for travel.                                                                        | _Clear skies, sunny_                                      |
-|     **Fair**     | Favorable conditions for travel.                                                                        | _Overcast, breezy_                                        |
-|  **Unpleasant**  | Add a **Fatigue** _or_ add one **watch** to the journey.                                                | _Gusting winds, rain showers, sweltering heat, chill air_ |
-|  **Inclement**   | Add a **Fatigue** _or_ add **+1 watch**. Increase terrain **Difficulty** by a step.  | _Thunderstorms, lightning, rain, muddy ground_           |
-|   **Extreme**    | Add a **Fatigue** _and_ add **+1 watch**. Increase terrain **Difficulty** by a step. | _Blizzards, freezing winds, flooding, mud slides_         |
-| **Catastrophic** | Most parties cannot travel under these conditions.                                                      | _Tornados, tidal waves, hurricane, volcanic eruption_     |
+#### Сложность погоды
 
-### Wilderness Exploration Cycle
+|                      |                                                                                                        |                                                      |
+|:--------------------:|--------------------------------------------------------------------------------------------------------|------------------------------------------------------|
+|      **Погода**      | **Эффект**                                                                                             | **Примеры**                                          |
+|     **Хорошая**      | Благоприятные условия для путешествия.                                                                 | _Ясное небо, солнечно_                               |
+|    **Приемлемая**    | Благоприятные условия для путешествия.                                                                 | _Облачно, ветрено_                                   |
+|    **Неприятная**    | Добавить **Усталость** _или_ добавить один **дозор** к путешествию.                                    | _Порывы ветра, ливни, палящий зной, холодный воздух_ |
+|    **Ненастная**     | Добавить **Усталость** _или_ добавить **+1 дозор**. Увеличить **Сложность** местности на один уровень. | _Грозы, молнии, дождь, грязная почва_                |
+|  **Экстремальная**   | Добавить **Усталость** _и_ добавить **+1 дозор**. Увеличить **Сложность** местности на один уровень.   | _Метели, ледяные ветра, наводнения, оползни_         |
+| **Катастрофическая** | Большинство групп не могут путешествовать в таких условиях.                                            | _Торнадо, цунами, ураган, извержение вулкана_        |
 
-1. The **Warden** describes the current **point** or **region** on the map and how the path, weather, terrain, or party status might affect **travel speed**. The party plots or adjusts a given course towards their destination. 
-2. Each party member chooses a single **Wilderness Action**. The **Warden** narrates the results and then rolls on the [**Wilderness Events**](#wilderness-events) table. The party responds to the results.
-3. The **players** and the **Warden** record any loss of resources and new conditions (i.e. torch use, _deprivation_, etc), and the cycle repeats. 
+### Цикл исследования дикой местности
 
-### Wilderness Events
+1. **Хранитель** описывает текущую **точку** или **регион** на карте и как путь, погода, местность или состояние группы могут повлиять на **скорость путешествия**. Группа прокладывает или корректирует курс к месту назначения.
+2. Каждый член группы выбирает одно **Действие в дикой местности**. **Хранитель** описывает результаты и затем бросает кубик на таблице [**События дикой местности**](#wilderness-events). Группа реагирует на результаты.
+3. **Игроки** и **Хранитель** фиксируют потерю ресурсов и новые состояния (например, использование факела, _истощение_ и т.д.), и цикл повторяется.
 
-|       |                 |                                                                                                                                                                                                                            |
-| ----- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **Encounter**   | Roll on an encounter table for that terrain type or location. Don’t forget to roll for NPC [reactions](/second-edition/players-guide/core-rules.md/#reactions) if applicable.                                                                               |
-| **2** | **Sign**        | The party discovers a clue, spoor, or indication of a nearby encounter, locality, hidden feature, or information about a nearby area.                                                                                      |
-| **3** | **Environment** | A shift in weather or terrain.                                                                                                                                                                                             |
-| **4** | **Loss**        | The party is faced with a choice that costs them a resource (rations, tools, etc), time, or effort.                                                                                                                        |
-| **5** | **Exhaustion**  | The party encounters a barrier, forcing effort, care or delays. This might mean spending extra time (and an additional **Wilderness Action**) or adding **Fatigue** to the PC's inventory to represent their difficulties. |
-| **6** | **Discovery**   | The party finds food, treasure, or other useful resources. The **Warden** can instead choose to reveal the primary feature of the area.                                                                                    |
+### События дикой местности
 
-### Wilderness Elements
+|       |                  |                                                                                                                                                                                                                                                                   |
+|-------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Столкновение** | Бросьте кубик на таблице встреч для этого типа местности или локации. Не забудьте бросить кубик для [реакций](/second-edition/players-guide/core-rules.md/#reactions) NPC, если применимо.                                                                        |
+| **2** | **Знак**         | Группа обнаруживает подсказку, след или указание на близкое столкновение, локацию, скрытую особенность или информацию о близлежащей области.                                                                                                                      |
+| **3** | **Окружение**    | Изменение погоды или местности.                                                                                                                                                                                                                                   |
+| **4** | **Потеря**       | Группа сталкивается с выбором, который стоит им ресурса (рационы, инструменты и т.д.), времени или усилий.                                                                                                                                                        |
+| **5** | **Истощение**    | Группа сталкивается с барьером, требующим усилий, осторожности или задержек. Это может означать трату дополнительного времени (и дополнительного **Действия в дикой местности**) или добавление **Усталости** в инвентарь персонажа для представления трудностей. |
+| **6** | **Открытие**     | Группа находит еду, сокровища или другие полезные ресурсы. **Хранитель** может вместо этого раскрыть основную особенность области.                                                                                                                                |
 
-#### Night
+### Элементы дикой местности
 
-- The party can choose to travel during the night and rest during the day, but night travel is far slower and more treacherous!
-- Traveling at night is always more dangerous! The **Warden** should roll _twice_ on the [**Wilderness Events**](#wilderness-events) table.
-- Some terrain and weather may be easier to traverse at night (desert, for example). The **Warden** should balance these challenges along with any other.
+#### Ночь
 
-#### Sleep
+- Группа может выбрать путешествие ночью и отдых днем, но ночное путешествие намного медленнее и опаснее!
+- Путешествие ночью всегда более рискованно! **Хранитель** должен бросить _дважды_ на таблице [**События дикой местности**](#wilderness-events).
+- Некоторые местности и погода могут быть легче преодолимы ночью (например, пустыня). **Хранитель** должен сбалансировать эти вызовы с любыми другими.
 
-- The last **watch** of the day is typically reserved for the [**Make Camp**](#make-camp) action.
-- Characters typically need to sleep each day. Anything beyond a minor interruption can negate or cancel the benefits of sleep.
-- If the party skips the **Make Camp** action, they each add a **Fatigue** to their inventory and are _deprived_. Additionally, traveling when sleep-deprived raises the terrain **Difficulty** by a step (i.e. _Easy_ becomes _Tough_).
+#### Сон
 
-#### Light
+- Последний **дозор** дня обычно предназначен для действия [**Разбить лагерь**](#make-camp).
+- Персонажам обычно нужно спать каждый день. Любое, даже незначительное, прерывание может свести на нет или отменить пользу сна.
+- Если группа пропускает действие **Разбить лагерь**, каждый добавляет **Усталость** в свой инвентарь и становится _истощенным_. Кроме того, путешествие в состоянии истощения сна повышает **Сложность** местности на один уровень (например, _Легкая_ становится _Сложной_).
 
-- Torches and other radial sources of light illuminate 40ft ahead of the party, but beyond that only provides a dim outline of objects.
-- Characters without a light source may suffer from _panic_ until their situation is remedied. 
-- Environmental conditions (sudden gusts of wind, dust, water, etc.) can easily blow out a torch.
+#### Свет
 
-##### Light Sources
+- Факелы и другие радиальные источники света освещают 40 футов впереди группы, но за пределами этого дают лишь смутные очертания объектов.
+- Персонажи без источника света могут впасть в _панику_, пока их положение не будет исправлено.
+- Экологические условия (внезапные порывы ветра, пыль, вода и т.д.) могут легко погасить факел.
 
-- A torch can be lit 3 times before degrading. 
-- A lantern can be relit indefinitely but requires a separate oil can (6 uses).
+##### Источники света
 
-### Wilderness Actions
+- Факел можно зажечь 3 раза, прежде чем он износится.
+- Лампа может быть зажжена бесконечно, но требует отдельной канистры масла (6 использований).
 
-#### Travel
+### Действия в дикой местности
 
-- Travel begins. Obvious locations, features, and terrain of nearby areas are revealed according to their distance. This action is typically taken by the entire party as one.
-- The party rolls 1d6 to see if they get lost along the way. This risk can increase or decrease, depending on path **Difficulty**, maps, party skills, and guides.
-- If lost, the party may need to spend a **Wilderness Action** to recover their way. Otherwise, the party reaches the next **point** along their route. 
+#### Путешествие
 
-> Remember to compare the results of getting lost to the relevant path **Difficulty**. 
+- Начинается путешествие. Очевидные локации, особенности и местность близлежащих областей раскрываются в зависимости от их расстояния. Это действие обычно выполняется всей группой одновременно.
+- Группа бросает 1d6, чтобы узнать, не заблудились ли они по пути. Этот риск может увеличиваться или уменьшаться в зависимости от **Сложности пути**, карт, навыков группы и проводников.
+- Если группа заблудилась, ей может потребоваться потратить **Действие в дикой местности**, чтобы найти дорогу. В противном случае группа достигает следующей **точки** на своем маршруте.
 
-#### Explore
+> Не забудьте сравнить результаты заблудиться с соответствующей **Сложностью пути**.
 
-- One or more party members search a large area, searching for hidden features, scouting ahead, or treading carefully.
-- A Location (shelter, village, cave, etc.) or Feature (geyser, underground river, beached ship, etc.) is discovered.
-- The **Travel** action is still required to _leave_ the current area, even if it has been completely explored.
+#### Исследование
 
-#### Supply
+- Один или несколько членов группы исследуют большую область, ища скрытые особенности, разведывая вперед или осторожно продвигаясь.
+- Обнаруживается локация (укрытие, деревня, пещера и т.д.) или особенность (гейзер, подземная река, выброшенный на берег корабль и т.д.).
+- Для _покидания_ текущей области все еще требуется действие **Путешествие**, даже если она полностью исследована.
 
-- One or more party members may hunt, fish, or forage for food, collecting 1d4 **Rations** (3 uses each). The chance of a greater bounty increases with each additional participant (e.g. 1d4 becomes 1d6, up to a maximum of 1d12). 
-- Relevant experience or equipment may also increase the bounty collected.
-- The party may encounter homes and small villages, spending gold and a full **watch** to resupply. 
+#### Снабжение
 
-#### Make Camp
+- Один или несколько членов группы могут охотиться, ловить рыбу или собирать пищу, собирая 1d4 **Рациона** (по 3 использования каждый). Шанс на большую добычу увеличивается с каждым дополнительным участником (например, 1d4 становится 1d6, максимум до 1d12).
+- Соответствующий опыт или снаряжение также могут увеличить собранную добычу.
+- Группа может столкнуться с домами и небольшими деревнями, тратя золото и полный **дозор** на пополнение запасов.
 
-- The party stops to set up camp in the wilds. Each party member (and their mounts) consumes a **Ration**.
-- A **lookout rotation** is set so that the party can sleep unmolested. A smaller party may need to risk sleeping unguarded or switch off sleeping over multiple days.
-- Party members that were able to rest remove all of **Fatigue** from their inventory.
+#### Разбить лагерь
 
-## Downtime
+- Группа останавливается, чтобы разбить лагерь в дикой местности. Каждый член группы (и их лошади) потребляет **Рацион**.
+- Устанавливается **ротация дозорных**, чтобы группа могла спать без помех. Меньшая группа может рисковать спать без охраны или чередовать сон в течение нескольких дней.
+- Члены группы, которые смогли отдохнуть, убирают всю **Усталость** из своего инвентаря.
 
-Between game sessions, players can engage in a variety of activities such as research, following up on leads, improving skills, or building relationships. A PC is limited to one **Downtime Action** at a time. These actions cannot be undertaken in unsafe conditions or while a character is in recovery. A character cannot perform an action if it would put their safety at risk.
+## Простой
 
-### Milestones
+Между игровыми сессиями игроки могут заниматься различными видами деятельности, такими как исследования, отслеживание зацепок, улучшение навыков или развитие отношений. Персонаж ограничен одним **Действием в простой** за раз. Эти действия невозможно выполнять в небезопасных условиях или во время восстановления персонажа. Персонаж не может выполнять действие, если оно подвергает его безопасность риску.
 
-For activities requiring multiple steps, the **Warden** assigns 1-5 **Milestones** for players to track progress. Each **Milestone** represents a comprehensive, non-interactive task. The **Warden** may present different strategies to achieve these goals, each with distinct **Milestones**. Depending on the unfolding events in the game, the **Warden** is also empowered to introduce new **Milestones** or discard existing ones.
+### Вехи
 
-### Costs
+Для активностей, требующих нескольких шагов, **Хранитель** назначает от 1 до 5 **Вех** для отслеживания прогресса игроками. Каждая **Веха** представляет собой комплексную, неинтерактивную задачу. **Хранитель** может предложить разные стратегии для достижения этих целей, каждая с собственными **Вехами**. В зависимости от развития событий в игре **Хранитель** также вправе вводить новые **Вехи** или отменять существующие.
 
-PCs can complete individual **Milestones** by taking a **Downtime Action** and paying its respective **Cost**. If a character is unable to pay the **Cost**, they may have to find some other way to achieve their goal. A few examples of **Cost**: 
-- **Gold**: Direct payment of gold from a character's inventory.
-- **Resources**: Non-monetary costs such as material goods, specific common items, and so on. 
-- **Reputation**: Betting on a character's renown, personality, presence, social connections, etc.
-- **Loss**: Offering something specific and unique. A finger, a soul, a **Relic**, etc.
+### Затраты
 
-Some **Costs** can be reduced or disregarded through character skills, connections, or force of will. For example, a PC may have already acquired the necessary reputation to gain access to a renowned institution, and thus the **cost** is abated. On the other hand, another character may not be so lucky and must rely on their force of personality instead. In this case, the Warden should state the risk (a permanent ban on entry, a loss of reputation, etc.). The PC then makes a **WIL** save; on a success, the cost is either reduced or avoided entirely. 
+Персонажи могут завершать отдельные **Вехи**, выполняя **Действие в простой** и оплачивая соответствующую **Затрату**. Если персонаж не может оплатить **Затрату**, ему придется искать другой способ достижения цели. Несколько примеров **Затрат**:
+- **Золото**: Прямая оплата золотом из инвентаря персонажа.
+- **Ресурсы**: Нематериальные затраты, такие как материальные товары, определенные обычные предметы и т.д.
+- **Репутация**: Ставка на известность персонажа, личность, присутствие, социальные связи и т.д.
+- **Потеря**: Предложение чего-то конкретного и уникального. Палец, душа, **Реликвия** и т.д.
 
-## Downtime Actions
+Некоторые **Затраты** могут быть уменьшены или отменены благодаря навыкам персонажа, связям или силе воли. Например, персонаж может уже иметь необходимую репутацию для доступа к известному учреждению, и, таким образом, **Затрата** отменяется. С другой стороны, другому персонажу может не повезти, и ему придется полагаться на силу личности. В этом случае Хранитель должен указать риск (постоянный запрет на вход, потеря репутации и т.д.). Персонаж затем делает **спасбросок ВОЛ**; в случае успеха затрата либо уменьшается, либо полностью избегается.
 
-The following activities represent some of the most common **Downtime Actions** a players can choose. The **Warden** can also create custom actions based on the needs of play.
+## Действия в простой
 
-### Research
+Следующие действия представляют некоторые из наиболее распространенных **Действий в простой**, которые могут выбрать игроки. **Хранитель** также может создавать пользовательские действия в зависимости от потребностей игры.
 
-A PC investigates a question about a bit of lost or forgotten lore, the location of a lost item, the whereabouts of an important NPC, and so on. To take this action, the player must have a clearly formulated question they'd like to answer and a **Source** of knowledge in the game world that their character can interact with. If the PC does not have a **Source**, then they can spend a **Downtime Action** trying to find one. There is no guarantee that they will be successful. Once a question is posed and an appropriate **Source** has been identified, the **Warden** should provide any **Milestones** and associated **Costs**. 
+### Исследование
 
-#### Questions
+Персонаж исследует вопрос о потерянных или забытых знаниях, местонахождении утраченного предмета, местоположении важного NPC и т.д. Для выполнения этого действия игрок должен иметь четко сформулированный вопрос, который он хотел бы разрешить, и **Источник** знаний в игровом мире, с которым его персонаж может взаимодействовать. Если у персонажа нет **Источника**, он может потратить **Действие в простой**, пытаясь его найти. Нет гарантии, что он будет успешен. Как только вопрос поставлен и подходящий **Источник** найден, **Хранитель** должен предоставить любые **Вехи** и связанные с ними **Затраты**.
 
-As always, the question must come from an experience that occurred during play.
+#### Вопросы
 
-**Examples:**
+Как всегда, вопрос должен основываться на опыте, полученном во время игры.
 
-- "Where is the **Lost Temple of East Nipoor**?" 
-- "Who in **Fortune City** might know how to crack an ancient vault?"
-- "Where can I find the cure to **curly sickness**?" 
+**Примеры:**
 
-#### Sources
+- "Где находится **Затерянный Храм Восточного Нипура**?"
+- "Кто в **Городе Фортуны** может знать, как взломать древний сейф?"
+- "Где можно найти лекарство от **кудрявой болезни**?"
 
-A **Source** is a person, place, faction, or entity that holds either a part or whole answer that the character seeks. They can be NPCs, Factions, spirits, or even other PCs. 
+#### Источники
 
-##### Examples: 
+**Источник** — это человек, место, фракция или сущность, обладающая частью или всей искомой информацией. Это могут быть NPC, фракции, духи или даже другие персонажи.
 
-- **Kewr the Mouth**, a frequent contact for the **Conclave of Merchants**. Despite their excellent relationship with this faction, asking for help in an illicit activity might come at a high cost.
-- A **Woodwose** who makes his home deep in the **Forest of Knives**. The party encountered him in an earlier expedition and the meeting did not end well. Still, he is said to know the nature of every herb and their healing properties.
-- The **Temple of Puppets**, a nomadic circus troupe who have travelled the known and unknown lands. The party assisted one of their members during the **Rain of Fire**, when even the creatures of the Wood were preparing to flee their homes. If anyone has heard of forgotten places, it's them.
+##### Примеры:
 
-### Training
+- **Кьюр Рот**, частый контакт для **Конклава Торговцев**. Несмотря на отличные отношения с этой фракцией, просьба о помощи в незаконной деятельности может обойтись дорого.
+- **Лесной Человек**, живущий глубоко в **Лесу Ножей**. Группа встретила его во время предыдущей экспедиции, и встреча закончилась неудачно. Тем не менее, говорят, что он знает природу каждой травы и их целебные свойства.
+- **Храм Кукол**, кочевая цирковая труппа, путешествующая по известным и неизвестным землям. Группа помогла одному из их членов во время **Огненного Дождя**, когда даже существа Леса готовились покинуть свои дома. Если кто и слышал о забытых местах, то это они.
 
-A character can improve their skills with an item or ability, with clear narrative or mechanical results. They might be interested in dealing greater damage with a particular weapon, decreasing their chances of getting lost in rough weather, or learning to read the languages of the ancients. A PC might spend multiple **Downtime Actions** sparring with a particular weapon, improving their skills week by week. Or they may need to travel to the home of a distant sage, improving themselves through short but intense study.
+### Тренировка
 
-The player must describe precisely what they'd like to improve and a **Master** whom they might train with. And of course, the character's inspiration to improve should come from an experience in play. The **Warden** should provide any **Milestones** and associated **Costs**. 
+Персонаж может улучшить свои навыки с предметом или способностью, с четкими повествовательными или механическими результатами. Они могут быть заинтересованы в нанесении большего урона определенным оружием, снижении шансов заблудиться в плохую погоду или изучении языков древних. Персонаж может потратить несколько **Действий в простой**, тренируясь с конкретным оружием, улучшая свои навыки неделя за неделей. Или им может потребоваться отправиться в дом далекого мудреца, совершенствуя себя через короткое, но интенсивное обучение.
 
-**Examples:**
+Игрок должен точно описать, что он хочет улучшить, и **Мастера**, с которым он может тренироваться. И, конечно, вдохновение персонажа для улучшения должно исходить из опыта в игре. **Хранитель** должен предоставить любые **Вехи** и связанные с ними **Затраты**.
 
-- **The Two-Handed Parry**: When fighting with one hand free, a PC's HP temporarily increases by 1d4. The party took on a hireling from the **Cratered Lands**, whose fighters emphasize avoiding enemy attacks. She has agreed to train anyone who can best her in hand to hand combat.
-- **Herbology**: Given proper ingredients, a PC can create a **Healing Salve** (restores 4 STR) as a **Downtime Action**. After receiving care from an elderly herbalist in the **Verdant Glades**, the wounded PC asked to be trained in the healing arts. The **Master** has agreed, but asked that they collect three rare herbs before training can begin. 
-- **Troutmaster**: When taking the Supply **Action**, **Rations** gathered near cold freshwater sources increase by one step (e.g. 1d4 becomes 1d6). The party escorted a stranded naturalist from the famously dreadful **Silver Wastes** safely back to the city. As thanks, she has offered to train a PC to identify and capture a common lakefish that frequents colder waters.
+**Примеры:**
 
-### Strengthening Ties
+- **Парирование двумя руками**: Когда персонаж сражается с одной свободной рукой, его **HP** временно увеличивается на 1d4. Группа наняла помощника из **Кратерных Земель**, чьи бойцы делают упор на избегание атак врагов. Она согласилась обучать любого, кто сможет победить ее в рукопашном бою.
+- **Травоведение**: При наличии подходящих ингредиентов персонаж может создать **Целебную Мазь** (восстанавливает 4 СИЛ) в качестве **Действия в простой**. После получения помощи от пожилого травника в **Зеленых Полянах**, раненый персонаж попросил обучить его искусству исцеления. **Мастер** согласился, но попросил собрать три редкие травы, прежде чем начнется обучение.
+- **Мастер форели**: При выполнении действия **Снабжение** **Рационы**, собранные у холодных пресноводных источников, увеличиваются на один шаг (например, 1d4 становится 1d6). Группа сопроводила застрявшего натуралиста из печально известных **Серебряных Пустошей** обратно в город. В знак благодарности она предложила обучить персонажа определять и ловить обычную озерную рыбу, обитающую в холодных водах.
 
-A character fosters a connection with an NPC or Faction in the game world. First, they must identify the entity with whom they wish to strengthen ties, as well as a specific **intent** (e.g., building trust, mending a friendship, seeking membership in a Faction, forming an alliance, and so on). The **Warden** then provides concrete measures (described as **Milestones** and **Costs**) that the PC can undertake to advance the relationship. With each completed **Milestone**, the **Warden** describes how the PC's relationship has grown or changed. 
+### Укрепление связей
 
-**Examples:**
+Персонаж развивает связь с NPC или фракцией в игровом мире. Сначала они должны определить сущность, с которой хотят укрепить связь, а также конкретное **намерение** (например, построение доверия, восстановление дружбы, стремление к членству во фракции, формирование альянса и т.д.). Затем **Хранитель** предоставляет конкретные меры (описанные как **Вехи** и **Затраты**), которые персонаж может предпринять для продвижения отношений. С каждой завершенной **Вехой** **Хранитель** описывает, как отношения персонажа выросли или изменились.
 
-- After returning from an unsuccessful delve into the **Roots**, a PC discovers that they'd unknowingly brought along a stowaway: an eyeless devourer, barely hatched. They decide to keep the creature and train it in secret. 
-- During a play session, a PC becomes friendly with an agent of the **Order of the Helm**. Impressed by the Order's values, the PC asks what the requirements are to join.
-- An agent for a powerful faction dies during the **Battle of Frogs** while under the party's care. Now those responsible wish to provide redress, so that the party can once again perform tasks for that faction.
+**Примеры:**
+
+- Вернувшись из неудачного похода в **Корни**, персонаж обнаруживает, что невольно прихватил с собой безбилетника: только что вылупившегося безглазого пожирателя. Они решают оставить существо и тайно его обучать.
+- Во время игровой сессии персонаж подружился с агентом **Ордена Шлема**. Впечатленный ценностями Ордена, персонаж спрашивает, каковы требования для вступления.
+- Агент могущественной фракции погиб во время **Битвы Жаб**, находясь под опекой группы. Теперь виновные желают возместить ущерб, чтобы группа могла снова выполнять задания для этой фракции.

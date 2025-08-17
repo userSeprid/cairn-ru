@@ -5,42 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Rill Runner
+# Речной Странник
 
-> You sing the stories of rivers and lakes, your talents soothing friends and the elements alike. You've seen more than most, but somehow it never seems to be enough.
+> Вы поете истории рек и озер, ваши таланты успокаивают друзей и стихии. Вы видели больше, чем многие, но вам всегда кажется, что этого недостаточно.
 
-## Names
+## Имена
 
-Gale, Piper, Brook, Adair, Stone, Dale, Wren, Cliff, Rain, Robin
+Гейл, Пайпер, Брук, Адайр, Стоун, Дейл, Рен, Клифф, Рейн, Робин
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Water Shoes
-- Brigandine (1 Armor, _bulky_)
-- Compass
-- Dagger (d6)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Водные ботинки
+- Бригандина (1 броня, _громоздкая_)
+- Компас
+- Кинжал (d6)
 
-## What songs are you best known for? Roll 1d6:
+## Какие песни принесли вам известность? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                                                          |
-| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | _The Tinker's Two-Step_. A humorous fairy tale about a gift-giving traveler. Start with a **Reed Whistle**. Anyone in earshot must pass a WIL save to perform an act of violence.                                                       |
-| **2** | _The Sylph and Her Lover_. A bawdy tale of lost love. Start with a **Breeze Knot** (3 charges). Creates a strong breeze. **Recharge**: Tie it to a mast during a storm.                                                         |
-| **3** | _Harper's Devotion_. A sad, short tale about a musician that falls in love with a star. Start with a **Celestial Lute**. Reveals the constellations above, no matter the weather.                                                              |
-| **4** | _The Reed Fisher_. A celebrated song about a massive carp that always seems to get away. Begin with a spool of **River Twine** (5 uses). Each dip into the river guarantees a catch, though it might not be pleasant.                              |
-| **5** | _Song of the Silver Stream_. A wordless lullaby that mimics flowing water. Take a **Stone Flute** that can calm almost any river.                                                                                             |
-| **6** | _The Thrush and the Meadow_. A moody tale told in alternating chorus. Start with a **Feather Quill** (1 use, _petty_). A map drawn with this quill reveals the most expedient course between any two points. |
+|       |                                                                                                                                                                                                                        |
+|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | _Двушаг Тинкера_. Юмористическая сказка о дарующем подарки страннике. Начните с **Тростникового свистка**. Все, кто слышит его, должны пройти проверку ВОЛ, чтобы совершить акт насилия.                               |
+| **2** | _Сильфида и ее возлюбленный_. Похабная история о потерянной любви. Начните с **Узла ветра** (3 заряда). Создает сильный ветер. **Перезарядка**: Привяжите его к мачте во время шторма.                                 |
+| **3** | _Преданность Харпера_. Грустная короткая история о музыканте, влюбленном в звезду. Начните с **Небесной лютни**. Показывает созвездия над головой, независимо от погоды.                                               |
+| **4** | _Рыбак Тростника_. Прославленная песня о гигантском карпе, который всегда ускользает. Начните с катушки **Речной бечевы** (5 использований). Каждое погружение в реку гарантирует улов, хотя он может быть неприятным. |
+| **5** | _Песнь Серебряного Потока_. Бессловесная колыбельная, имитирующая текущую воду. Возьмите **Каменную флейту**, которая успокаивает почти любую реку.                                                                    |
+| **6** | _Дрозд и Луг_. Мрачная история, рассказанная в чередующемся хоре. Начните с **Перьевого пера** (1 использование, _мелочь_). Карта, нарисованная этим пером, показывает самый быстрый путь между двумя точками.         |
 
-## What pays your way across the land? Roll 1d6:
+## Что оплачивает ваши путешествия по землям? Бросьте 1d6:
 
-|       |                     |                                                                                                                                             |
-| ----- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **Performance**     | Performing at taverns always yields both room and board. Sometimes you even get tips! Start with an extra **10gp**.                          |
-| **2** | **Bodyguard**       | You are a protector for those afraid to travel alone. Start with a **Rapier** (d8).                                                          |
-| **3** | **Wares**           | You buy low and sell high, always making just enough to get by. Take a **single item** worth **20gp** (or less) from the [gear](/second-edition/players-guide/marketplace#gear) table.                              |
-| **4** | **Transport**       | You deliver "delicate" packages throughout the lands. You have at least one contact in any major town.                                        |                                                    
-| **5** | **Sailor's Friend** | Over troubled waters and dangerous winds, you always make sure a ship reaches its destination. For you, passage is always free.  |
-| **6** | **Guide**           | You shepherd caravans and travelers across water-soaked lands. Start a **map** (_petty_) relevant to your next journey. |
+|       |                   |                                                                                                                                                                                                                            |
+|-------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Выступления**   | Выступления в тавернах всегда обеспечивают жилье и еду. Иногда даже дают чаевые! Начните с дополнительными **10зм**.                                                                                                       |
+| **2** | **Телохранитель** | Вы защищаете тех, кто боится путешествовать в одиночку. Начните с **Рапиры** (d8).                                                                                                                                         |
+| **3** | **Товары**        | Вы покупаете дешево и продаете дорого, всегда зарабатывая ровно столько, чтобы выжить. Возьмите **один предмет** стоимостью **20зм** (или меньше) из таблицы [снаряжения](/second-edition/players-guide/marketplace#gear). |
+| **4** | **Транспорт**     | Вы доставляете "деликатные" посылки по всем землям. У вас есть как минимум один контакт в любом крупном городе.                                                                                                            |
+| **5** | **Друг моряка**   | Сквозь бурные воды и опасные ветра вы всегда обеспечиваете прибытие корабля в пункт назначения. Для вас проезд всегда бесплатный.                                                                                          |
+| **6** | **Проводник**     | Вы ведете караваны и путешественников через водные земли. Начните с **карты** (_мелочь_), актуальной для вашего следующего путешествия.                                                                                    |

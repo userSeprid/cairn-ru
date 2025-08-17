@@ -5,43 +5,43 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Greenwise
+# Зеленоум
 
-> You delve deep into the **Wood**, prying its secrets from between rough boughs and whispering leaves. To this verdant kingdom, you are no mere scholar but its confidant as well.
+> Вы углубляетесь в **Лес**, выведывая его тайны среди грубых ветвей и шепчущих листьев. Для этого зеленого королевства вы не просто ученый, но и его доверенное лицо.
 
-## Names
+## Имена
 
-Gunther, Moss, Fern, Lichen, Root, Willow, Sage, Yarrow, Rowan, Ash
+Гюнтер, Мох, Папоротник, Лихен, Корень, Ива, Шалфей, Тысячелистник, Рябина, Ясень
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Iron Pot
-- Root Knife (d6)
-- Healing Salve (restore 1d4 STR, 1 use)
-- Twine Bauble (_petty_, _Ward_ once per day)
-_Ward_: A silver circle 50ft across appears on the ground. Choose one species that cannot cross it.
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Железный котелок
+- Корневой нож (d6)
+- Целебная мазь (восстанавливает 1d4 СИЛ, 1 использование)
+- Бечевный амулет (_мелочь_, _Оберег_ раз в день)
+  _Оберег_: На земле появляется серебряный круг диаметром 50 футов. Выберите один вид существ, который не может его пересечь.
 
-## How has the Wood failed you ? Roll 1d6:
+## Как Лес подвел вас? Бросьте 1d6:
 
-|       |                                                                                                                                                                                               |
-| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | An ill-tempered forest spirit cursed you for stealing, marking you as an enemy of their kind. Take a **Bezoar Stone**. Ingesting it cures any poison (1 use, unless retrieved).             |
-| **2** | A close friend disappeared into the forest. Now you see their face in any tea you brew. Take a **Soporific Concoction** (3 uses).                                                                                 |
-| **3** | You were poisoned, losing your sense of taste and smell. You can now withstand noxious fumes and always carry **Antitoxin** (2 uses).                                                        |
-| **4** | Your radical experiments turned your skin green, and you now gain nourishment as a plant. You don't need **Rations**, but a day without sufficient sunlight and water leaves you _deprived_. |
-| **5** | Your impressive corpseflower won a local contest then promptly killed a judge. You fled, but not without the **Prize Money (100gp)** and a warrant for your arrest.                    |
-| **6** | You created a restorative tincture that also causes accidental infertility. Take a **Healing Potion** that completely restores STR. Only you know of its unintended side-effects.                       |
+|       |                                                                                                                                                                                      |
+|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | Разгневанный лесной дух проклял вас за кражу, объявив врагом их рода. Возьмите **Безоаровый камень**. Его проглатывание лечит любой яд (1 использование, если не извлечен).          |
+| **2** | Близкий друг исчез в лесу. Теперь вы видите его лицо в каждом заваренном чае. Возьмите **Усыпляющую настойку** (3 использования).                                                    |
+| **3** | Вас отравили, лишив вкуса и обоняния. Теперь вы невосприимчивы к ядовитым испарениям и всегда носите **Антидот** (2 использования).                                                  |
+| **4** | Ваши радикальные эксперименты сделали вашу кожу зеленой, и вы питаетесь как растение. Вам не нужна **Провизия**, но день без достаточного света и воды оставляет вас _истощенным_.   |
+| **5** | Ваш впечатляющий цветок-труп выиграл местный конкурс, но затем убил судью. Вы сбежали, захватив **Призовые деньги (100зм)** и ордер на ваш арест.                                    |
+| **6** | Вы создали восстанавливающую настойку, которая вызывает случайное бесплодие. Возьмите **Целебное зелье**, полностью восстанавливающее СИЛ. Только вы знаете о его побочных эффектах. |
 
-## What keeps you safe while in the Wood? Roll 1d6:
+## Что защищает вас в Лесу? Бросьте 1d6:
 
-|       |                  |                                                                                                          |
-| ----- | ---------------- | -------------------------------------------------------------------------------------------------------- |
-| **1** | **Amadou**       | A vermilion fungus that catches fire quite easily. 3 uses.                                              |
-| **2** | **Delphinium**   | Breathe water for up to one hour. 1 use, but can be divided into fractional doses.                       |
-| **3** | **Tacky Stalk**  | A woody reed that hardens into a permanent adhesive when chewed. 2 uses.                                 |
-| **4** | **Wisp Lantern** | Caged in wrought iron, provides a dim light so long as the wisp is able to feed on nearby pain and fear. |
-| **5** | **Seed Bomb**    | A canvas sack filled with seeds that explode on impact. d6 damage (_blast_, 3 uses).                     |
-| **6** | **Briarvine**    | Entangles any creature up to horse size (STR to break free). Reusable.                                   |
+|       |                     |                                                                                               |
+|-------|---------------------|-----------------------------------------------------------------------------------------------|
+| **1** | **Амаду**           | Ярко-красный гриб, легко воспламеняющийся. 3 использования.                                   |
+| **2** | **Дельфиниум**      | Позволяет дышать под водой до одного часа. 1 использование, можно делить на частичные дозы.   |
+| **3** | **Липкий стебель**  | Древесный тростник, который при жевании превращается в постоянный клей. 2 использования.      |
+| **4** | **Фонарь с виспом** | В железной клетке, дает тусклый свет, пока висп питается близлежащей болью и страхом.         |
+| **5** | **Семенная бомба**  | Холщовый мешок с семенами, которые взрываются при ударе. d6 урона (_взрыв_, 3 использования). |
+| **6** | **Терношип**        | Оплетает любое существо размером до лошади (проверка СИЛ, чтобы вырваться). Многоразовый.     |

@@ -5,205 +5,205 @@ parent: Warden's Guide
 grand_parent: Second Edition
 ---
 
-# Reliquary
+# Реликварий
 
-## A Blade Called Hope (d6)
+## Клинок Надежды (d6)
 
-  - A thin, curved sword that glows with faint light, visible only in total darkness. When bathed in heavy sunlight, its first attack is _Enhanced_.
+  - Тонкий изогнутый меч, излучающий слабое свечение, видимое только в полной темноте. При ярком солнечном свете его первый удар становится _Усиленным_.
 
-## Assassin's Goblets
+## Кубки Убийцы
 
-  - A pair of fragile wine flutes. Any liquid poured into one is swapped with the other.
+  - Пара хрупких винных бокалов. Жидкость, налитая в один, мгновенно перемещается в другой.
 
-## Babbleflask, 2 uses
+## Фляга Болтуна, 2 использования
 
-  - A foreign language is automatically understood and can be spoken back with fluency, so long as the drinker's native tongue is neither spoken nor heard.
+  - Иностранный язык автоматически понимается и свободно воспроизводится, пока носитель не говорит и не слышит свой родной язык.
 
-## Barbed Epaulets, +1 Armor
+## Шипованные Наплечники, +1 к Броне
 
-  - Spiked shoulder pads that poison anyone that touches them (STR save or lose consciousness).
+  - Наплечники с шипами, которые отравляют любого, кто к ним прикасается (спасбросок СИЛ или потеря сознания).
 
-## Betterwand, 2 charges
+## Улучшайка, 2 заряда
 
-  - Vibrates with increased intensity when pointed at the best of a series of objects.
-  - **Recharge**: Willingly accept a poor deal or trade while in possession of the wand.
+  - Жезл вибрирует с нарастающей силой, если направлен на лучший предмет из ряда объектов.
+  - **Перезарядка**: Добровольно согласиться на невыгодную сделку или обмен, владея жезлом.
 
-## Bloodmap, 1 charge
+## Кровяная Карта, 1 заряд
 
-  - A blank leather parchment that absorbs any blood spilled on its surface before rolling into a tight scroll. Unroll to see a rough map revealing the current location of any remaining blood. The image disappears after a few minutes.
-  - **Recharge**: Pour a pint of your own life essence onto the map, blood for blood. You are _deprived_ until you can rest and eat a Ration.
+  - Пустой кожаный пергамент, впитывающий любую кровь, пролитую на него, и сворачивающийся в тугой свиток. Разверните, чтобы увидеть грубую карту, показывающую текущее местоположение оставшейся крови. Изображение исчезает через несколько минут.
+  - **Перезарядка**: Вылейте пинту своей жизненной эссенции на карту, кровь за кровь. Вы становитесь _Истощённым_ до тех пор, пока не отдохнёте и не съедите Рацион.
 
-## Coin of the Father, 1 charge, _petty_
+## Монета Отца, 1 заряд, _мелочь_
 
-  - Flip this worthless-looking hunk of flat metal in the air, and it will transform into d100 gold coins. The illusory coins disappear after one hour.
-  - **Recharge**: Carry the coin for three days without spending or earning any money.
+  - Подбросьте этот невзрачный кусок металла в воздух, и он превратится в d100 золотых монет. Иллюзорные монеты исчезают через час.
+  - **Перезарядка**: Носите монету три дня, не тратя и не зарабатывая денег.
 
-## Dryad's Tear, 1 use
+## Слеза Дриады, 1 использование
 
-  - Shatter this crystal to merge with a tree you can touch. You can perceive the goings-on within whatever forest that tree belongs to.
+  - Разбейте этот кристалл, чтобы слиться с деревом, которого вы касаетесь. Вы сможете ощущать всё, что происходит в лесу, к которому относится это дерево.
 
-## Empathy Rod, 3 charges
+## Жезл Сопереживания, 3 заряда
 
-  - When two creatures touch this wooden pole at the same time, their physical and emotional states become fully intertwined until they let go.
-  - **Recharge**: Give the rod to a former enemy as a gift. This is a one-way transaction.
+  - Когда два существа одновременно касаются этого деревянного шеста, их физическое и эмоциональное состояние полностью переплетаются, пока они не отпустят.
+  - **Перезарядка**: Подарите жезл бывшему врагу. Это односторонняя сделка.
 
-## Eyestone, 3 charges
+## Камень Глаза, 3 заряда
 
-  - Choose an object created by living creatures. You can sense the nearest example.
-  - **Recharge**: Place in a bucket of rainwater overnight.
+  - Выберите объект, созданный живыми существами. Вы можете почувствовать ближайший экземпляр.
+  - **Перезарядка**: Оставьте в ведре с дождевой водой на ночь.
 
-## Falconstone, 3 charges
+## Соколиный Камень, 3 заряда
 
-  - Perceive the world through the eyes and ears of a nearby bird of prey. You feel whatever it feels but have no control over it.
-  - **Recharge**: Kill and eat a common quarry, cooking the meat alongside the stone.
+  - Воспринимайте мир глазами и ушами ближайшей хищной птицы. Вы чувствуете то же, что и она, но не можете ею управлять.
+  - **Перезарядка**: Убейте и съешьте обычную добычу, приготовив мясо вместе с камнем.
 
-## Footpad's Friend
+## Друг Ночного Ходока
 
-  - Soft leather shoes that adapt to fit any foot size. Leave behind footprints that scatter and turn in a confusing manner, making tracking nigh-impossible.
+  - Мягкие кожаные туфли, подстраивающиеся под любой размер ноги. Оставляют следы, которые путаются и сбивают с толку, делая выслеживание почти невозможным.
 
-## Gate Chalk, 1 use, _petty_
+## Меловой Проход, 1 использование, _мелочь_
 
-  - Draw a doorway on any flat surface to open a one-way passage to the Roots. Good luck.
+  - Нарисуйте дверной проём на любой плоской поверхности, чтобы открыть односторонний проход к Корням. Удачи.
 
-## Golden Wheat Paste, 2 uses
+## Клей Золотой Пшеницы, 2 использования
 
-  - When mixed with water, this substance chemically bonds any two objects.
+  - При смешивании с водой это вещество химически связывает любые два объекта.
 
-## Gossip Box, 1 charge
+## Шкатулка Сплетен, 1 заряд
 
-  - Wind the crank to replay any sound made in the past day in your current location. Each crank goes back one hour.
-  - **Recharge**: Successfully spread one falsehood in the presence of the box.
+  - Поверните ручку, чтобы воспроизвести любой звук, произведённый за последний день в вашем текущем местоположении. Каждый поворот возвращает на час назад.
+  - **Перезарядка**: Успешно распространите одну ложь в присутствии шкатулки.
 
-## Harbinger's Bell, 1 charge
+## Колокол Предвестника, 1 заряд
 
-  - Hang at chest height to ring when danger is imminent.
-  - **Recharge**: Melt and reforge. Each time, roll a d6. On a 1-2, it breaks forever.
+  - Подвесьте на уровне груди, чтобы он зазвонил при приближении опасности.
+  - **Перезарядка**: Расплавьте и перековайте. Каждый раз бросайте d6. На 1–2 он ломается навсегда.
 
-## Homunculus Nail, 1 use, _petty_
+## Гомункулов Гвоздь, 1 использование, _мелочь_
 
-  - Prick a finger with the pointy end and hammer into any small object to form a loyal servant [3 HP, 4 STR, 13 DEX, 5 WIL] completely devoted to you. If not destroyed, it will outlive you.
+  - Уколите палец острым концом и вбейте в любой маленький объект, чтобы создать верного слугу [3 ОЗ, 4 СИЛ, 13 ЛОВ, 5 ВОЛ], полностью преданного вам. Если не уничтожен, он переживёт вас.
 
-## Honest Earworm, 1 use
+## Честный Ушной Червь, 1 использование
 
-  - A foul-smelling, pinky-sized worm that feeds on earwax by crawling into the ear canal of a sleeping person. The victim then loses the ability to lie for 1d4 hours.
+  - Противно пахнущий червь размером с мизинец, питающийся ушной серой, заползая в ухо спящего. Жертва теряет способность лгать на 1d4 часа.
 
-## Jar of Ants
+## Банка Муравьёв
 
-  - Break to release a colony of fire ants [6 HP, 2 STR, 10 DEX, 1 WIL, bite (d10), _detachment_]. Consumes a ration every two days.
+  - Разбейте, чтобы выпустить колонию огненных муравьёв [6 ОЗ, 2 СИЛ, 10 ЛОВ, 1 ВОЛ, укус (d10), _отряд_]. Поглощает рацион каждые два дня.
 
-## Last Breath (d6), 1 charge
+## Последний Вздох (d6), 1 заряд
 
-  - A chipped short sword of dubious quality. Drive into the earth to form a crystal dome that encircles and immobilizes the wielder. The dome is impenetrable by mundane , and shatters once the sword is lifted again.
-  - **Recharge**: Deliver a killing blow with the sword, absorbing the dying victim's soul into the blade. There is a cunning intelligence within that speaks to the wielder, forever asking for more souls, more!
+  - Поношенный короткий меч сомнительного качества. Вонзите в землю, чтобы создать кристаллический купол, окружающий и обездвиживающий владельца. Купол не пробивается обычными средствами и разрушается, когда меч поднимают.
+  - **Перезарядка**: Нанесите смертельный удар мечом, поглощая душу умирающей жертвы в клинок. Внутри живёт хитрый разум, который говорит с владельцем, вечно требуя ещё душ, ещё!
 
-## Lightsucker Candle, 3 uses
+## Поглотитель Света, 3 использования
 
-  - Once lit, this black tallow wax sheds darkness rather than light, even in the brightest of days.
+  - Зажжённая свеча из чёрного сала излучает тьму вместо света, даже в самый яркий день.
 
-## Lover's Covenant, 1 use
+## Завет Влюблённых, 1 использование
 
-  - A bottle of red-tinted ink, a broken heart emblazoned on the front. Write up a contract of any length. Any who sign are bound to obey by penalty of death.
+  - Бутылка красных чернил с изображением разбитого сердца. Напишите контракт любой длины. Подписавшие обязаны подчиняться под страхом смерти.
 
-## Mace of the Kingslayer (d8), 2 charges
+## Булава Убийцы Королей (d8), 2 заряда
 
-  - Hold the weapon aloft and shout an order or declaration. Any who fail a WIL save must obey, against their better judgment.
-  - **Recharge**: Deliver a fatal blow to the leader of a group or faction.
+  - Поднимите оружие и выкрикните приказ или заявление. Те, кто не пройдёт спасбросок ВОЛ, должны подчиниться, вопреки здравому смыслу.
+  - **Перезарядка**: Нанесите смертельный удар лидеру группы или фракции.
 
-## Moth Mirror, _bulky_
+## Зеркало Мотыльков, _громоздкое_
 
-  - A full-length, double-sided glass mirror. Step into the mirror to be transported to another mirror you know. You come out of the other side as an enormous swarm of buzzing moths, striking those around you with paralysis (WIL save to avoid) as they gaze upon you in horror. You can revert to your normal form at will. The mirror only operates in one direction.
+  - Полноразмерное двустороннее стеклянное зеркало. Шагните в него, чтобы перенестись к другому известному вам зеркалу. Вы появитесь в виде огромного роя жужжащих мотыльков, парализуя тех, кто смотрит на вас (спасбросок ВОЛ, чтобы избежать). Вы можете вернуться в нормальную форму по желанию. Зеркало работает только в одну сторону.
 
-## Muffle Dust, 2 uses
+## Тишинная Пыль, 2 использования
 
-  - A pouch of fine dust that muffles all sound in a 40ft radius when scattered.
+  - Мешочек мелкой пыли, которая при разбрасывании заглушает все звуки в радиусе 40 футов.
 
-## Nightstone, 1 use
+## Ночной Камень, 1 использование
 
-  - Rare moon-shaped stones dredged from underwater caves and jungle dolines. Swallow whole to relieve all fatigue and deprivation as if you had a good night's sleep and a good meal. The stone will eventually pass through your system. It isn't fun.
+  - Редкие камни в форме луны, добытые из подводных пещер и джунглевых долин. Проглотите целиком, чтобы снять всю усталость и истощение, как после хорошего сна и еды. Камень в итоге выйдет из организма. Это не весело.
 
-## Obliteration Scroll, 1 use, _petty_
+## Свиток Забвения, 1 использование, _мелочь_
 
- - A single-page document filled with gibberish. Sign anywhere on the page to remove any knowledge of your existence from this plane of reality. No one will know or remember you, and any references to your name or lineage will vanish. The scroll disappears in a puff of smoke that smells faintly of sulfur.
+  - Одностраничный документ, полный бессмыслицы. Подпишите в любом месте, чтобы стереть все знания о вашем существовании из этого плана реальности. Никто не будет знать или помнить вас, а все упоминания вашего имени или рода исчезнут. Свиток исчезает в облаке дыма с лёгким запахом серы.
 
-## Parliament's Promise, +1 Armor
+## Клятва Парламента, +1 к Броне
 
- - A helmet in the form of an owl's head. Its wearer can twist their head around like an owl and can see in darkness with perfect clarity. While wearing the helm, the wearer loses the ability to speak, uttering only the simplest of cooing noises.
+  - Шлем в виде головы совы. Его носитель может поворачивать голову, как сова, и видеть в темноте с идеальной чёткостью. В шлеме носитель теряет способность говорить, издавая лишь простейшие воркующие звуки.
 
-## Phoenix Ash, 1 use
+## Пепел Феникса, 1 использование
 
-  - Sprinkle over a corpse to resurrect the deceased. They return with full health but no memory of their past life.
+  - Посыпьте на труп, чтобы воскресить умершего. Он возвращается с полным здоровьем, но без воспоминаний о прошлой жизни.
 
-## Ring of the Snake, 1 charge, _petty_
+## Кольцо Змеи, 1 заряд, _мелочь_
 
-  - A wrought-iron serpent ring. Place it on your finger and fall into a sleep so deep that most will think you are dead. If the ring is removed, you will awaken feeling refreshed. Otherwise, the effect will wear off after one month.
-  - **Recharge**: Bury the ring with a corpse. A month later, exhume the corpse and retrieve it.
+  - Кованое железное кольцо в виде змеи. Наденьте на палец и впадите в глубокий сон, который большинство примет за смерть. Если снять кольцо, вы проснётесь, чувствуя себя отдохнувшим. Иначе эффект спадёт через месяц.
+  - **Перезарядка**: Закопайте кольцо с трупом. Через месяц выкопайте труп и заберите кольцо.
 
-## Roc Feather, 1 use
+## Перо Руха, 1 использование
 
-  - Hold while falling to float safely to the ground from any height.
+  - Держите, падая, чтобы безопасно спланировать на землю с любой высоты.
 
-## Skull Whistle, 3 charges
+## Черепной Свисток, 3 заряда
 
-  - Produces a chilling scream that forces any who hear it (including the blower) to make a WIL save or become temporarily incapacitated.
-  - **Recharge**: Feed the instrument a clump of human hair pulled from a living skull.
+  - Издаёт леденящий вопль, заставляющий всех, кто его слышит (включая свистящего), пройти спасбросок ВОЛ или временно утратить дееспособность.
+  - **Перезарядка**: Скормите инструменту пучок человеческих волос, вырванных с живой головы.
 
-## Soul Clump
+## Комок Душ
 
-  - A hard, fist-sized ball covered in small bumps. When rolled on a flat surface, it collects any objects smaller than its current mass, which subsequently increases as more items are attached to its surface. Only living creatures are immune.
+  - Твёрдый шар размером с кулак, покрытый мелкими бугорками. При катании по плоской поверхности собирает предметы меньше своей текущей массы, увеличиваясь по мере их присоединения. Живые существа невосприимчивы.
 
-## Spystone, 1 charge
+## Камень Шпиона, 1 заряд
 
-  - A smooth, flat stone that is slightly warm to the touch. Squeeze to record audio in a 40ft radius. Squeeze again to play it back, as many times as you like.
-  - **Recharge**: To record a new sound, skip the rock at least three times on a body of water and recover it.
+  - Гладкий плоский камень, слегка тёплый на ощупь. Сожмите, чтобы записать звук в радиусе 40 футов. Сожмите снова, чтобы воспроизвести его сколько угодно раз.
+  - **Перезарядка**: Для новой записи бросьте камень не менее трёх раз по водной глади и заберите его.
 
-## Sticky Rope, 1 charge
+## Липкая Верёвка, 1 заряд
 
-  - A 100ft rope that can stick to any surface.
-  - **Recharge**: Cut off 10ft of rope, which then withers away.
+  - Верёвка длиной 100 футов, прилипающая к любой поверхности.
+  - **Перезарядка**: Отрежьте 10 футов верёвки, которые затем увядают.
 
-## Stone Eater, 1 use
+## Камнеед, 1 использование
 
-  - A rodent-sized centipede that consumes and digests stone, capable of cutting a small tunnel in under an hour. It can be used more than once, but only if you can catch it (DEX 18).
+  - Многоножка размером с грызуна, пожирающая и переваривающая камень, способная прокопать небольшой туннель менее чем за час. Может использоваться повторно, если поймать её (ЛОВ 18).
 
-## Stonewax Gum, 3 uses, _petty_
+## Каменная Жвачка, 3 использования, _мелочь_
 
-  - Chew, then spit. The gum will harden and stretch, making a perfect, unbreakable seal.
+  - Пожуйте, затем выплюньте. Жвачка затвердеет и растянется, создавая идеальную, нерушимую печать.
 
-## Sponge Army, 1 use
+## Губковая Армия, 1 использование
 
-  - A dozen miniature soldiers made of carved sea sponges. When splashed with water, they grow to full size [8 HP, 6 STR, 13 DEX, 5 WIL, hardened sponge (d6), _detachment_] and follow the orders of the person they see until they are destroyed or dry out completely (about 10 minutes).
+  - Дюжина миниатюрных солдат, вырезанных из морских губок. При контакте с водой вырастают до полного размера [8 ОЗ, 6 СИЛ, 13 ЛОВ, 5 ВОЛ, твёрдая губка (d6), _отряд_] и следуют приказам того, кого видят, пока не будут уничтожены или не высохнут (около 10 минут).
 
-## Tupshead Crown, +1 Armor, _bulky_
+## Корона Тупсхеда, +1 к Броне, _громоздкое_
 
-  - A beautifully rendered ram's head helm wrought from tough alpine oak. The horns can be used as weapons (d6+d6).
+  - Прекрасно выполненный шлем в виде головы барана, сделанный из прочного альпийского дуба. Рога можно использовать как оружие (d6+d6).
 
-## Veilsilk Grip, 1 charge, _petty_
+## Шёлковая Перчатка, 1 заряд, _мелочь_
 
-  - A hand wearing this glove can phase through solid objects.
-  - **Recharge**: Snip off one of the fingers.
+  - Рука в этой перчатке может проходить сквозь твёрдые объекты.
+  - **Перезарядка**: Отрежьте один из пальцев перчатки.
 
-## Voice of the Mountain, 1 use
+## Голос Горы, 1 использование
 
-  - A rough pebble imbued with the essence of a mountain spirit. Crush to call forth an earthquake or similar natural disaster. Do not expect to be spared.
+  - Грубый камешек, пропитанный эссенцией горного духа. Раздавите, чтобы вызвать землетрясение или подобную природную катастрофу. Не ждите пощады.
 
-## Ward Stone, 1 use
+## Камень Защиты, 1 использование
 
-  - A flat, unassuming river stone notched with faded symbols. Smash to release a silvery powder in a 20ft radius that pacifies anyone who breathes it.
+  - Плоский невзрачный речной камень с выцветшими символами. Разбейте, чтобы выпустить серебристую пыль в радиусе 20 футов, успокаивающую всех, кто её вдохнёт.
 
-## Whispergale, 1 use
+## Шепчущий Ветер, 1 использование
 
-  - A balloon-shaped plant that captures a spoken message and delivers it to a location within a day's walk.
+  - Растение в форме воздушного шара, которое захватывает произнесённое сообщение и доставляет его в место в пределах дневного перехода.
 
-## Whistle-Rope
+## Свистящая Верёвка
 
-  - 15ft of highly flexible leather. Swirl in the air to generate a powerful subsonic effect that drives away wildlife. Also works underwater.
+  - 15 футов гибкой кожи. Вращайте в воздухе, чтобы создать мощный инфразвуковой эффект, отпугивающий диких животных. Работает и под водой.
 
-## Wonder Bar, 1 charge
+## Чудо-Брус, 1 заряд
 
-  - Pressing the switch on the side of this iron bar freezes it in place, even in midair. Once frozen, it cannot be moved by any force until the switch is depressed.
-  - **Recharge**: Hold the bar with both hands without letting go for one continuous hour (WIL save to succeed). You can make only one attempt each day.
+  - Нажмите на переключатель сбоку этого железного бруса, чтобы заморозить его на месте, даже в воздухе. В замороженном состоянии его нельзя сдвинуть никакой силой, пока переключатель не будет нажат снова.
+  - **Перезарядка**: Держите брус обеими руками непрерывно в течение часа (спасбросок ВОЛ для успеха). Пытаться можно раз в день.
 
-## Wraith Lantern, 1 charge
+## Фонарь Призрака, 1 заряд
 
-  - Write someone's name onto its glass, and the name will disappear. The lantern reveals a path to their current location, visible only to the holder (day or night).
-  - **Recharge**: Kill the last person found with the help of the lantern, trapping their spirit inside. The lantern must be nearby when they are killed.
+  - Напишите имя на стекле, и оно исчезнет. Фонарь показывает путь к текущему местоположению этого человека, видимый только держателю (днём или ночью).
+  - **Перезарядка**: Убейте последнего человека, найденного с помощью фонаря, заключив его дух внутри. Фонарь должен быть рядом во время убийства.

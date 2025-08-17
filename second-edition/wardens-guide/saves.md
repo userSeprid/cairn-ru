@@ -1,170 +1,171 @@
 ---
 layout: default
-title: Saves
-parent: Warden's Guide 
-grand_parent: Second Edition
+title: Спасброски
+parent: Руководство Хранителя
+grand_parent: Второе издание
+
 ---
 
-# Saves
+# Спасброски
 
-## Overview
+## Обзор
 
-## When To Save
+## Когда делать спасбросок
 
-There are three common scenarios in which a player character should save:
--  When avoiding the negative outcome of a risky action.
--  When acting in opposition to another player character, NPC, or creature.
--  When aiding one or more characters in a risky action. 
+Существует три основных сценария, в которых персонажу игрока следует сделать спасбросок:
+- Когда нужно избежать негативных последствий рискованного действия.
+- Когда персонаж действует в противостоянии другому игроку, NPC или существу.
+- Когда персонаж помогает одному или нескольким другим персонажам в рискованном действии.
 
-## Save Principles
+## Принципы спасбросков
 
-- When in doubt, ask whether the party has the time, resources, skills, or advantage to overcome a problem. If the answer is "no," then a save is usually warranted. If the answer is "I don't know," then a roll with the Die of Fate may be necessary.
-- Feel free to say "no," but remember to offer an alternative. If the party cannot proceed due to circumstances beyond their control, give them another option to consider.
-- Character death should never come as a surprise. If the risk is so great that the outcome might be fatal, make sure the player understands what they're getting into.
-- Always provide multiple viable options for the PCs to choose from. The more choices, the more interesting the situation becomes.
-- The outcome of a save need not be a simple binary. You can tailor the results based on the totality of input: the effort, forethought, resources, and skill that went into the roll.
-- Be transparent with players. This doesn't mean revealing all of the world's secrets, but provide each player with the maximum information their character might have.
-- Avoid requiring a dice roll whenever possible. If a PC can solve a problem using purely narrative components, _do not ask for a roll_.
-- Replace multiple dice rolls with a single dice throw. Simplifying results to a single roll can increase tension while maximizing player input. 
+- Если есть сомнения, спросите, есть ли у группы время, ресурсы, навыки или преимущество, чтобы справиться с проблемой. Если ответ «нет», обычно требуется спасбросок. Если ответ «не знаю», может понадобиться бросок Кубика Судьбы.
+- Не бойтесь сказать «нет», но всегда предлагайте альтернативу. Если группа не может продолжить из-за обстоятельств, неподконтрольных им, дайте им другой вариант для рассмотрения.
+- Смерть персонажа никогда не должна быть неожиданностью. Если риск настолько велик, что исход может быть смертельным, убедитесь, что игрок понимает, во что ввязывается.
+- Всегда предоставляйте несколько жизнеспособных вариантов для выбора персонажей. Чем больше вариантов, тем интереснее становится ситуация.
+- Итог спасброска не обязан быть простым «да или нет». Вы можете адаптировать результат, учитывая совокупность факторов: усилия, предусмотрительность, ресурсы и навыки, вложенные в бросок.
+- Будьте открыты с игроками. Это не значит раскрывать все тайны мира, но предоставляйте каждому игроку максимум информации, которой мог бы обладать их персонаж.
+- Избегайте требования броска кубиков, когда это возможно. Если персонаж может решить проблему чисто нарративными средствами, _не требуйте броска_.
+- Заменяйте множественные броски кубиков одним. Упрощение результатов до одного броска может усилить напряжение и максимизировать вклад игроков.
 
-## Traditional Saves
+## Традиционные спасброски
 
-### Strength
+### Сила
 
-> Wolfram dashes through the underground jail cell, a bundle of cloth held tightly to his chest. Lucius and Freya are right behind, fighting off a very large guard and his pet wolf. 
+> Вольфрам мчится через подземную тюремную камеру, крепко прижимая к груди свёрток ткани. Люций и Фрейя следуют за ним, отбиваясь от очень крупного стражника и его ручного волка.
 
-**Wolfram**: _"Remember, they are innocents! They don't need to die!"_
+**Вольфрам**: _«Помните, они невиновны! Их не нужно убивать!»_
 
-**Freya**: _"Sorry, I can't hear you through the barks and snarling!"_
+**Фрейя**: _«Прости, я не слышу тебя из-за лая и рычания!»_
 
-**Warden**: _"Suddenly, the guard stops and whistles, recalling his pet. He then pulls on a lever behind him, and a loud grating sound starts emanating from the other side of the hallway to the East. Then you see what he's done: a thick iron gate is coming down from the ceiling. If it closes, you'll be locked in this section of the jail! Wolfram, you can probably make it through without any risk. Lucius and Freya will need to each make DEX saves in order to make it."_
+**Хранитель**: _«Вдруг стражник останавливается и свистит, отзывая своего питомца. Затем он тянет за рычаг позади себя, и громкий скрежет начинает доноситься с другой стороны коридора на востоке. Вы видите, что он сделал: тяжёлая железная решётка опускается с потолка. Если она закроется, вы окажетесь заперты в этой части тюрьмы! Вольфрам, ты, вероятно, успеешь проскочить без риска. Люцию и Фрейе нужно сделать спасброски ЛОВ, чтобы успеть.»_
 
-**Wolfram**: _"I'm going to stop and hold the gate for as long as I can. What do I risk?"_
+**Вольфрам**: _«Я остановлюсь и буду держать решётку, сколько смогу. Что я рискую?»_
 
-**Warden**: _"The gate is strong. It might break your bones, or you might get stuck underneath."_
+**Хранитель**: _«Решётка очень тяжёлая. Она может сломать тебе кости, или ты можешь застрять под ней.»_
 
-**Wolfram**: _"I toss the bundle through to the other side, then take up a position to grab onto it. Lucius, Freya, you two run ahead. I've got this."_
+**Вольфрам**: _«Я бросаю свёрток на другую сторону, затем занимаю позицию, чтобы ухватиться за решётку. Люций, Фрейя, бегите вперёд. Я справлюсь.»_
 
-> Lucius and Freya agree, and Wolfram rolls a 13: a success!
+> Люций и Фрейя соглашаются, и Вольфрам бросает кубик: 13 — успех!
 
-**Warden**: _"You groan as the iron bars press down against your arms and shoulders. Just as you feel like the gate might crush you in two, Lucius and Freya jog past and into safety. You step back and the gate collapses onto the stone floor with such force that the mechanism itself breaks. There is no going back now! The large guard isn't getting through either, though."_
+**Хранитель**: _«Ты стонешь, когда железные прутья давят на твои руки и плечи. В тот момент, когда кажется, что решётка вот-вот раздавит тебя пополам, Люций и Фрейя пробегают мимо и оказываются в безопасности. Ты отходишь назад, и решётка с грохотом падает на каменный пол с такой силой, что сам механизм ломается. Обратного пути нет! Крупный стражник тоже не сможет пройти.»_
 
-**Wolfram**: _"It's just as I've always said: 'Through strength, there is virtue.' Or was it, 'There is virtue in strength?' Ah, anyway... Hey, wait for me!"_
+**Вольфрам**: _«Как я всегда говорил: «В силе — добродетель». Или это было «Добродетель в силе»? А, неважно... Эй, подождите меня!»_
 
-### Dexterity
+### Ловкость
 
-> Freya crouches atop the rafters of a decrepit tavern, spying on a gang of heavily-armed thugs below. 
+> Фрейя прячется на стропилах ветхого трактира, следя за бандой тяжело вооружённых головорезов внизу.
 
-**Warden**: _"After twenty minutes of cramped discomfort, the care and caution you put into this venture are finally rewarded as one of the men below speaks aloud the location of their hideout. Your mission is complete! What do you do now?_"
+**Хранитель**: _«После двадцати минут неудобного сидения в тесноте твоя осторожность и забота наконец вознаграждены: один из людей внизу громко называет местоположение их логова. Твоя миссия выполнена! Что ты делаешь теперь?»_
 
-**Freya**: _"I need to skedaddle without these jokers knowing I was ever here. Does it look like they are nearly finished?"_
+**Фрейя**: _«Мне нужно убраться отсюда так, чтобы эти шутники не узнали, что я была здесь. Похоже, они скоро закончат?»_
 
-**Warden**: _"Actually, one of them is pulling out a deck of cards, and the others are nodding in approval. It looks like they'll be here for a while yet."_
+**Хранитель**: _«На самом деле, один из них достаёт колоду карт, и остальные одобрительно кивают. Похоже, они пробудут здесь ещё какое-то время.»_
 
-**Freya**: _"Rats. Well, no time like the present, right? I'm going to sneak back the way I came._"
+**Фрейя**: _«Чёрт. Ну, нет времени лучше настоящего, верно? Я пробираюсь назад тем же путём, что пришла.»_
 
-**Warden**: _"That's fine, but when you passed earlier there was no one here. That is no longer the case! You'll need to make a DEX save to avoid detection._"
+**Хранитель**: _«Хорошо, но когда ты проходила раньше, здесь никого не было. Теперь ситуация иная! Тебе нужно сделать спасбросок ЛОВ, чтобы остаться незамеченной.»_
 
-> Freya rolls a 16: a fail!
+> Фрейя бросает кубик: 16 — провал!
 
-**Warden**: _"As you crest the final beam, it creaks. All six of the men look up and see you leap into the crawlspace leading out of the main hall and into the kitchens. They didn't get a bead on your face, but they know you're up there! They shout and draw their weapons."_
+**Хранитель**: _«Когда ты перебираешься через последнюю балку, она скрипит. Все шестеро мужчин смотрят вверх и замечают, как ты прыгаешь в лаз, ведущий из главного зала на кухню. Они не разглядели твоё лицо, но знают, что ты там! Они кричат и вытаскивают оружие.»_
 
-**Freya**: _"I have one smoke bomb left, and I plan on using it. I'm going to drop into the kitchens to find a pot. If I recall correctly, water makes the smoke go crazy..."_
+**Фрейя**: _«У меня осталась одна дымовая бомба, и я собираюсь её использовать. Я спрыгиваю на кухню, чтобы найти котёл. Если я правильно помню, вода делает дым ещё гуще...»_
 
-### WIL
+### Воля
 
-> Lucius has been captured after helping a client try to break into the ancient vault of Der Thunn. In a sudden glut of courage, he allowed himself be taken so that the others could escape.
+> Люций был схвачен после того, как помогал клиенту проникнуть в древний склеп Дер Тунна. В порыве храбрости он позволил схватить себя, чтобы другие могли сбежать.
 
-**Wolfram**: _"Pity about Lucius. But we have to deliver our client to the vault immediately. We can rescue him after."_
+**Вольфрам**: _«Жаль Люция. Но нам нужно немедленно доставить клиента в склеп. Мы спасём его позже.»_
 
-**Freya**: _"I am NOT leaving him behind. You should still go, but I'm going to get him out. I'm a cutpurse, so I have friends everywhere, right? Or perhaps there's some kind of thieves' cant I can use to make connections here?"_
+**Фрейя**: _«Я НЕ оставлю его. Вы идите, но я вытащу его. Я карманница, у меня везде друзья, верно? Или, может, есть какой-то воровской жаргон, чтобы наладить связи здесь?»_
 
-**Warden**: _"Indeed. You can spend the night trying to make connections among your kind, if you like._"
+**Хранитель**: _«Действительно. Ты можешь провести ночь, налаживая контакты среди своих, если хочешь.»_
 
-> The party splits up, and Freya learns what she needs to from a local fence. (It costs her one of the Twins, and she is not happy about it). Lucius is awaiting his sentence in a jail beneath the constabulary.
+> Группа разделяется, и Фрейя узнаёт нужную информацию у местного скупщика краденого. (Это стоит ей одного из Близнецов, и она не в восторге). Люций ожидает приговора в тюрьме под управлением констеблей.
 
-**Warden**: _"In the dim light of the early dawn, you notice a note slipped through the street vent. It reads, 'Speak the following, and you will be free: "The Pale Man Longs To Die." You have but one chance.'"_
+**Хранитель**: _«В тусклом свете раннего утра ты замечаешь записку, просунутую через уличную вентиляцию. В ней написано: «Произнеси следующее, и будешь свободен: ‘Бледный Человек Жаждет Смерти’. У тебя только одна попытка.»_
 
-**Lucius**: _"...What? OK. Someone gave this to me? And I have to speak it aloud... but at the right time, or to the right person?"_
+**Люций**: _«…Что? Ладно. Кто-то мне это передал? И я должен это произнести вслух… но в нужный момент или нужному человеку?»_
 
-**Warden**: _"You hear footsteps as the jailer approaches. He jingles his keys as if he intends to open your cell. What do you do?_"
+**Хранитель**: _«Ты слышишь шаги, когда тюремщик приближается. Он звенит ключами, словно собирается открыть твою камеру. Что ты делаешь?»_
 
-**Lucius**: _"OK! This is not the right person, I think. Perhaps I'll talk to someone higher up?"_
+**Люций**: _«Так! Это, кажется, не тот человек. Может, я поговорю с кем-то повыше?»_
 
-**Warden**: _"He opens your cell and beckons for you to come out."_
+**Хранитель**: _«Он открывает твою камеру и жестом зовёт выйти.»_
 
-**Lucius**: _"Hello friend! Might I speak to your superior? I have some important news that might be very interesting to them..."_
+**Люций**: _«Привет, друг! Не могли бы вы позвать своего начальника? У меня есть важные новости, которые могут его очень заинтересовать…»_
 
-**Warden**: _"The jailer smirks as he unlocks raises a pair of manacles._"
+**Хранитель**: _«Тюремщик ухмыляется, поднимая пару кандалов.»_
 
-**Lucius**: _""THE PALE MAN LONGS TO DIE!"_
+**Люций**: _«БЛЕДНЫЙ ЧЕЛОВЕК ЖАЖДЕТ СМЕРТИ!»_
 
-**Warden**: _"The jailer stops in his tracks, then lowers the manacles. He nods once, then gestures that you follow him."_
+**Хранитель**: _«Тюремщик замирает, затем опускает кандалы. Он кивает один раз и жестом указывает следовать за ним.»_
 
-**Lucius**: _"Well, that was lucky. What is this, some code for jailers? Executioners? Well, whatever it is, I'm following."_
+**Люций**: _«Ну, это было удачно. Это что, какой-то код для тюремщиков? Палачей? Ладно, неважно, я иду.»_
 
-**Warden**: _"The jailer guides you into the darkness of the jail, far from the light. As he reaches the far wall, he taps three times on a stone high above his head. After a moment, the wall swings inward, and the guard walks confidently inside, where a dark-haired woman waits at a desk. She smiles at you and gestures that you sit at the chair across from her."_
+**Хранитель**: _«Тюремщик ведёт тебя в темноту тюрьмы, подальше от света. Дойдя до дальней стены, он трижды стучит по камню высоко над головой. Через мгновение стена отъезжает внутрь, и страж уверенно заходит. Там, за столом, ждёт темноволосая женщина. Она улыбается тебе и жестом приглашает сесть на стул напротив.»_
 
-**Lucius**: _"Uh oh. Can I go back to my cell, please? I kid, I kid. I take a seat."_
+**Люций**: _«Ох. Можно назад в камеру, пожалуйста? Шучу, шучу. Я сажусь.»_
 
-**Warden**: _The jailor leaves as you take a seat. The room is small, with only one door on the other side of the woman. A very large man stands outside, his head visible through a small window on the door. The woman smiles again, saying, 'Welcome Mr... Well, it doesn't matter. There is only one reason you are here. You've spoken a code known only to thieves and scoundrels. And which one are you, I wonder?"_
+**Хранитель**: _«Тюремщик уходит, пока ты садишься. Комната маленькая, с единственной дверью по другую сторону от женщины. За дверью видна голова очень крупного мужчины через маленькое окошко. Женщина снова улыбается и говорит: ‘Добро пожаловать, господин… Впрочем, неважно. Ты здесь только по одной причине. Ты произнёс код, известный лишь ворам и негодяям. И кто же ты, интересно?’»_
 
-**Lucius**: _"What happens now? I don't have anything to barter... Except for perhaps the truth? But that means I have to make a WIL save, right? So that I seem 'convincing?'"_
+**Люций**: _«Что теперь? У меня нет ничего для торга… Разве что правда? Но это значит, мне нужно сделать спасбросок ВОЛ, чтобы казаться убедительным, верно?»_
 
-**Warden**: _"You'd need to make a WIL save even if you weren't telling the truth. You're definitely the most at risk here, and despite your experience as a charlatan, you think she can probably see through any lie. She and you might not be so different."_
+**Хранитель**: _«Тебе нужно сделать спасбросок ВОЛ, даже если ты не говоришь правду. Ты здесь в наибольшей опасности, и несмотря на твой опыт шарлатана, ты чувствуешь, что она, вероятно, раскусит любую ложь. Вы с ней, возможно, не так уж различны.»_
 
-**Lucius**: _"OK. Madam: I'll be straight with you. My friends and I are here to sneak into the vault of Der Thunn. I only learned of that phrase a few minutes ago. I believe one of my friends (a cutpurse named Freya, you might know her) left me that note. If you set me free, I'll be sure to mention... what's your name, again?"_
+**Люций**: _«Хорошо. Мадам, я буду честен. Мы с друзьями здесь, чтобы пробраться в склеп Дер Тунна. Я узнал эту фразу всего несколько минут назад. Думаю, её оставила мне одна из моих подруг (карманница по имени Фрейя, вы, возможно, её знаете). Если вы меня отпустите, я обязательно упомяну… как вас зовут?»_
 
-**Warden**: _"Katja. And please, tell me everything._"
+**Хранитель**: _«Катя. И, пожалуйста, расскажи мне всё.»_
 
-> Lucius describes the party's , and their efforts so far. He makes a WIL save. He rolls a 5, a success! Katja is convinced of his sincerity.
+> Люций описывает планы группы и их усилия на данный момент. Он делает спасбросок ВОЛ. Бросок — 5, успех! Катя убеждена в его искренности.
 
-**Warden** _"As she listens to your story, Katja frowns, then finally smiles. 'Alright, alright, I believe you. Let's make a deal! You introduce me to this "client" of yours whom you've so kindly escorted into my town, and I'll make sure no one is watching while you slip away. But we have to go right now, before this place implodes. And if that happens, even I can't guarantee your safety..."_ 
+**Хранитель**: _«Пока она слушает твою историю, Катя хмурится, затем наконец улыбается. ‘Хорошо, хорошо, я тебе верю. Давай договоримся! Ты познакомишь меня с этим вашим ‘клиентом’, которого вы так любезно привели в мой город, и я позабочусь, чтобы никто не следил, пока вы ускользнёте. Но нам нужно идти прямо сейчас, пока это место не взорвалось. И если это случится, даже я не смогу гарантировать вашу безопасность…’»_
 
-> An hour later, Lucius finds Freya, but not the others. She explains that Wolfram and their client have already left for the vault. She agrees to take them there, but says that she needs to make a quick stop first. Something about reclaiming one of her daggers...
+> Час спустя Люций находит Фрейю, но не остальных. Она объясняет, что Вольфрам и их клиент уже ушли к склепу. Она соглашается отвести их туда, но говорит, что сначала нужно сделать короткую остановку. Что-то насчёт возвращения одного из её кинжалов…
 
-## Opposed Saves
+## Противоположные спасброски
 
-> The party has cornered their opponents (two Bandits and their Hobgoblin chief) against a steep cliff side. Lucius and Wolfram are able to take their turns right away, but Freya failed her initial DEX save and has to go after their opponents. As her friends take on each of their smaller foes, she only narrowly avoids getting her head bashed in by the Hobgoblin!
+> Группа загнала своих противников (двух бандитов и их предводителя-гоблина) к крутому обрыву. Люций и Вольфрам могут действовать сразу, но Фрейя провалила начальный спасбросок ЛОВ и должна действовать после противников. Пока её друзья сражаются с меньшими врагами, она едва избегает удара по голове от гоблина!
 
-**Freya**: _"I don't think I can survive another bout with their leader, so I'm going to try and knock him off the cliff!"_
+**Фрейя**: _«Я не думаю, что переживу ещё один раунд с их предводителем, так что я попробую сбросить его с обрыва!»_
 
-**Warden**: _"You are most at risk in this situation, meaning that if you try and push him, you will need to make the appropriate save!"_
+**Хранитель**: _«Ты в наибольшей опасности в этой ситуации, так что если ты попытаешься его толкнуть, тебе нужно будет сделать соответствующий спасбросок!»_
 
-**Freya**: _"And if I fail, I go off the cliff, right? Alright.. I think I can do this. But just in case, I'm going to make sure I'm wearing my Catring!"_
+**Фрейя**: _«И если я провалю, то сама полечу с обрыва, верно? Ладно… Думаю, я справлюсь. Но на всякий случай я надену своё Кольцо Кошки!»_
 
-> Freya rolls a STR save to try and grapple the Hobgoblin and toss him off the cliff. She rolls a 17, a fail!
+> Фрейя делает спасбросок СИЛ, чтобы схватить гоблина и сбросить его с обрыва. Она бросает 17 — провал!
 
-**Warden**: _"Their leader picks you up and flings you backward, sending you careening off the cliff. Fortunately the Catring activates its final charge, and you are able to gracefully catch a tree branch jutting off the mountainside 10ft below. It will take you two turns to climb back up, or you'll need to make a DEX save to do it quickly._"
+**Хранитель**: _«Их предводитель хватает тебя и отшвыривает назад, отправляя тебя в полёт с обрыва. К счастью, Кольцо Кошки активирует свой последний заряд, и ты грациозно цепляешься за ветку дерева, торчащую из склона в 10 футах ниже. Понадобится два хода, чтобы забраться обратно, или ты можешь сделать спасбросок ЛОВ, чтобы сделать это быстро.»_
 
-**Freya**: _"Damn. Well, hopefully my comrades will fare well enough without me until I return..."_
+**Фрейя**: _«Чёрт. Ну, надеюсь, мои товарищи продержатся без меня, пока я не вернусь…»_
 
-## Aiding an Ally
+## Помощь союзнику
 
-> The party have just arrived at the entrance to the second level of a long-forgotten mountain tomb. Freya leads the group, followed by Lucius, with Wolfram taking up the rear. Wolfram holds a lit torch, but the others have their hands free.
+> Группа только что прибыла ко входу на второй уровень давно забытой горной гробницы. Фрейя идёт впереди, за ней следует Люций, а Вольфрам замыкает шествие. Вольфрам держит зажжённый факел, но у остальных руки свободны.
 
-**Warden**: _"The path to the North veers over a twisted archway positioned atop a dark chasm. To the East, a rocky path leads downward into the murk below. What do you do?"_
+**Хранитель**: _«Путь на север ведёт через изогнутую арку, расположенную над тёмной пропастью. На востоке каменистая тропа спускается вниз, в мрак. Что вы делаете?»_
 
-**Wolfram**: _"Our quarry is said to be at the top of this blasted place! I think we should press on to the North."_
+**Вольфрам**: _«Наша цель, говорят, находится на вершине этого проклятого места! Думаю, нам стоит идти на север.»_
 
-**Warden**: _"The rest of you agree? Alright, then. Assuming you continue with the same marching orders..."_
+**Хранитель**: _«Остальные согласны? Хорошо. Предполагая, что вы сохраняете тот же порядок марша…»_
 
-**Wolfram**: _"Wait! Let me go first. My Order can reveal that which is hidden, and I feel something sinister lies ahead in the darkness. I will take the lead, stepping as cautiously as possible, my Voidglass Shard at the ready."_
+**Вольфрам**: _«Погоди! Я пойду первым. Мой Орден может раскрывать скрытое, и я чувствую, что впереди в темноте таится что-то зловещее. Я иду впереди, ступая так осторожно, как только могу, с Осколком Пустоты наготове.»_
 
-**Warden**: _"Wolfram, you carefully start across the bridge, which moans and creaks with each step. It feels solid beneath your feet, though. As the party reaches the midway point, the ground begins to shudder violently, then blossoms with cracks. It looks like it's going to collapse from behind!"_
+**Хранитель**: _«Вольфрам, ты осторожно начинаешь переходить мост, который стонет и скрипит с каждым шагом. Однако под ногами он кажется прочным. Когда группа достигает середины, земля начинает сильно дрожать, затем покрывается трещинами. Похоже, мост вот-вот рухнет сзади!»_
 
-**Wolfram**: _"If we run to the opposite side, does it look like we can make it safely?"_
+**Вольфрам**: _«Если мы побежим на другую сторону, сможем ли мы добраться в безопасности?»_
 
-**Warden**: _"You and Lucius are the farthest ahead and likely the least at risk. But Freya is last and will need to make a DEX save to arrive there safely."_
+**Хранитель**: _«Вы с Люцием впереди и, вероятно, в наименьшей опасности. Но Фрейя последняя, и ей нужно сделать спасбросок ЛОВ, чтобы добраться в безопасности.»_
 
-**Freya**: _"You just had to take the lead, didn't you, Wolfie? I have a rope. Do I have time to toss it to one of the others?"_
+**Фрейя**: _«Ну конечно, тебе обязательно надо было идти первым, да, Вольфи? У меня есть верёвка. Успею ли я бросить её кому-то из остальных?»_
 
-**Warden**: _"Yes, you can do that. Wolfram has his hands full, so Lucius is your best bet. You can easily throw a rope to him, but a STR save will be required. As you will be the most at risk, you will need to make the save."_
+**Хранитель**: _«Да, ты можешь это сделать. У Вольфрама заняты руки, так что Люций — твой лучший вариант. Ты можешь легко бросить ему верёвку, но потребуется спасбросок СИЛ. Так как ты в наибольшей опасности, тебе нужно будет сделать бросок.»_
 
-**Freya**: _"A friend and a rope still seems like a good deal to me. Let's do it!"_
+**Фрейя**: _«Друг и верёвка — всё ещё неплохая сделка. Поехали!»_
 
-> Freya rolls a 5: a success!
+> Фрейя бросает кубик: 5 — успех!
 
-**Warden**: _"As the bridge collapses, Wolfram and Lucius dash to the opposite side with Freya right behind. Just as the ground disappears beneath her feet, she tosses Lucius her rope. As the bridge collapses behind her, she slams into the wall, hanging onto the rope for dear life. Slowly, she climbs along the wall, straining to reach the ledge a few feet above her. Finally, she pulls herself onto the dusty floor."_
+**Хранитель**: _«Когда мост рушится, Вольфрам и Люций мчатся на другую сторону, а Фрейя следует за ними. Как только земля исчезает под её ногами, она бросает верёвку Люцию. Мост рушится позади, и она врезается в стену, отчаянно держась за верёвку. Медленно она карабкается по стене, напрягаясь, чтобы достать до уступа в нескольких футах выше. Наконец, она вытаскивает себя на пыльный пол.»_
 
-**Freya**: _"That was fun. What's next?"_
+**Фрейя**: _«Это было весело. Что дальше?»_
