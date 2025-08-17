@@ -1,33 +1,33 @@
 ---
 layout: default
-title: Bonds and Omens
-parent: Warden's Guide 
-grand_parent: Second Edition
+title: Узы и Предзнаменования
+parent: Руководство Хранителя
+grand_parent: Второе Издание
 ---
 
-# Bonds and Omens
+# Узы и Предзнаменования
 
-## Introduction
+## Введение
 
-Bonds and Omens provide new player characters with adventure hooks, starting gear, and abilities. And while they are distinct from character Backgrounds, they are equally useful for building a setting, or even a complete adventure!
+Узы и Предзнаменования предоставляют новым персонажам игроков крючки для приключений, начальное снаряжение и способности. Хотя они отличаются от Предысторий персонажей, они не менее полезны для создания мира или даже целого приключения!
 
-## Bonds
+## Узы
 
-Bonds can often tie a player character to another PC, the setting, and its characters. A PC can resolve a Bond by discovering the truth behind its mysteries or by solving its root cause. In this case, the character should experience Growth of some kind, and the Warden can optionally create a new Bond for the PC. Player characters are not required to resolve their Bonds. 
+Узы часто связывают персонажа игрока с другим персонажем, миром игры или его обитателями. Персонаж может разрешить Узы, раскрыв правду, скрывающуюся за их тайнами, или устранив их первопричину. В этом случае персонаж должен испытать Рост в каком-либо виде, а Хранитель может по желанию создать новые Узы для персонажа. Персонажи игроков не обязаны разрешать свои Узы.
 
-### Bonds Should...
+### Узы должны...
 
-- Give a character an item (often _petty_) _or_ a unique ability.
-- Encourage character engagement with the implied setting.
-- Flesh out a character's history without relying on events tied to specific Backgrounds. 
-- Provide a character with a quest, opportunity, or plan of action. 
+- Дать персонажу предмет (часто _незначительный_) _или_ уникальную способность.
+- Стимулировать вовлеченность персонажа в подразумеваемый мир игры.
+- Раскрывать историю персонажа, не опираясь на события, связанные с конкретными Предысториями.
+- Предоставить персонажу задание, возможность или план действий.
 
-## Omens
+## Предзнаменования
 
-Omens are the seeds of an adventure yet to come, premonitions of a future disaster, or the cause of a problem the characters are currently facing. An Omen is resolved when the characters reveal the truth behind its origin or resolve its dangers. Resolving an Omen should yield Growth of some kind, either for the party as a collective or to an entangled individual. If an Omen is ignored, it should come to pass and wreak whatever havoc it may.
+Предзнаменования — это зачатки грядущего приключения, предчувствия будущей катастрофы или причина проблемы, с которой персонажи сталкиваются в данный момент. Предзнаменование считается разрешенным, когда персонажи раскрывают правду о его происхождении или устраняют его опасности. Разрешение Предзнаменования должно принести Рост какого-либо вида, либо для всей группы, либо для связанного с ним персонажа. Если Предзнаменование игнорируется, оно должно сбыться и принести те бедствия, которые оно сулит.
 
-### Omens Should...
+### Предзнаменования должны...
 
-- Never rely on a specific player character for relevance.
-- Alway tell the characters something about the setting they did not already know.
-- Reveal a pattern or other obvious indicator that something terrible is going on. 
+- Никогда не зависеть от конкретного персонажа игрока для своей значимости.
+- Всегда сообщать персонажам что-то новое о мире игры, чего они еще не знали.
+- Указывать на закономерность или другой очевидный признак того, что происходит нечто ужасное.

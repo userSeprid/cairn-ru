@@ -5,41 +5,41 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Aurifex
+# Аурифекс
 
-> You are an artisan of the arcane, a smith of subtle forces. In the crucible of your workshop, the laws that govern this world are warped to suit your needs. 
+> Вы — мастер тайных искусств, кузнец тонких сил. В горниле вашей мастерской законы этого мира подстраиваются под ваши нужды.
 
-## Names
+## Имена
 
-Hestia, Basil, Rune, Prism, Ember, Quintess, Aludel, Mordant, Salaman, Jazia
+Гестия, Базиль, Руна, Призма, Эмбер, Квинтесс, Алюдель, Мордант, Саламан, Джазия
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Lantern
-- Oil Can (6 uses)
-- Needle-knife (d6)
-- Protective Gloves (_petty_)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Фонарь
+- Масляная канистра (6 использований)
+- Игольчатый нож (d6)
+- Защитные перчатки (_мелочь_)
 
-## What went horribly wrong? Roll 1d6:
+## Что пошло ужасно не так? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                                                     |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | There was an explosion, and you lost your sense of smell. Well, almost: you can sniff out gold as a pig does truffles. Take a **Tin of Snuff** (6 uses) to dampen the impact. Use it every day or become _deprived_.                                  |
-| **2** | You dematerialized a beloved pet. Now it follows you around, invisible but always present. Although it cannot interact with the physical realm, you are able to share its senses. (Add a **Fatigue** each time.) It follows basic commands. |
-| **3** | You were exposed to a long-acting truth serum whose effects have yet to wear off. The disorder has its advantages: you cannot repeat lies you've heard, either.                                                                     |
-| **4** | You were adept at creating _fake_ gold, which is almost as good. Eventually, your ruse was discovered, and you had to make a hasty retreat. Take a heavy **Metal Ingot** and **Gold Powder** (3 uses).                                                    |
-| **5** | Your alchemical recipe worked, but a rival stole the blueprint before your claims could be proven. Take a prototype **Blunderbuss** (d12, _blast_, _bulky_) that takes one round to reload, and a taste for revenge.                                                      |
-| **6** | Ridiculed for discovering how to turn gold into _lead_, you were a laughing stock. Take a bottle of **Universal Solvent** (2 uses) that dissolves anything it touches into its constituent parts.                                   |
+|       |                                                                                                                                                                                                                                                                |
+|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | Взрыв лишил вас обоняния. Почти: вы можете чуять золото, как свинья — трюфели. Возьмите **Табакерку** (6 использований) для смягчения эффекта. Используйте каждый день или станете _истощенным_.                                                               |
+| **2** | Вы дематериализовали любимого питомца. Теперь он следует за вами, невидимый, но всегда рядом. Хотя он не может взаимодействовать с физическим миром, вы можете использовать его чувства. (Добавьте **Усталость** за каждый раз.) Он выполняет простые команды. |
+| **3** | Вы подверглись воздействию длительного сывороточного зелья правды, эффект которого еще не прошел. Это имеет преимущества: вы не можете повторять услышанную ложь.                                                                                              |
+| **4** | Вы мастерски создавали _фальшивое_ золото, почти неотличимое. Но обман раскрыли, и вам пришлось бежать. Возьмите тяжелый **Металлический слиток** и **Золотую пыль** (3 использования).                                                                        |
+| **5** | Ваш алхимический рецепт сработал, но соперник украл чертеж до доказательства ваших прав. Возьмите прототип **Тромбона** (d12, _взрыв_, _громоздкий_), который перезаряжается один раунд, и жажду мести.                                                        |
+| **6** | Вас высмеяли за открытие превращения золота в _свинец_. Возьмите бутылку **Универсального растворителя** (2 использования), растворяющего все, чего касается, на составные части.                                                                              |
 
-## What alchemical marvel is the product of your latest ingenuity? Roll 1d6:
+## Какое алхимическое чудо — продукт вашей последней изобретательности? Бросьте 1d6:
 
-|       |                    |                                                                                                                                                                                                                      |
-| ----- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **Pyrophoric Gel** | A sticky green fluid that catches fire when exposed to air, then burns for 8 hours. Cannot be extinguished (1 use).                                                                                                |
-| **2** | **Blast Sphere**   | A head-sized iron ball filled with explosive powder that detonates on impact (d12, _blast_, _bulky_, 1 use).                                                                                                             |
-| **3** | **Aqua Vita**      | Purifies any liquid, converting it to pure water. Drinking it cures 1d6 STR (1 use).                                                                                                                                         |
-| **4** | **Mimic Stone**    | Records a short phrase that can later be played back.                                                                                                                                                     |
-| **5** | **Spark Dust**     | Ignites easily and quickly. Useful for starting a fire or as an incendiary device (3 uses).                                                                                                                           |
-| **6** | **Homunculus**     | A miniature clay replica of yourself that follows your every command. It hates being enthralled to you and complains bitterly whenever possible. Any damage done to the homunculus is also done to you. 3 HP, 4 STR, 13 DEX, 5 WIL |
+|       |                     |                                                                                                                                                                                                 |
+|-------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Пирофорный гель** | Липкая зеленая жидкость, которая загорается при контакте с воздухом и горит 8 часов. Нельзя потушить (1 использование).                                                                         |
+| **2** | **Взрывная сфера**  | Железный шар размером с голову, наполненный взрывчатым порошком, взрывается при ударе (d12, _взрыв_, _громоздкий_, 1 использование).                                                            |
+| **3** | **Аква Вита**       | Очищает любую жидкость, превращая ее в чистую воду. Питье лечит 1d6 СИЛ (1 использование).                                                                                                      |
+| **4** | **Камень-имитатор** | Записывает короткую фразу, которую можно позже воспроизвести.                                                                                                                                   |
+| **5** | **Искровая пыль**   | Легко и быстро воспламеняется. Полезна для разведения огня или как зажигательное устройство (3 использования).                                                                                  |
+| **6** | **Гомункулус**      | Миниатюрная глиняная копия вас, следующая всем вашим командам. Ненавидит быть подчиненным и жалуется при любой возможности. Любой урон гомункулусу наносится и вам. 3 ОЗ, 4 СИЛ, 13 ЛОВ, 5 ВОЛ. |

@@ -1,599 +1,614 @@
 ---
 title: Forest Seeds
 layout: default
-parent: Warden's Guide 
+parent: Warden's Guide
 grand_parent: Second Edition
 ---
 
-# Forest Seeds
+# Семена Леса
 
-## Forestcrawls
+## Лесные походы
 
-A forestcrawl is a simple method for exploring a large forested area, typically made up of branching trails connecting scattered points of interest. While a forestcrawl has some of the same properties as a traditional dungeon delve, it swaps stone walls and ceilings for the dense, non-linear design of a heavily wooded area. Instead of rooms, points of interest are defined as clearings or major changes in the forested landscape. However unlike exploring a dungeon, characters can take shortcuts, go "off-trail," or climb trees to get a better look around (with a cost, of course).
+Лесной поход — это простой способ исследования обширной лесной территории, обычно состоящей из разветвленных троп, соединяющих разбросанные точки интереса. Хотя лесной поход имеет некоторые общие черты с традиционным исследованием подземелий, вместо каменных стен и потолков он предлагает густую, нелинейную структуру сильно заросшей местности. Вместо комнат точки интереса определяются как поляны или значительные изменения в лесном ландшафте. Однако, в отличие от подземелий, персонажи могут срезать путь, идти "вне тропы" или взбираться на деревья, чтобы лучше осмотреться (разумеется, с определённой ценой).
 
-### Exploring The Wood
+### Исследование Леса
 
-- Follow the _Dungeon_ exploration procedures found in the Player's Guide, but rather than rolling for Dungeon Events, use the Wilderness Events table instead.
-- If the party attempts to step off the trail and cut through the forest, the Warden should make any associated costs clear: added travel time, effort, special tools that may be required, and any obvious dangers. Going off-trail also automatically triggers a roll on the Wilderness Events table.
-- Points in a forestcrawl are close to each other. When traveling on clearly marked trails, a small forest (10-15 POIs) can be explored in a single Watch.
-- Rely on the fiction and common sense to determine how much daylight is available, whether a suitable area is available for rest, and what the costs or dangers the forest may contain in the darkness. 
+- Следуйте процедурам исследования _Подземелий_, описанным в Руководстве Игрока, но вместо таблицы Событий Подземелий используйте таблицу Событий Дикой Природы.
+- Если группа пытается сойти с тропы и пробираться через лес напрямую, Хранитель должен ясно обозначить связанные с этим затраты: дополнительное время в пути, усилия, специальные инструменты, которые могут потребоваться, и очевидные опасности. Выход за пределы тропы автоматически вызывает бросок по таблице Событий Дикой Природы.
+- Точки в лесном походе расположены близко друг к другу. При движении по ясно обозначенным тропам небольшой лес (10–15 точек интереса) можно исследовать за один Час.
+- Опирайтесь на вымысел и здравый смысл, чтобы определить, сколько дневного света доступно, есть ли подходящее место для отдыха и какие опасности или затраты может таить лес в темноте.
 
-## Creating a Forest
+## Создание Леса
 
-Follow this procedure for any forested terrain in a region. If a conflict or interesting pattern emerges, be open to restating or modifying any earlier results! 
+Следуйте этой процедуре для любой лесной местности в регионе. Если возникает конфликт или интересный шаблон, будьте готовы пересмотреть или изменить предыдущие результаты!
 
-### Materials Required
+### Необходимые материалы
 
-- A sheet of paper and a notebook. Letter/A4 is fine.
-- Pencils and erasers. Colored pencils or crayons are good, too.
-- At least one d6 and one d20, but 6d6 and 2d20 would be ideal.
+- Лист бумаги и блокнот. Формат A4 подойдёт.
+- Карандаши и ластики. Цветные карандаши или мелки тоже пригодятся.
+- Как минимум один d6 и один d20, но идеально иметь 6d6 и 2d20.
 
-> Going forward, we will refer to the sheet of paper as the **map**.
-> As with any other rule, if you don't like a table result, roll again or tweak as desired!
+> Далее мы будем называть лист бумаги **картой**.
+> Как и с любым другим правилом, если результат таблицы вам не нравится, бросьте ещё раз или измените по своему усмотрению!
 
-### Overview
+### Обзор
 
-1. Describe the forest.
-2. Describe the spirit of the forest.
-3. Create the forest's POIs.
-4. Create the forest's trails.
-5. Create forest encounters.
-6. Name the forest.
+1. Опишите лес.
+2. Опишите дух леса.
+3. Создайте точки интереса леса.
+4. Создайте тропы леса.
+5. Создайте лесные встречи.
+6. Дайте лесу имя.
 
-## Forest Description
+## Описание Леса
 
-Roll on the [Forest Description](#forest-description) and write the results in your notebook. This table both indicates how outsiders perceive the forest as well as any unique natural features it may have. If the forested terrain was generated using the methods described in the Setting Seeds chapter, consider how the associated Landmark affects it as well.
+Сделайте бросок по таблице [Описание Леса](#forest-description) и запишите результаты в блокнот. Эта таблица указывает, как посторонние воспринимают лес, а также его уникальные природные особенности. Если лесная местность была создана с использованием методов, описанных в главе "Семена Мира", подумайте, как связанный с ней Ориентир влияет на лес.
 
-> Landmarks help travelers navigate through the dense foliage, acting as geographic reference points: unusually tall trees, watchtowers, and so on. Most forest landmarks are visible only by climbing a tree, though a few are large enough to stand out from the green. Some landmarks are _heard_ rather than seen.
+> Ориентиры помогают путникам ориентироваться в густой листве, выступая географическими точками отсчёта: необычно высокие деревья, сторожевые башни и так далее. Большинство лесных ориентиров видны только при восхождении на дерево, хотя некоторые достаточно велики, чтобы выделяться среди зелени. Некоторые ориентиры скорее _слышны_, чем видны.
 
-Roll 1d20 for each column and combine the results.
+Сделайте бросок 1d20 для каждого столбца и объедините результаты.
 
-|         |                 |                 |
-| ------- | --------------- | --------------- |
-| **d20** | **Description** | **Description** |
-| **1**   | Barren          | Ancient         |
-| **2**   | Crystalline     | Awakening       |
-| **3**   | Diseased        | Buzzing         |
-| **4**   | Dying           | Decaying        |
-| **5**   | Flowering       | Flooded         |
-| **6**   | Glowing         | Foggy           |
-| **7**   | Hallowed        | Frigid          |
-| **8**   | Mossy           | Frozen          |
-| **9**   | Murky           | Fungal          |
-| **10**  | Perilous        | Hidden          |
-| **11**  | Petrified       | Infested        |
-| **12**  | Polluted        | Misty           |
-| **13**  | Primeval        | Mossy           |
-| **14**  | Scorched        | Overgrown       |
-| **15**  | Secluded        | Sacred          |
-| **16**  | Suffocating     | Secluded        |
-| **17**  | Timeless        | Silent          |
-| **18**  | Uncharted       | Smoldering      |
-| **19**  | Unspoilt        | Sunlit          |
-| **20**  | Winding         | Wild            |
+|         |                 |                |
+|---------|-----------------|----------------|
+| **d20** | **Описание**    | **Описание**   |
+| **1**   | Бесплодный      | Древний        |
+| **2**   | Кристаллический | Пробуждающийся |
+| **3**   | Больной         | Жужжащий       |
+| **4**   | Умирающий       | Гниющий        |
+| **5**   | Цветущий        | Затопленный    |
+| **6**   | Светящийся      | Туманный       |
+| **7**   | Священный       | Ледяной        |
+| **8**   | Мшистый         | Замёрзший      |
+| **9**   | Мутный          | Грибной        |
+| **10**  | Опасный         | Скрытый        |
+| **11**  | Окаменевший     | Заражённый     |
+| **12**  | Затуманенный    | Туманный       |
+| **13**  | Первозданный    | Мшистый        |
+| **14**  | Выжженный       | Заросший       |
+| **15**  | Уединённый      | Священный      |
+| **16**  | Удушающий       | Уединённый     |
+| **17**  | Вневременной    | Безмолвный     |
+| **18**  | Неизведанный    | Тлеющий        |
+| **19**  | Нетронутый      | Солнечный      |
+| **20**  | Извилистый      | Дикий          |
 
-## The Spirit of the Forest
+## Дух Леса
 
-In some ways, the Wood is a single entity, its brain alive within every tree and plant, connected via a network of thorn and branch. The animals and plants are its limbs, directing its wants, desires, fears, and needs. The creatures that live within its boundaries are its blood, answering its call by delivering much needed defenses and rebuffing interlopers. The Wood will always protect itself and its children. Roll on the [Traits](#traits) and [Forest Agenda](#forest-agenda) tables, writing the results in your notebook. This describes the general attitude of the creatures found in the forest as well as what the forest _wants_ as a whole.
+В каком-то смысле Лес — это единое существо, его разум живёт в каждом дереве и растении, связанном сетью колючек и ветвей. Животные и растения — его конечности, выполняющие его желания, страхи и потребности. Существа, живущие в его границах, — его кровь, отвечающая на его зов, обеспечивая защиту и отгоняя незваных гостей. Лес всегда защищает себя и своих детей. Сделайте бросок по таблицам [Черты](#traits) и [Цели Леса](#forest-agenda), записав результаты в блокнот. Это описывает общее отношение существ, обитающих в лесу, и то, чего Лес хочет в целом.
 
-### Traits
+### Черты
 
-Roll 1d20 for each column and combine the results.
+Сделайте бросок 1d20 для каждого столбца и объедините результаты.
 
-|         |             |                |
-| ------- | ----------- | -------------- |
-| **d20** | **Virtues** | **Vices**      |
-| **1**   | Adaptive    | Aggressive     |
-| **2**   | Balanced    | Aloof          |
-| **3**   | Brave       | Covetous       |
-| **4**   | Clever      | Detached       |
-| **5**   | Cultivating | Dominating     |
-| **6**   | Empathic    | Doubtful       |
-| **7**   | Enduring    | Invasive       |
-| **8**   | Graceful    | Judgmental     |
-| **9**   | Hardy       | Naive          |
-| **10**  | Harmonious  | Obscuring      |
-| **11**  | Independent | Overzealous    |
-| **12**  | Learned     | Parasitic      |
-| **13**  | Nurturing   | Passive        |
-| **14**  | Observant   | Polluting      |
-| **15**  | Purifying   | Predatory      |
-| **16**  | Resolute    | Prideful       |
-| **17**  | Sensible    | Rigid          |
-| **18**  | Sharp       | Scatterbrained |
-| **19**  | Stable      | Selfish        |
-| **20**  | Trusting    | Territorial    |
+|         |                  |                 |
+|---------|------------------|-----------------|
+| **d20** | **Добродетели**  | **Пороки**      |
+| **1**   | Адаптивный       | Агрессивный     |
+| **2**   | Сбалансированный | Отчуждённый     |
+| **3**   | Храбрый          | Жадный          |
+| **4**   | Умный            | Отстранённый    |
+| **5**   | Плодородный      | Доминирующий    |
+| **6**   | Эмпатичный       | Сомневающийся   |
+| **7**   | Выносливый       | Инвазивный      |
+| **8**   | Грациозный       | Осуждающий      |
+| **9**   | Стойкий          | Наивный         |
+| **10**  | Гармоничный      | Затемняющий     |
+| **11**  | Независимый      | Фанатичный      |
+| **12**  | Учёный           | Паразитический  |
+| **13**  | Заботливый       | Пассивный       |
+| **14**  | Наблюдательный   | Загрязняющий    |
+| **15**  | Очищающий        | Хищный          |
+| **16**  | Решительный      | Горделивый      |
+| **17**  | Разумный         | Жёсткий         |
+| **18**  | Острый           | Рассеянный      |
+| **19**  | Стабильный       | Эгоистичный     |
+| **20**  | Доверчивый       | Территориальный |
 
-#### Forest Agenda
+#### Цели Леса
 
-Roll 1d20 for each column and combine the results.
+Сделайте бросок 1d20 для каждого столбца и объедините результаты.
 
-|         |                |              |
-| ------- | -------------- | ------------ |
-| **d20** | **Goal**       | **Obstacle** |
-| **1**   | Abundance     | Agreements    |
-| **2**   | Awakening     | Belief        |
-| **3**   | Balance       | Contamination |
-| **4**   | Cleansing     | Disease       |
-| **5**   | Conservation  | Exploitation  |
-| **6**   | Defense       | Fragmentation |
-| **7**   | Discovery     | Frailty       |
-| **8**   | Emancipation  | Greed         |
-| **9**   | Enrichment    | Ignorance     |
-| **10**  | Evolution     | Infestation   |
-| **11**  | Expansion     | Invasion      |
-| **12**  | Harmony       | Isolation     |
-| **13**  | Healing       | Leadership    |
-| **14**  | Integration   | Oppression    |
-| **15**  | Justice       | Pollution     |
-| **16**  | Metamorphosis | Scarcity      |
-| **17**  | Purification  | Stasis        |
-| **18**  | Rebirth       | Turmoil       |
-| **19**  | Tranquility   | Vulnerability |
-| **20**  | Unity         | Vulnerability |
+|         |                |                 |
+|---------|----------------|-----------------|
+| **d20** | **Цель**       | **Препятствие** |
+| **1**   | Изобилие       | Соглашения      |
+| **2**   | Пробуждение    | Вера            |
+| **3**   | Баланс         | Загрязнение     |
+| **4**   | Очищение       | Болезнь         |
+| **5**   | Сохранение     | Эксплуатация    |
+| **6**   | Защита         | Фрагментация    |
+| **7**   | Открытие       | Хрупкость       |
+| **8**   | Освобождение   | Жадность        |
+| **9**   | Обогащение     | Невежество      |
+| **10**  | Эволюция       | Заражение       |
+| **11**  | Расширение     | Вторжение       |
+| **12**  | Гармония       | Изоляция        |
+| **13**  | Исцеление      | Лидерство       |
+| **14**  | Интеграция     | Угнетение       |
+| **15**  | Справедливость | Загрязнение     |
+| **16**  | Метаморфозы    | Нехватка        |
+| **17**  | Очищение       | Стазис          |
+| **18**  | Возрождение    | Смятение        |
+| **19**  | Спокойствие    | Уязвимость      |
+| **20**  | Единство       | Уязвимость      |
 
-## Create the Map
+## Создание Карты
 
-### Create POIs
+### Создание Точек Интереса
 
-- Roll **8-12 d6** dice on the dungeon map, ignoring any dice that fall off the page. These are the Points of Interest (POI) in the forest.
-- Write the face-up results on the page using the [Forest Die Drop Table](#forest-die-drop-table). For example, the number **4** would indicate a **Shelter**, which you would denote with the letter "S".
-- Select two opposite points, preferably close to the page border. These are the forest's entrance and exit.
-- Starting with the entrance and ending at the exit, number each POI on the map.
-- Roll on the relevant tables for each point, writing the results in your notebook.
-- Filter the table results through the table results you generated earlier in this process.
+- Бросьте **8–12 d6** на карту подземелья, игнорируя кубики, которые упали за пределы листа. Это Точки Интереса (ТИ) в лесу.
+- Запишите результаты, показанные на кубиках, на карте, используя таблицу [Бросок Кубика для Леса](#forest-die-drop-table). Например, число **4** обозначает **Укрытие**, которое вы отметите буквой "У".
+- Выберите две противоположные точки, желательно близко к краю листа. Это вход и выход из леса.
+- Начиная с входа и заканчивая выходом, пронумеруйте каждую ТИ на карте.
+- Сделайте броски по соответствующим таблицам для каждой точки, записывая результаты в блокнот.
+- Фильтруйте результаты таблиц через результаты, полученные ранее в этом процессе.
 
-#### Forest Die Drop Table
+#### Таблица Броска Кубика для Леса
 
-|         |         |
-| ------- | ------- |
-| **d6**  | **POI** |
-| **1**   | Monster |
-| **2-3** | Ruins   |
-| **4**   | Shelter |
-| **5-6** | Hazard  |
+|         |           |
+|---------|-----------|
+| **d6**  | **ТИ**    |
+| **1**   | Монстр    |
+| **2-3** | Руины     |
+| **4**   | Укрытие   |
+| **5-6** | Опасность |
 
-## Trails
+## Тропы
 
-### Trail Types
+### Типы Троп
 
-- **Standard** trails are obvious or well-trod routes between two points. _Represented by a thick line._
-- **Hidden** trails do not appear on any known maps. Their discovery always requires some kind of cost. _Represented by a dashed line._
-- **Conditional** trails may be blocked, or requires specialized tools (boats, climbing gear, etc.) to cross. Others may even be impossible to navigate without a map or guide. _Represented by a crossed line._
+- **Стандартные** тропы — это очевидные или хорошо протоптанные маршруты между двумя точками. _Обозначаются толстой линией._
+- **Скрытые** тропы не указаны на известных картах. Их обнаружение всегда требует определённых затрат. _Обозначаются пунктирной линией._
+- **Условные** тропы могут быть перекрыты или требовать специальных инструментов (лодки, альпинистское снаряжение и т.д.) для прохождения. Некоторые могут быть непроходимы без карты или проводника. _Обозначаются перечёркнутой линией._
 
-### Draw Trails
+### Рисование Троп
 
-- Starting with the entrance, draw 1-4 paths between each point.
-  - Create loops, branching paths, dead-ends, and shortcuts between points.
-  - Some paths are Conditional, represented by a crossed line.
-  - Some paths are Hidden, represented by a dashed line.
-  - If possible, create intersections (crossed lines) with no points in between.
-- Create trails by drawing over paths that connect 3-4 points in an obvious, consistent, or interesting manner. 
-  - Hidden paths and short, isolated routes are not usually a part of a trail.
-  - Use colored pencils or crayons to help distinguish different trails.
-- Roll on the [Trail Types](#trail-types) table for each trail, recording the results in your notebook. 
+- Начиная с входа, нарисуйте 1–4 пути между каждой точкой.
+  - Создавайте петли, разветвления, тупики и короткие пути между точками.
+  - Некоторые пути являются Условными, обозначаются перечёркнутой линией.
+  - Некоторые пути являются Скрытыми, обозначаются пунктирной линией.
+  - По возможности создавайте пересечения (перечёркнутые линии) без точек между ними.
+- Создавайте тропы, рисуя линии над путями, соединяющими 3–4 точки очевидным, последовательным или интересным образом.
+  - Скрытые пути и короткие изолированные маршруты обычно не являются частью тропы.
+  - Используйте цветные карандаши или мелки, чтобы различать разные тропы.
+- Сделайте бросок по таблице [Типы Троп](#trail-types) для каждой тропы, записывая результаты в блокнот.
 
-#### Trail Types
+#### Типы Троп
 
-Roll 1d20 for each column and combine the results.
+Сделайте бросок 1d20 для каждого столбца и объедините результаты.
 
-|         |                    |                    |
-| ------- | ------------------ | ------------------ |
-| **d20** | **Type**           | **Marker**         |
-| **1**   | Animal Path        | Bear Rubbings      |
-| **2**   | Bandit's Run       | Bent Trees         |
-| **3**   | Bouldered Way      | Claw Marks         |
-| **4**   | Cloistered Grove   | Damaged Flora      |
-| **5**   | Deer Crossing      | Deer Tracks        |
-| **6**   | Dry Riverbed       | Distant Singing    |
-| **7**   | Fae Passage        | Faint Laughter     |
-| **8**   | Farm Trail         | Fox Prints         |
-| **9**   | Foraging Path      | Fresh Spiderwebs   |
-| **10**  | Hunter's Track     | Giant Feathers     |
-| **11**  | King's March       | Glowing Toadstools |
-| **12**  | Merchant's Road    | Muted Bells        |
-| **13**  | Old Logging Road   | Peripheral Images  |
-| **14**  | Orchard Path       | Rabbit Droppings   |
-| **15**  | Pilgrim's Footpath | Serpent Traces     |
-| **16**  | Spore Saturated    | Smoke              |
-| **17**  | Sticky Sap Path    | Stillness          |
-| **18**  | Trail Tree         | Stone Piles        |
-| **19**  | Treeline Heights   | Swaying Plants     |
-| **20**  | War Route          | Tree Carvings      |
+|         |                           |                           |
+|---------|---------------------------|---------------------------|
+| **d20** | **Тип**                   | **Маркер**                |
+| **1**   | Звериная тропа            | Следы медведя             |
+| **2**   | Разбойничий путь          | Согнутые деревья          |
+| **3**   | Каменистый путь           | Следы когтей              |
+| **4**   | Уединённая роща           | Повреждённая флора        |
+| **5**   | Олений переход            | Следы оленя               |
+| **6**   | Сухое русло               | Отдалённое пение          |
+| **7**   | Фейский проход            | Тихий смех                |
+| **8**   | Фермерская тропа          | Следы лисицы              |
+| **9**   | Тропа собирателей         | Свежая паутина            |
+| **10**  | Охотничья тропа           | Гигантские перья          |
+| **11**  | Королевский марш          | Светящиеся грибы          |
+| **12**  | Купеческий тракт          | Приглушённые колокольчики |
+| **13**  | Старая лесопильная дорога | Периферийные образы       |
+| **14**  | Садовая тропа             | Кроличьи следы            |
+| **15**  | Путь паломников           | Змеиные следы             |
+| **16**  | Грибной путь              | Дым                       |
+| **17**  | Липкая смоляная тропа     | Тишина                    |
+| **18**  | Древесная тропа           | Каменные кучи             |
+| **19**  | Линия кроны               | Качающиеся растения       |
+| **20**  | Военный маршрут           | Резьба на деревьях        |
 
-> If some of the results seem incongruous, that's OK! Turn these juxtapositions into questions like "Why _is_ there an old logging road leading to the bandit's hideout?" That said, don't be afraid to choose a more appropriate result if you're having a hard time making it work!
+> Если некоторые результаты кажутся несоответствующими, это нормально! Превратите эти противоречия в вопросы, например: "Почему _действительно_ старая лесопильная дорога ведёт к разбойничьему укрытищу?" Тем не менее, не бойтесь выбрать более подходящий результат, если вам сложно заставить его работать!
 
-#### Monster
+#### Монстр
 
-Monsters are any dangerous creatures one might encounter in the forest. This does not mean they will attack intruders by default! Monsters are not "waiting around" for characters to stumble upon them, but have their own wants and goals. Some monsters can talk, reason, and even beg for mercy. _People can be monsters, too_.
+Монстры — это любые опасные существа, которых можно встретить в лесу. Это не значит, что они по умолчанию атакуют пришельцев! Монстры не "ждут", пока персонажи наткнутся на них, у них есть свои собственные желания и цели. Некоторые монстры могут говорить, рассуждать и даже молить о пощаде. _Люди тоже могут быть монстрами_.
 
-Roll 1d20 for each column and combine the results.
+Сделайте бросок 1d20 для каждого столбца и объедините результаты.
 
-|         |              |              |
-| ------- | ------------ | ------------ |
-| **d20** | **Monster**  | **Activity** |
-| **1**   | Bandit       | Burrowing    |
-| **2**   | Blink Dog    | Burying      |
-| **3**   | Blood Elk    | Destroying   |
-| **4**   | Centaur      | Devouring    |
-| **5**   | Dryad        | Dying        |
-| **6**   | Ettin        | Fighting     |
-| **7**   | Gargoyle     | Foraging     |
-| **8**   | Green Dragon | Guarding     |
-| **9**   | Grizzly Bear | Hiding       |
-| **10**  | Killer Bees  | Hunting      |
-| **11**  | Naga         | Killing      |
-| **12**  | Night Cat    | Mating       |
-| **13**  | Owlbear      | Mourning     |
-| **14**  | Pixie        | Patrolling   |
-| **15**  | Skeleton     | Prowling     |
-| **16**  | Treant       | Recuperating |
-| **17**  | Unicorn      | Scouting     |
-| **18**  | Will-o-Wisp  | Stalking     |
-| **19**  | Wolf         | Torturing    |
-| **20**  | Wood Troll   | Trapped      |
+|         |                   |                     |
+|---------|-------------------|---------------------|
+| **d20** | **Монстр**        | **Действие**        |
+| **1**   | Бандит            | Роющий              |
+| **2**   | Мерцающая собака  | Хоронящий           |
+| **3**   | Кровавый олень    | Разрушающий         |
+| **4**   | Кентавр           | Пожирающий          |
+| **5**   | Дриада            | Умирающий           |
+| **6**   | Эттин             | Сражающийся         |
+| **7**   | Горгулия          | Собирающий          |
+| **8**   | Зелёный дракон    | Охраняющий          |
+| **9**   | Медведь гризли    | Прячущийся          |
+| **10**  | Пчёлы-убийцы      | Охотящийся          |
+| **11**  | Нага              | Убивающий           |
+| **12**  | Ночной кот        | Спаривающийся       |
+| **13**  | Совомедведь       | Скорбящий           |
+| **14**  | Пикси             | Патрулирующий       |
+| **15**  | Скелет            | Рыщущий             |
+| **16**  | Треант            | Восстанавливающийся |
+| **17**  | Единорог          | Разведывающий       |
+| **18**  | Блуждающий огонёк | Выслеживающий       |
+| **19**  | Волк              | Пытающий            |
+| **20**  | Лесной тролль     | Попавший в ловушку  |
 
-#### Ruins
+#### Руины
 
-Forests are wild places, but that does not mean people haven't tried to tame them. The remnants of these attempts still show up from time to time, hinting at the folly of those who would stand against the Wood.
+Леса — дикие места, но это не значит, что люди не пытались их приручить. Остатки этих попыток всё ещё встречаются, намекая на безрассудство тех, кто осмелился противостоять Лесу.
 
-Roll 1d20 for each column and combine the results.
+Сделайте бросок 1d20 для каждого столбца и объедините результаты.
 
-|         |                     |                                        |
-| ------- | ------------------- | -------------------------------------- |
-| **d20** | **Ruin**            | **Feature**                            |
-| **1**   | Abandoned Manor     | A Forest Spirit, Ready to Die          |
-| **2**   | Broken Sundial      | A Hag, Foraging for Ingredients        |
-| **3**   | Chipped Bell Tower  | A Mirror of Itself                     |
-| **4**   | Collapsed Megalith  | A Self-Obsessed Sprite                 |
-| **5**   | Crumbled Watchtower | A Silent, Ghostly Concert              |
-| **6**   | Decomposed Canoes   | A Very Tiny Ruined Village             |
-| **7**   | Entangled Pavilion  | Bound by an Unbreakable Curse          |
-| **8**   | Exposed Workshop    | Bound Creature                         |
-| **9**   | Flooded Monastery   | Broken Portal                          |
-| **10**  | Moldering Farmhouse | Fresh Corpses                          |
-| **11**  | Neglected Shrine    | Hidden Cache                           |
-| **12**  | Overrun Estate      | Hooded Men Completing a Ritual         |
-| **13**  | Petrified Campsite  | Inaudible Whispers from All Directions |
-| **14**  | Rotted Mill         | Marked by Battles Of Yore              |
-| **15**  | Ruined Cloister     | Overrun with Unusual Flora             |
-| **16**  | Rusted Market       | Realistic Toy Soldiers                 |
-| **17**  | Shattered Bridge    | Remnants of a Failed Ritual            |
-| **18**  | Splintered Obelisk  | The Veil Between Worlds Is Thin        |
-| **19**  | Sunken Gazebo       | Visions of the Past                    |
-| **20**  | Toppled Statue      | Warded Grounds                         |
+|         |                              |                                     |
+|---------|------------------------------|-------------------------------------|
+| **d20** | **Руины**                    | **Особенность**                     |
+| **1**   | Заброшенный особняк          | Лесной дух, готовый умереть         |
+| **2**   | Разбитые солнечные часы      | Ведьма, собирающая ингредиенты      |
+| **3**   | Треснувшая колокольня        | Зеркало самого себя                 |
+| **4**   | Обрушившийся мегалит         | Самовлюблённый спрайт               |
+| **5**   | Разрушенная сторожевая башня | Тихий призрачный концерт            |
+| **6**   | Сгнившие каноэ               | Очень крошечная разрушенная деревня |
+| **7**   | Запутанный павильон          | Скованный нерушимым проклятием      |
+| **8**   | Открытая мастерская          | Скованное существо                  |
+| **9**   | Затопленный монастырь        | Разбитый портал                     |
+| **10**  | Гниющая ферма                | Свежие трупы                        |
+| **11**  | Заброшенное святилище        | Тайный склад                        |
+| **12**  | Заросшее поместье            | Люди в капюшонах завершают ритуал   |
+| **13**  | Окаменевший лагерь           | Невнятные шёпоты со всех сторон     |
+| **14**  | Сгнившая мельница            | Отмечен битвами прошлого            |
+| **15**  | Разрушенный монастырь        | Заросший необычной флорой           |
+| **16**  | Ржавая ярмарка               | Реалистичные игрушечные солдаты     |
+| **17**  | Разрушенный мост             | Остатки неудачного ритуала          |
+| **18**  | Расколотый обелиск           | Завеса между мирами тонка           |
+| **19**  | Затонувшая беседка           | Видения прошлого                    |
+| **20**  | Поваленная статуя            | Охраняемая территория               |
 
-#### Shelter
+#### Укрытие
 
-Despite its wild and unpredictable nature, there have always been those brave, skilled, or foolhardy enough to try and build a life in the Wood. And some do succeed, leaving their mark via smoldering campfire or gray tower, offering a welcome respite to weary travelers. 
+Несмотря на дикую и непредсказуемую природу леса, всегда находились храбрецы, умельцы или безрассудные, пытавшиеся построить жизнь в Лесу. И некоторым это удавалось, оставляя свой след в виде тлеющего костра или серой башни, предлагая желанный отдых уставшим путникам.
 
-Roll 1d20 for each column and combine the results.
+Сделайте бросок 1d20 для каждого столбца и объедините результаты.
 
-|         |                   |                                    |
-| ------- | ----------------- | ---------------------------------- |
-| **d20** | **Shelter**       | **Feature**                        |
-| **1**   | Bandit Hideout    | Abandoned, for Now                 |
-| **2**   | Falconer's Tower  | Attracts Wild Beasts               |
-| **3**   | Fishing Hut       | Built in Defiance of Customs       |
-| **4**   | Forgotten Ruins   | Constructed Within a Giant Tree    |
-| **5**   | Hermit's Cabin    | Forest-Knight Offers a Challenge   |
-| **6**   | Hidden Village    | Guarded by Trained Animals         |
-| **7**   | Hillside Cave     | Haunted by Unhelpful Ghosts        |
-| **8**   | Hollow Tree       | Hides a Powerful Artifact          |
-| **9**   | Hunter's Lodge    | Hunting Is Forbidden               |
-| **10**  | Hut with Legs     | Inhabited by a Supernatural Entity |
-| **11**  | Ivy-Wrapped Tower | Occupied by Army Deserters         |
-| **12**  | Lean-To           | Overrun with Cultists              |
-| **13**  | Lumber Site       | Pale Folk Dinner Locale            |
-| **14**  | Monastic Retreat  | Parasitic Foliage                  |
-| **15**  | Mossy Pool        | Pig Folk Hunting Grounds           |
-| **16**  | Night Market      | Popular with Smugglers             |
-| **17**  | Pale Folk Stable  | Presents a Ready Meal              |
-| **18**  | Ranger's Outpost  | Protected by a Playful Spirit      |
-| **19**  | Smoky Cabin       | Site of an Ancient Murder          |
-| **20**  | Tattered Windmill | Thieves' Camp                      |
+|         |                              |                                       |
+|---------|------------------------------|---------------------------------------|
+| **d20** | **Укрытие**                  | **Особенность**                       |
+| **1**   | Разбойничье логово           | Пустует, пока что                     |
+| **2**   | Соколиная башня              | Привлекает диких зверей               |
+| **3**   | Рыбацкая хижина              | Построена наперекор обычаям           |
+| **4**   | Забытые руины                | Сооружена внутри гигантского дерева   |
+| **5**   | Хижина отшельника            | Лесной рыцарь бросает вызов           |
+| **6**   | Скрытая деревня              | Охраняется дрессированными животными  |
+| **7**   | Пещера на склоне             | Преследуется бесполезными призраками  |
+| **8**   | Дупло дерева                 | Скрывает мощный артефакт              |
+| **9**   | Охотничий домик              | Охота запрещена                       |
+| **10**  | Хижина на ногах              | Обитаема сверхъестественным существом |
+| **11**  | Башня, увитая плющом         | Занята дезертирами армии              |
+| **12**  | Навес                        | Захвачена культистами                 |
+| **13**  | Лесопильный участок          | Место ужина бледного народа           |
+| **14**  | Монастырское убежище         | Паразитическая растительность         |
+| **15**  | Мшистый пруд                 | Охотничьи угодья свиного народа       |
+| **16**  | Ночной рынок                 | Популярен у контрабандистов           |
+| **17**  | Конюшня бледного народа      | Готовое блюдо                         |
+| **18**  | Пост рейнджера               | Защищён игривым духом                 |
+| **19**  | Дымная хижина                | Место древнего убийства               |
+| **20**  | Обветшалая ветряная мельница | Лагерь воров                          |
 
-#### Hazard
+#### Опасность
 
-The Wood is a dangerous place and not to be trifled with. The forest and its inhabitants do what they must to survive, and even sated, are still preparing for their next meal. The trees, the plants, and the earth itself will leave deadly traps and dangers to root out those unworthy to pass beneath the boughs.
+Лес — опасное место, и с ним не стоит шутить. Лес и его обитатели делают всё необходимое для выживания, и даже будучи сытыми, готовятся к следующей трапезе. Деревья, растения и сама земля оставляют смертельные ловушки и опасности, чтобы вытравить тех, кто недостоин пройти под их ветвями.
 
-Roll 1d20 for each column and combine the results.
+Сделайте бросок 1d20 для каждого столбца и объедините результаты.
 
-|         |                   |                              |
-| ------- | ----------------- | ---------------------------- |
-| **D20** | **Hazard**        | **Feature**                  |
-| **1**   | Animal Trap       | A Pet Basilisk               |
-| **2**   | Bog Shadows       | A Spell Gone Wrong           |
-| **3**   | Bone Orchard      | Animated Armor               |
-| **4**   | Bramble Tunnels   | Bird Spies                   |
-| **5**   | Frozen Troll      | Bleeding Trees               |
-| **6**   | Giant Spider Nest | Ghosts Trapped in Crystal    |
-| **7**   | Insect Swarm      | Giant Rodent Feeding Grounds |
-| **8**   | Moving Thickets   | Highly Localized Weather     |
-| **9**   | Poisonous Plants  | Howling Stones               |
-| **10**  | Psychic Fog       | Injured Creature             |
-| **11**  | Sap Trap          | Invisible Webs               |
-| **12**  | Sleeping Giant    | Living Scarecrows            |
-| **13**  | Slippery Moss     | Memory Stealers              |
-| **14**  | Slow Quicksand    | Mimic Vines                  |
-| **15**  | Spiked Pit        | Paths that Change Randomly   |
-| **16**  | Stinging Nettles  | Scavengers that Wait         |
-| **17**  | Thorny Thickets   | Watchful Dead                |
-| **18**  | Toxic Spores      | Tracks Erased by Mist        |
-| **19**  | Troll Den         | Trees that Grow From Bones   |
-| **20**  | Unstable Ground   | Will-o-Wisps Congregate      |
+|         |                          |                                     |
+|---------|--------------------------|-------------------------------------|
+| **D20** | **Опасность**            | **Особенность**                     |
+| **1**   | Звериная ловушка         | Ручной василиск                     |
+| **2**   | Тени болота              | Заклинание, пошедшее не так         |
+| **3**   | Костяной сад             | Оживлённые доспехи                  |
+| **4**   | Туннели ежевики          | Птичьи шпионы                       |
+| **5**   | Замёрзший тролль         | Кровоточащие деревья                |
+| **6**   | Гнездо гигантского паука | Призраки, запертые в кристалле      |
+| **7**   | Рой насекомых            | Кормовые угодья гигантских грызунов |
+| **8**   | Движущиеся заросли       | Локализованная погода               |
+| **9**   | Ядовитые растения        | Воющие камни                        |
+| **10**  | Психический туман        | Раненое существо                    |
+| **11**  | Смоляная ловушка         | Невидимая паутина                   |
+| **12**  | Спящий гигант            | Живые пугала                        |
+| **13**  | Скользкий мох            | Похитители памяти                   |
+| **14**  | Медленные зыбучие пески  | Лианы-мимики                        |
+| **15**  | Шипастая яма             | Пути, меняющиеся случайным образом  |
+| **16**  | Жгучие крапивы           | Ждущие падальщики                   |
+| **17**  | Колючие заросли          | Бдительные мёртвые                  |
+| **18**  | Токсичные споры          | Следы, стираемые туманом            |
+| **19**  | Логово тролля            | Деревья, растущие из костей         |
+| **20**  | Нестабильная почва       | Скопление блуждающих огоньков       |
 
-## Example Forest
+## Пример Леса
 
-### Map
+### Карта
 
 [![Click Me!](/img/2e/forest-seed-example.webp "Click to embiggen"){:height="60%" width="60%"}](/img/2e/forest-seed-example.webp)
 
-### The Forest
+### Лес
 
-**Description**: Diseased, Frozen
+**Описание**: Больной, Замёрзший
 
-A thick forest infected with disease and rot. Parts of it are frozen solid.
+Густой лес, заражённый болезнью и гниением. Некоторые его части полностью замёрзли.
 
-### Denizens
+### Обитатели
 
-**Traits**: Stable, Territorial
+**Черты**: Стабильный, Территориальный
 
-Wish to return to the stability they once knew, but are threatened by ancient forest boundaries.
+Желают вернуть былую стабильность, но находятся под угрозой из-за древних лесных границ.
 
-**Forest Agenda**: Purification, Infestation
+**Цели Леса**: Очищение, Заражение
 
-The spirit of the forest wants nothing more than to purify itself of the disease that has taken hold. An infestation of Giant Spiders (**9**) has spun webs throughout, killing far too many creatures and undermining the ecosystem.
+Дух леса стремится очистить себя от болезни, которая его поразила. Заражение Гигантскими Пауками (**9**) распространило паутину повсюду, убивая слишком много существ и подрывая экосистему.
 
-### Forest Theme
+### Тема Леса
 
-For decades, the order and stability of the forest was maintained through an agreement between the forest witch **Anglwyst** and **Sweeney**, the Wood's champion. The witch would use her magic to keep the trees and animals healthy, while the champion would ensure that hunters never kill any creatures deemed essential to the Wood (indicated by a shock of white in their fur). Their pact was permanent and immalleable, and the forest was divided, barring both the witch and the champion from crossing its boundary.
+На протяжении десятилетий порядок и стабильность леса поддерживались соглашением между лесной ведьмой **Англвист** и **Суини**, чемпионом Леса. Ведьма использовала свою магию, чтобы поддерживать здоровье деревьев и животных, а чемпион следил, чтобы охотники не убивали существ, важных для Леса (отмеченных белым пятном в шерсти). Их договор был нерушим и неизменяем, и лес был разделён, запрещая ведьме и чемпиону пересекать его границу.
 
-After the old witch died, one of her spells grew wild, then dangerous. Now a magical disease has begun to infect the trees and creatures, threatening to consume the entire forest. Hunters call it the _Withering_, because it drains the life of everything it touches.
+После смерти старой ведьмы одно из её заклинаний вышло из-под контроля и стало опасным. Теперь магическая болезнь начала заражать деревья и существ, угрожая поглотить весь лес. Охотники называют это _Иссыханием_, потому что оно высасывает жизнь из всего, к чему прикасается.
 
-## Trails 
+## Тропы
 
-### Old Logging Road, Tree Carvings
+### Старая лесопильная дорога, Резьба на деревьях
 
-The path between **1** and **5** is blocked by a broad cliff face, requiring climbing gear to ascend. Carvings from the original loggers of this forest still mar the surface of some trees.
+Путь между **1** и **5** перекрыт широкой скалой, для подъёма требуется альпинистское снаряжение. Резьба, оставленная первыми лесорубами, всё ещё портит поверхность некоторых деревьев.
 
-### Treeline Heights, Stone Piles
+### Линия кроны, Каменные кучи
 
-The monks at **7** left piles of stone alongside the path for each of their fallen members.
+Монахи из **7** оставили кучи камней вдоль тропы в память о каждом из своих павших собратьев.
 
-### Foraging Path, Distant Singing
+### Тропа собирателей, Отдалённое пение
 
-Anglwyst survived largely on the plentiful fruit found on this trail. Her magic was so powerful that echoes of her presence still mark the path: those who travel it can still hear her faint, chipper singing.
+Англвист в основном питалась обильными фруктами, найденными на этой тропе. Её магия была настолько сильной, что отголоски её присутствия всё ещё отмечают путь: путники могут слышать её тихое, бодрое пение.
 
-### Dry Riverbed, Fresh Spiderwebs
+### Сухое русло, Свежая паутина
 
-A river once ran through the West end of the forest, but it dried up after a drought. Giant spiders travel the path as they make their way to **8**, spinning their web along the trail.
+Река когда-то текла через западную часть леса, но пересохла после засухи. Гигантские пауки путешествуют по тропе, направляясь к **8**, сплетая паутину вдоль пути.
 
-### Hunter's Track, Damaged Flora
+### Охотничья тропа, Повреждённая флора
 
-Sweeney allows outsiders to hunt their quarry on this trail and no other, so long as they never kill any creature with white in their fur.
+Суини разрешает чужакам охотиться на этой тропе и только на ней, при условии, что они никогда не убивают существ с белым пятном в шерсти.
 
-### POIs
+### Точки Интереса
 
-### 1 - Diseased Campsite [Entrance]
+### 1 - Больной лагерь [Вход]
 
-**Ruin**: _Petrified Campsite_, _Overrun With Unusual Flora_ 
+**Руины**: _Окаменевший лагерь_, _Заросший необычной флорой_
 
-At the forest edge is a dead **campfire** with piles of dark gray **bedding** laid out close by. Plants, flowers, and other **flora** grow thickly over the campsite. A **trail** to the **North** leads into the forest. 
+На краю леса находится мёртвый **костёр** с кучами тёмно-серого **постельного белья** неподалёку. Растения, цветы и другая **флора** густо разрослись по лагерю. **Тропа** на **севере** ведёт в лес.
 
-- **Campfire**: The remaining wood is stained a deep gray, is very cold to the touch, and is as hard as iron.
-- **Bedding**: Splinters of gray wood are stuck in the cloth.
-  - Icy cold to the touch. The space beneath the cloth is partly blue and red, but gray circles grow out of the wood flecks. 
-- **Flora**: Rare and unique species not common to these parts.
-  - Skilled pruning and a few minutes of careful work produces a **Healing Salve** (restore 1d4 STR, 1 use).
-- **Trail**: Long grooves in the rough shape of a tree trunk are cut into the ground. 
-  - Fine spiderwebs block the forest entry, as if no one had walked through in a long while.
+- **Костёр**: Оставшиеся дрова окрашены в глубокий серый цвет, холодные на ощупь и твёрдые, как железо.
+- **Постельное бельё**: В ткани застряли щепки серого дерева.
+  - Ледяное на ощупь. Пространство под тканью частично синее и красное, но серые круги разрастаются из деревянных щепок.
+- **Флора**: Редкие и уникальные виды, не характерные для этих мест.
+  - Умелая обрезка и несколько минут осторожной работы дают **Целебную мазь** (восстанавливает 1d4 СИЛ, 1 использование).
+- **Тропа**: Длинные борозды в форме ствола дерева вырезаны в земле.
+  - Тонкая паутина блокирует вход в лес, как будто никто не проходил здесь давно.
 
-### 2 - Amber Grave
+### 2 - Янтарная могила
 
-**Hazard**: _Sap Trap_, _Ghost Trapped In Crystal_
+**Опасность**: _Смоляная ловушка_, _Призрак, запертый в кристалле_
 
-A rounded copse of vermilion **trees** surround a wide **puddle** of bubbling sap. A pointy green **object** is just visible in the center of the pool. 
- 
-- **Trees**: The base of each tree bleeds golden sap that runs into the puddle below. They do not appear to be diseased.
-- **Puddle**: 12ft of sticky sap.
-  - Ankle-high and extremely sticky. Irritates the skin.
-- **Object**: Appears crystalline in nature.
-  - Very slippery. Difficult and time-consuming to extract without adequate tools (gloves, a pole, etc.).
-  - Trapped inside the crystal is the spirit of a familiar called **Gundersnatch**.
-  - If shattered, the shadow of a great bird will rise above the party, then disappear. Any characters with the _deprived_ condition will have it resolved. 
+Круглая роща вермилионовых **деревьев** окружает широкую **лужу** кипящей смолы. В центре лужи едва виден остроконечный зелёный **объект**.
 
-#### Gundersnatch
+- **Деревья**: У основания каждого дерева сочится золотая смола, стекающая в лужу ниже. Они не кажутся больными.
+- **Лужа**: 12 футов липкой смолы.
+  - По щиколотку и чрезвычайно липкая. Раздражает кожу.
+- **Объект**: Кажется кристаллическим по природе.
+  - Очень скользкий. Извлечь его без подходящих инструментов (перчатки, шест и т.д.) сложно и занимает много времени.
+  - Внутри кристалла заперт дух фамильяра по имени **Гундерснатч**.
+  - Если кристалл разбить, тень огромной птицы поднимется над группой и исчезнет. У всех персонажей с состоянием _истощенный_ оно будет снято.
 
-- Can communicate telepathically with anyone holding the crystal. 
-  - Will plead for anyone to destroy the crystal. (A good whack with something hard will do it.) 
-  - In exchange for his freedom, he will give the party a black feather, telling them that with it they can enter the Anglwyst's Chicken Hut at **4**.
+#### Гундерснатч
 
-### 3 - Sweeney's Cabin
+- Может телепатически общаться с тем, кто держит кристалл.
+  - Будет умолять разбить кристалл. (Хороший удар чем-то твёрдым сделает это.)
+  - В обмен на свободу он даст группе чёрное перо, сказав, что с ним они смогут войти в Куриную Хижину Англвист на **4**.
 
-**Shelter**: _Hermit's Cabin_, _Presents a Ready Meal_
+### 3 - Хижина Суини
 
-Atop a small hill is a wooden **cabin**. Small **logs** are arranged in rows on the West side of the building, and a tall **rack** is installed on the East wall.
+**Укрытие**: _Хижина отшельника_, _Готовое блюдо_
 
-- **Cabin**: There is a 3-in-6 chance that Sweeney is here. Otherwise, he is out hunting. A ring of white dust is sprinkled across the doorway. 
-  - If the dust is disturbed, Sweeney will know and come investigate.
-- **Logs**: Arranged in rows of four by four. 
-  - A stained outline of an animal (bear, rabbit, beaver, etc.) is drawn on each. A drop of white is painted on the rabbit. It looks new.
-- **Rack**: Various animal skins are stretched tightly across, drying. 
-  - Stitched together, the skins are equal to two sets of protective clothing (1 Armor) and are highly resistant to environmental damage.  
+На вершине небольшого холма стоит деревянная **хижина**. Небольшие **брёвна** выложены рядами на западной стороне здания, а высокая **стойка** установлена на восточной стене.
 
-#### Inside the Cabin
+- **Хижина**: Есть шанс 3 из 6, что Суини здесь. Иначе он на охоте. У входа рассыпан круг из белой пыли.
+  - Если пыль потревожить, Суини узнает об этом и придёт проверить.
+- **Брёвна**: Выложены рядами по четыре на четыре.
+  - На каждом нарисован контур животного (медведь, кролик, бобёр и т.д.). На кролике капля белой краски. Выглядит свежей.
+- **Стойка**: На ней растянуты различные шкуры животных для сушки.
+  - Сшитые вместе шкуры равны двум комплектам защитной одежды (1 Броня) и очень устойчивы к воздействию окружающей среды.
 
-Very austere, with only a simple **cot** and small dining **table**.
-  
-- **Cot**: Speckled with green moss and twigs. Smells faintly of rain.
-  - The floor beneath the cot is thick with green moss. If Sweeney places his hands on the moss, it falls away, revealing an underground tunnel to **4**. Only Sweeney can activate this passage.
-- **Table**: On the table is a fully prepared meal of roast duck and root vegetables, equal to a full meal for 2.
-  - A gift from Anglwyst. If eaten, the meal will reform in d12 hours. 
+#### Внутри Хижины
 
-#### Sweeney
+Очень аскетично, только простая **койка** и небольшой обеденный **стол**.
 
-12 HP, 2 Armor, 13 STR, 15 DEX, 17 WIL, yew bow (d8)
+- **Койка**: Усыпана зелёным мхом и ветками. Слабый запах дождя.
+  - Пол под койкой густо покрыт зелёным мхом. Если Суини положит руки на мох, он отпадёт, открывая подземный туннель к **4**. Только Суини может активировать этот проход.
+- **Стол**: На столе полностью приготовленная еда из жареной утки и корнеплодов, достаточная для двух человек.
+  - Подарок от Англвист. Если съесть, еда восстановится через d12 часов.
 
-- A cantankerous, mossy old man. If he is injured, the Wood will protect and even heal him. Each time he dies, he returns more green than before.
-- Would like to stop the _Withering_, but cannot enter **6** due to his pact with Anglwyst. As a test of their honor and skill, he will ask the party for help expelling the Giant Spiders at **9**.
-  - If the party successfully completes their first task, he will give the party a **Pendant of Karnon**, as well as the promise of further riches if they can undo the magic that is ravaging the forest at **6**. 
-  - If the party is able to disrupt the _Withering_, he will open the secret path to **4**, telling them that they may enter the hut there.
-  
-#### Pendant of Karnon
+#### Суини
 
-- A wooden amulet of a bearded, horned man. When in the forest, add a Fatigue to borrow the senses of any nearby creature. _Petty_.
+12 ОЗ, 2 Брони, 13 СИЛ, 15 ЛОВ, 17 ВОЛ, тисовый лук (d8)
 
-### 4 - Anglwyst's Chicken Hut
+- Сварливый, мшистый старик. Если он ранен, Лес защитит и даже исцелит его. Каждый раз, когда он умирает, он возвращается ещё более зелёным.
+- Хочет остановить _Иссыхание_, но не может войти в **6** из-за договора с Англвист. В качестве испытания чести и умений он попросит группу помочь изгнать Гигантских Пауков на **9**.
+  - Если группа успешно выполнит первое задание, он даст им **Кулон Карнона**, а также обещание дальнейших богатств, если они смогут разрушить магию, опустошающую лес в **6**.
+  - Если группа сумеет остановить _Иссыхание_, он откроет секретный путь к **4**, сказав, что они могут войти в хижину.
 
-**Shelter**: _Hut with Legs_, _Hunting Is Forbidden_
+#### Кулон Карнона
 
-A cylindrical, chimneyed **hut** covered in thick **foliage** sits at the edge of a small clearing. A wooden **sign** is pressed into the ground at the West entrance. A long spool of **chicken wire** is installed on the North side.
+- Деревянный амулет с изображением бородатого рогатого человека. В лесу добавляет Усталость, чтобы занять чувства любого ближайшего существа. _Мелочь_.
 
-- **Hut**: The front-facing windows are dark, and there is no light or smoke coming from inside. 
-  - The door has no keyhole and will only open to friends of Anglwyst, Sweeney, or Gundersnatch. 
-  - If the door is forced open or the hut is threatened, two legs will sprout from underneath and the hut will quickly retreat into the forest.
-- **Foliage**: Both the roof and the windows are covered in thick leafy vines. 
-  - None of the vines touch the ground, as they would be torn were the hut to stand.
-- **Sign**: Covered in vines. In red letters it says: "No Hunting Here. Harsh penalties." 
-  - The witch cast a spell of protection over this place. If an animal is killed here by anyone capable of speech, their killer immediately turns to stone (no save).
-  - Nothing dangerous  will follow the party into this part of the wood.
-- **Wire**: Encircles a small, shriveled garden. A vine-covered stone statue of a young hunter stands in the middle.
-  - The shocked-looking hunter (a victim of the clearing's spell) holds a limp rabbit upside-down, a knife held to its throat.
+### 4 - Куриная Хижина Англвист
 
-#### Inside the Hut
+**Укрытие**: _Хижина на ногах_, _Охота запрещена_
 
-Lavishly decorated. A tall wooden **barrel** is set near the North fireplace, a long broom sticking out. A large **stove** is installed on the East wall. A **string** of herbs and root vegetables hang from the ceiling.
-  - **Barrel**: Joined by thick mortar. Free of dust and empty save for the broom.
-    - The barrel can fit up to one person and is capable of flight. Use the broom to "paddle" the air. 
-  - **Stove**: Warm, and large enough to sleep on. A red scarf is tied around one of the iron handles.
-    - The scarf given to Anglwyst by Sweeney that is otherwise mundane. Sweeney would love to have it back.
-  - **String**: Goods of rare and extinct quality. Worth 500gp to the right buyer. 
-    - A mandrake root hangs from the string. If fed water daily, it will indicate a lie when it hears one. Screams loudly if cut.
+Цилиндрическая **хижина** с трубой, покрытая густой **листвой**, стоит на краю небольшой поляны. Деревянная **табличка** вдавлена в землю у западного входа. Длинный рулон **куриной проволоки** установлен на северной стороне.
 
-### 5 - Tree at the Crossroads
+- **Хижина**: Окна, обращённые вперёд, темны, и изнутри не исходит ни света, ни дыма.
+  - Дверь без замочной скважины открывается только для друзей Англвист, Суини или Гундерснатча.
+  - Если дверь взломать или угрожать хижине, из-под неё вырастут две ноги, и хижина быстро отступит в лес.
+- **Листва**: Крыша и окна покрыты густыми лиственными лианами.
+  - Ни одна из лиан не касается земли, иначе они бы порвались, если бы хижина встала.
+- **Табличка**: Покрыта лианами. Красными буквами написано: "Охота запрещена. Жёсткие наказания."
+  - Ведьма наложила на это место заклинание защиты. Если животное убьёт кто-то, способный говорить, убийца немедленно обратится в камень (без спасброска).
+  - Ничто опасное не последует за группой в эту часть леса.
+- **Проволока**: Ограждает маленький, высохший сад. В центре стоит покрытая лианами каменная статуя молодого охотника.
+  - Ошеломлённый охотник (жертва заклинания поляны) держит мёртвого кролика вверх ногами, приставив нож к его горлу.
 
-**Monster**: _Grizzly_, _Guarding_
+#### Внутри Хижины
 
-A long **tree** lays across a small glade at the intersection of two **trails**. A sharp **cliff** to the South offers a steep climb to the bottom.
+Роскошно украшена. Высокая деревянная **бочка** стоит у северного камина, из неё торчит длинная метла. На восточной стене установлена большая **печь**. С потолка свисает **верёвка** с травами и корнеплодами.
 
-- **Tree**: Enormous and at least partially hollowed out. Bear prints mark the East entrance. 
-  - A Grizzly Bear and her three cubs make this tree their den. They hibernate in the winter, but any other time they are awake. The mother will attack anyone entering the tree (skip the reaction roll). 
-- **Trails**: Broken leaves and tree rubbings on the trail are clear evidence of the bear's habitation.
-- **Cliff**: Metal hoops are pounded into the cliff face.
-  - Installed when the forest was still being logged, but still solid. Perfect for ropes. 
+- **Бочка**: Скреплена толстым раствором. Без пыли и пуста, кроме метлы.
+  - Бочка вмещает до одного человека и способна летать. Используйте метлу, чтобы "грести" по воздуху.
+- **Печь**: Тёплая и достаточно большая, чтобы на ней спать. К одной из железных ручек привязан красный шарф.
+  - Шарф, подаренный Англвист Суини, в остальном обычный. Суини хотел бы его вернуть.
+- **Верёвка**: Товары редкого и вымершего качества. Стоят 500зм для подходящего покупателя.
+  - На верёвке висит корень мандрагоры. Если поливать его водой ежедневно, он укажет на ложь, когда её услышит. Громко кричит, если его разрезать.
 
-#### Grizzly Bear
+### 5 - Дерево на Перекрёстке
 
-6 HP, 15 STR, 13 DEX, 5 WIL, claws (d8+d8)
+**Монстр**: _Гризли_, _Охраняющий_
 
-- Reddish-brown bears commonly found in mountains, woodlands, and prairies. 
-- Prefer to eat fish and meat, and will attack the rare unfortunate who crosses their path.
-- **Critical Damage**: Bite the targeting for an additional d6 STR damage. The target bleeds out very quickly.
+Длинное **дерево** лежит поперёк небольшой поляны на пересечении двух **троп**. К югу находится крутой **утёс**, ведущий вниз.
 
-### 6 - Gray Sanctuary
+- **Дерево**: Огромное и частично выдолбленное. Следы медведя отмечают восточный вход.
+  - Медведица гризли и её три медвежонка сделали это дерево своим логовом. Зимой они впадают в спячку, но в остальное время бодрствуют. Мать нападёт на любого, кто войдёт в дерево (пропустите бросок реакции).
+- **Тропы**: Сломанные листья и потёртости на деревьях ясно указывают на присутствие медведя.
+- **Утёс**: В скалу вбиты металлические кольца.
+  - Установлены, когда лес ещё вырубали, но всё ещё крепкие. Идеальны для верёвок.
 
-**Hazard**: _Frozen Troll_, _A Spell Gone Wrong_
+#### Медведь Гризли
 
-A gray forest **sanctuary** stands at the intersection of four trails. In its center, two enormous **statues** appear to be wrestling.
+6 ОЗ, 15 СИЛ, 13 ЛОВ, 5 ВОЛ, когти (d8+d8)
 
-- **Sanctuary**: All nearby plant life is lifeless and dull, as if all color has been bled away.
-  - The air shimmers with magic, emanating most strongly above the two statues.
-  - The _Withering_ effect is evident even before entering the clearing, as the _Withering_ has begun to spread in all directions.
-  - Plant matter brought into the clearing will soon begin to petrify, even without direct contact.
-- **Statues**: Two wood trolls are fighting over a shiny object held high in the air by the larger of the two.
-  - The object is a **Yore Glass**, a mirror Relic whose magic has disrupted the delicate spell that once made this place a verdant haven for forest life.
-  - The Witch's spell can only be disrupted by removing the mirror from the area or by destroying it completely. It is tightly held by the statue but can be removed by the application of grease, or by breaking the troll's arm.
-  - If the spell is broken, the magical effect will end, and the trolls will slowly awaken. They will immediately try to reclaim the mirror.
+- Красновато-коричневые медведи, часто встречающиеся в горах, лесах и прериях.
+- Предпочитают рыбу и мясо и нападут на редкого неудачника, пересёкшего их путь.
+- **Критический урон**: Укус наносит дополнительный d6 урона СИЛ. Цель быстро истекает кровью.
 
-#### Yore Glass
+### 6 - Серое Святилище
 
-- Once per day, the holder can replay 5 minutes of their life from the third-person. Long-term use can be addictive. Suffer _deprivation_ if not used regularly.
-- **Recharge**: Catch another's reflection in the glass without them knowing.
+**Опасность**: _Замёрзший тролль_, _Заклинание, пошедшее не так_
 
-#### Wood Troll
+Серое лесное **святилище** стоит на пересечении четырёх троп. В центре две огромные **статуи** кажутся борющимися.
 
-10 HP, 15 STR, 12 DEX, 7 WIL, bite (d8), club (d10)
+- **Святилище**: Вся близлежащая растительность безжизненна и тускла, словно из неё вытекли все краски.
+  - Воздух мерцает магией, наиболее сильно над двумя статуями.
+  - Эффект _Иссыхания_ заметен ещё до входа в поляну, так как _Иссыхание_ начало распространяться во все стороны.
+  - Растительный материал, принесённый на поляну, вскоре начинает окаменевать, даже без прямого контакта.
+- **Статуи**: Два лесных тролля борются за блестящий объект, который держит высоко в воздухе более крупный из них.
+  - Объект — **Стекло Йора**, зеркальная Реликвия, чья магия нарушила хрупкое заклинание, когда-то делавшее это место зелёным убежищем для лесной жизни.
+  - Заклинание Ведьмы можно разрушить, убрав зеркало из зоны или полностью уничтожив его. Оно крепко держится статуей, но может быть извлечено с помощью смазки или сломав руку тролля.
+  - Если заклинание разрушено, магический эффект прекратится, и тролли медленно начнут оживать. Они немедленно попытаются вернуть зеркало.
 
-- Large humanoids with elongated arms made of bark or root. They live in forests, sharing a deep connection with the vegetation around them.
-- If killed, they will slowly regenerate unless their corpse is taken out of the forest or burned with fire.
-- **Critical Damage**: Moss and twigs begin growing out of the target's wounds.
+#### Стекло Йора
 
-### 7 - Flooded Abbey
+- Раз в день владелец может воспроизвести 5 минут своей жизни с видом от третьего лица. Длительное использование может вызвать зависимость. Страдайте от _истощения_, если не использовать регулярно.
+- **Перезарядка**: Поймайте отражение другого в стекле без его ведома.
 
-**Ruins**: _Flooded Monastery_, _Hidden Cache_
+#### Лесной Тролль
 
-Three flooded **buildings** sprout from the center of a small pond, their **conical** roofs peaking out from beneath the waters. On the North side, a dry riverbed runs directly into the pond. The Eastern path is lined with dozens of piled **stones**.
+10 ОЗ, 15 СИЛ, 12 ЛОВ, 7 ВОЛ, укус (d8), дубина (d10)
 
-- **Buildings**: Archaic, with subtly beautiful religious iconography. Obviously an abbey.
-  - Flooded after the dam at **8** was destroyed. 
-- **Roofs**: The tallest of the three buildings has a glass window high above the water.
-  -  The window is rusted shut but can be pried or broken open to enter the abbey's Chapter House.
-- **Stones**: Piled along the Southern side of the Eastern path. Names are engraved on most.
-  - The monks left piles of stone alongside the path for each of their fallen members.
+- Крупные гуманоиды с удлинёнными руками из коры или корней. Живут в лесах, разделяя глубокую связь с окружающей растительностью.
+- Если убиты, медленно регенерируют, если их тело не вынести из леса или не сжечь.
+- **Критический урон**: Из ран цели начинают расти мох и ветки.
 
-#### Chapter House
+### 7 - Затопленное Аббатство
 
-**Tapestries** line the walls of this circular room, its wooden **floor** all but rotted away from water damage. A collapsed bannister on the Southwest side is all that remains of the flooded **stairwell** down into the rest of the building. 
+**Руины**: _Затопленный монастырь_, _Тайный склад_
 
-- **Tapestries**: Moldy and unsalvageable.
-  - Originally depicted the abbey in its former glory and the monks who lived here.
-- **Floor**: One of the wooden boards is less withered than the others. It smells faintly of something floral.
-  - Below the board is a hidden Spellbook, _Yearning Path_.
-- **Stairwell**: Completely underwater. The rooms below contain only floating corpses and ruined books.
+Три затопленных **здания** торчат из центра небольшого пруда, их **конические** крыши выглядывают из-под воды. На северной стороне сухое русло впадает прямо в пруд. Восточная тропа усыпана десятками сложенных **камней**.
 
-#### _Yearning Path_
+- **Здания**: Архаичные, с тонкой религиозной иконографией. Очевидно, аббатство.
+  - Затоплено после разрушения плотины на **8**.
+- **Крыши**: Самое высокое из трёх зданий имеет стеклянное окно высоко над водой.
+  - Окно заржавело, но его можно поддеть или разбить, чтобы войти в Капитулярный зал аббатства.
+- **Камни**: Сложены вдоль южной стороны восточной тропы. На большинстве выгравированы имена.
+  - Монахи оставили кучи камней вдоль тропы в память о каждом из своих павших собратьев.
 
-- Shows the shortest path to the object of a heart's _true_ desire. _Smells of lavender. Adds an extra Fatigue if read more than once per day. The process is cumulative._
+#### Капитулярный зал
 
-### 8 - Black Mass
+**Гобелены** украшают стены этой круглой комнаты, её деревянный **пол** почти полностью сгнил от воды. Обрушившаяся балюстрада на юго-западной стороне — всё, что осталось от затопленной **лестницы** в остальную часть здания.
 
-**Hazard**: _Giant Spider Nest_, _Injured Creature_
+- **Гобелены**: Плесневелые и не подлежащие восстановлению.
+  - Изначально изображали аббатство в его былой славе и монахов, живших здесь.
+- **Пол**: Одна из деревянных досок менее иссохшая, чем другие. От неё слегка пахнет чем-то цветочным.
+  - Под доской спрятана Книга Заклинаний, _Путь Желаний_.
+- **Лестница**: Полностью под водой. Комнаты ниже содержат только плавающие трупы и испорченные книги.
 
-A black **boar** limps noisily near a large **mass** of black thread and trees. Fat, desiccated **carcasses** hang in spun silk from the treetops. A dry **riverbed** to the South is filled with piles of wood. 
+#### _Путь Желаний_
 
-- **Boar**: Half-wrapped in thick black silk, it mews plaintively. 
-  - Poisoned by the spider bite in its hind quarters. If the party comes to its aid, the Wood will remember.
-- **Mass**: Threads of thick black silk hold together a 10ft pile of wood.
-  - The nest is home to 3 **Black Silk Spiders**. They will attack anyone that that interacts with their food or gets too close to their nest. 
-  - 200gp of black silk can be carefully gathered from the nest. It makes a fine rope (about 60ft) that is also incredibly strong and is sought after for its hydrophobic qualities.
-- **Carcasses**: Mostly animal corpses. A human shape is visible through the black webbing.
-  - The human was a hunter who ignored Sweeney's warnings and hunted North of the _Hunter's Track_. On the corpse are Rations (2 uses left), 33gp, and a hip-knife (d6).
-- **Riverbed**: Large piles of wood are thrown about. Bits of black silk can be seen tied around the longer pieces.
-  - A former beaver dam that kept the water to a trickle. The spiders brought the dam down to build their nest. The subsequent flooding destroyed the monastery at **7**, but the river only dried up after a drought earlier this year. 
+- Показывает кратчайший путь к объекту _истинного_ желания сердца. _Пахнет лавандой. Добавляет дополнительную Усталость, если читать чаще одного раза в день. Процесс кумулятивный._
 
-#### Boar
+### 8 - Чёрная Месса
 
-4 HP, 12 STR, 5 DEX, 6 WIL, tusks (d6+d6)
+**Опасность**: _Гнездо гигантского паука_, _Раненое существо_
 
-#### **Black Silk Spider**
+Чёрный **кабан** шумно хромает рядом с большой **массой** чёрных нитей и деревьев. Жирные, иссохшие **туши** висят в шёлковой паутине на верхушках деревьев. Сухое **русло** на юге заполнено кучами дерева.
 
-4 HP, 4 STR, 13 DEX, 5 WIL, bite (d8)
+- **Кабан**: Полуобёрнутый в густой чёрный шёлк, он жалобно стонет.
+  - Отравлен укусом паука в заднюю часть тела. Если группа придёт на помощь, Лес запомнит это.
+- **Масса**: Нити густого чёрного шёлка удерживают 10-футовую кучу дерева.
+  - Гнездо является домом для 3 **Чёрных Шёлковых Пауков**. Они нападут на любого, кто взаимодействует с их едой или подходит слишком близко к гнезду.
+  - Из гнезда можно осторожно собрать 200зм чёрного шёлка. Он делает отличную верёвку (около 60 футов), невероятно прочную и ценную за гидрофобные свойства.
+- **Туши**: В основном животные трупы. Человеческая фигура видна сквозь чёрную паутину.
+  - Человек был охотником, проигнорировавшим предупреждения Суини и охотившимся севернее _Охотничьей тропы_. На трупе есть Паёк (2 использования), 33зм и бедренный нож (d6).
+- **Русло**: Большие кучи дерева разбросаны. На длинных кусках видны куски чёрного шёлка.
+  - Бывшая бобровая плотина, сдерживавшая воду. Пауки разрушили плотину, чтобы построить гнездо. Последующее наводнение разрушило монастырь на **7**, но река пересохла после засухи ранее в этом году.
 
-- **Critical Damage:** Poison paralyzes the victim and deals an additional d4 DEX damage. The victim is then dragged to the spider's nest to be eaten.
+#### Кабан
 
-### 9 - Fishing Hut
+4 ОЗ, 12 СИЛ, 5 ЛОВ, 6 ВОЛ, клыки (d6+d6)
 
-**Shelter**: _Fishing Hut_, _Occupied by Army Deserters_ [Exit]
+#### Чёрный Шёлковый Паук
 
-A ramshackle **hut** built beside a small **lake** to the North. **Smoke** streams from a cooking rack on the West side, and loud **voices** echo through the South-facing window.
+4 ОЗ, 4 СИЛ, 13 ЛОВ, 5 ВОЛ, укус (d8)
 
-- **Hut**: Built from simple logs tied together with rope, which appears fresh. Fishing wire can be seen leading out of the North side and into the lake.
-- **Lake**: Placid, but filled with bugs. A path on the West side leads away from the forest.
-  - The lake hasn't been fished for some time and has become overpopulated. Fishing is easy pickings.
-- **Smoke**: Spills from a wooden cooking rack adjacent to a pile of fried fish (4 x Rations, 3 uses each). 
-- **Voices**: Laughing and muffled speech. At least two voices can be heard from inside.
-  - There are three ex-soldiers squatting in this hut. They are pacifists who were forcibly conscripted into military service. They are seeking refuge in the abbey at **7** but haven't made it that far yet. They are jovial and kind-hearted but absolute cowards. 
-  - They know little about the forest, other than that there used to be a river running South from the lake that ended somewhere near an abbey.
+- **Критический урон**: Яд парализует жертву и наносит дополнительный d4 урона ЛОВ. Жертву затем утаскивают в гнездо паука для еды.
 
-### Encounters
+### 9 - Рыбацкая Хижина
 
-|         |                                                                                            |
-| ------- | ------------------------------------------------------------------------------------------ |
-| **d20** | **Encounter**                                                                              |
-| **1**   | A tiny bearded man argues with a squawking raven. It holds something shiny in its beak.    |
-| **2**   | A dryad sits atop a stone, a purple fungus lining her arms. There is violence in her eyes. |
-| **3**   | A patch of quicksand is disguised as soft ground. A broken spool of rope lies nearby.      |
-| **4**   | A snarling pack of wolves surround a fresh kill. They are not keen to share.               |
-| **5**   | Wild berries grow here in abundance. None have been eaten, not even by birds.              |
-| **6**   | A trap, hastily set and poorly concealed. It smells strongly of urine.                     |
+**Укрытие**: _Рыбацкая хижина_, _Занята дезертирами армии_ [Выход]
+
+Хлипкая **хижина**, построенная у небольшого **озера** на севере. **Дым** струится из кулинарной стойки на западной стороне, и громкие **голоса** эхом раздаются из окна, обращённого на юг.
+
+- **Хижина**: Сделана из простых брёвен, связанных верёвкой, которая кажется свежей. Рыболовная леска тянется с северной стороны в озеро.
+- **Озеро**: Спокойное, но полно насекомых. Тропа на западе ведёт прочь из леса.
+  - Озеро давно не ловили, и оно переполнено рыбой. Рыбалка здесь лёгкая добыча.
+- **Дым**: Струится из деревянной кулинарной стойки рядом с кучей жареной рыбы (4 x Пайка, по 3 использования).
+- **Голоса**: Смех и приглушённая речь. Слышно как минимум два голоса изнутри.
+  - В хижине живут три бывших солдата, сбежавшие из армии. Они пацифисты, насильно призванные на службу. Они ищут убежище в аббатстве на **7**, но пока не добрались туда.
+  - Они мало знают о лесе, кроме того, что раньше на юг от озера текла река, заканчивавшаяся где-то у аббатства.
+
+### Встречи
+
+|         |                                                                                                 |
+|---------|-------------------------------------------------------------------------------------------------|
+| **d20** | **Встреча**                                                                                     |
+| **1**   | Крошечный бородатый человек спорит с каркающим вороном. В его клюве что-то блестящее.           |
+| **2**   | Дриада сидит на камне, её руки покрыты пурпурным грибом. В её глазах видна ярость.              |
+| **3**   | Участок зыбучих песков замаскирован под мягкую почву. Рядом лежит сломанная катушка верёвки.    |
+| **4**   | Рычащая стая волков окружила свежую добычу. Они не намерены делиться.                           |
+| **5**   | Здесь в изобилии растут дикие ягоды. Никто их не ел, даже птицы.                                |
+| **6**   | Ловушка, поспешно установленная и плохо скрытая. Сильно пахнет мочой.                           |
+| **7**   | Полупрозрачный призрак охотника бродит в тумане, шепча о белом звере, которого нельзя убивать.  |
+| **8**   | Густая паутина перекрывает тропу. Издалека доносится шорох гигантских пауков.                   |
+| **9**   | Замёрзшее дерево трескается, и из него сочится серая смола, шепчущая о древнем проклятии.       |
+| **10**  | Одинокий чёрный ворон следит за группой с ветки, его глаза светятся слабым зелёным светом.      |
+| **11**  | Ледяной ветер несёт слабое эхо пения Англвист, указывающее на скрытую тропу.                    |
+| **12**  | Труп животного, покрытый серым налётом _Иссыхания_, шевелится, как будто ещё живой.             |
+| **13**  | Стая мелких пикси танцует в круге грибов, но их смех звучит зловеще.                            |
+| **14**  | Старый деревянный идол, покрытый мхом, смотрит на тропу. Его глаза кажутся живыми.              |
+| **15**  | Обрывок красного шарфа, похожего на тот, что в хижине Англвист, зацепился за колючий куст.      |
+| **16**  | Тонкий слой льда покрывает тропу, а под ним видны следы, ведущие в сторону утёса.               |
+| **17**  | Лесной тролль, наполовину окаменевший, стоит неподвижно, держа в руках блестящий предмет.       |
+| **18**  | Куча свежесрубленных брёвен, помеченных белой краской, лежит у тропы. Кто-то был здесь недавно. |
+| **19**  | Блуждающий огонёк парит над болотцем, маня в сторону, где тропа исчезает в тумане.              |
+| **20**  | Старик в мшистой одежде, похожий на Суини, наблюдает издалека, но исчезает, если приблизиться.  |

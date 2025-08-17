@@ -1,81 +1,81 @@
 ---
 layout: default
-title: Combat
-parent: Warden's Guide
-grand_parent: Second Edition
+title: Бой
+parent: Руководство Хранителя
+grand_parent: Второе Издание
 ---
 
-# Combat
+# Бой
 
-## Introduction
+## Введение
 
-Combat in Cairn is fast, hectic, and often lethal. In addition, the rules of combat are unique in a few key ways:
+Бой в *Cairn* — это быстрый, хаотичный и зачастую смертельный процесс. Кроме того, правила боя отличаются несколькими ключевыми особенностями:
 
-- **Side Initiative**: With the exception of the first round (when PCs must first save DEX to secure their turn), both the PCs and their opponents take turns acting together. The results of a side's individual actions occur simultaneously.
-- **Attacks Automatically Hit**: Combatants typically deal damage to their targets automatically, without rolling to see whether an attack "hits." When multiple attackers target the same foe, only the highest dice result is used in the attack.
-- **Hit Protection and Scars**: Hit Protection acts as a measurement of skill, stamina, resilience, and luck. It also refills automatically when the PC is safe and comfortable. If damage reduces a PC's HP to exactly 0, they receive a _Scar_, which can yield both positive and negative consequences.
-- **Critical Damage**: Damage that reduces a target’s HP below zero is subtracted from their STR by the amount of damage remaining. The target must then immediately make a STR save to avoid taking Critical Damage, using their new STR score. On a fail, the target is defeated.
+- **Инициатива по сторонам**: За исключением первого раунда (когда игроки должны сначала пройти спасбросок ЛОВ, чтобы получить ход), и персонажи игроков, и их противники действуют одновременно. Результаты индивидуальных действий стороны происходят одновременно.
+- **Атаки автоматически попадают**: Участники боя обычно наносят урон своим целям автоматически, без броска для проверки "попадания". Если несколько атакующих выбирают одну цель, используется только наибольший результат кубика для атаки.
+- **Очки Защиты и Шрамы**: Очки Защиты отражают мастерство, выносливость, стойкость и удачу. Они автоматически восстанавливаются, когда персонаж находится в безопасности и комфорте. Если урон снижает ОЗ персонажа ровно до 0, он получает _Шрам_, который может иметь как положительные, так и отрицательные последствия.
+- **Критический урон**: Урон, который снижает ОЗ цели ниже нуля, вычитается из их СИЛ на величину оставшегося урона. Затем цель должна немедленно пройти спасбросок СИЛ, используя новое значение СИЛ, чтобы избежать Критического Урона. При провале цель считается побежденной.
 
-## Example
+## Пример
 
-> After days of stepping through endless muck and gloom, the party has finally found the barrow belonging to the Cutlass King, the notorious bandit of a bygone age. 
+> После дней блуждания по бесконечной грязи и мраку, отряд наконец нашел курган, принадлежащий Королю Сабли, легендарному бандиту давно минувшей эпохи.
 
-**Warden**: _"Finally, you reach the point marked on your map, and in the early morning light, the barrow's entrance becomes visible through the thick mist. But as the rolling fog begins to clear, you see a flash of colorful movement near the tomb's entrance."_
+**Хранитель**: _"Наконец вы достигаете точки, отмеченной на вашей карте, и в свете раннего утра вход в курган становится виден сквозь густой туман. Но когда пелена тумана начинает рассеиваться, вы замечаете вспышку яркого движения у входа в гробницу."_
 
-**Freya**: _"Nothing is ever easy, is it? That must be our dear friends from the Ursine Conclave, trying to steal our thunder!"_ 
+**Фрея**: _"Никогда ничего не бывает просто, верно? Это, должно быть, наши дорогие друзья из Конклава Медведя, пытаются украсть нашу славу!"_
 
-**Lucius**: _"Come now, we don't know that there is an immediate danger. Right?"_
+**Луций**: _"Ну же, мы не знаем, есть ли тут немедленная опасность. Верно?"_
 
-**Wolfram**: _"It doesn't matter; we must be prepared for whatever comes next. Keep your weapons down, and I'll a shout. Perhaps we can avoid bloodshed yet."_
+**Вольфрам**: _"Неважно, мы должны быть готовы к тому, что будет дальше. Оружие опустите, я крикну. Возможно, мы еще сможем избежать кровопролития."_
 
-**Warden**: _"You bark a traditional warning in the direction of the barrow. There is no immediate response, then only a snicker. They appear to be laughing at you! Moments later, three figures step out of the mist and directly into your line of view, each brandishing a weapon. The largest of the three grins as he wields a two-handed war ax, and the other two (a man and woman who are clearly siblings) carry identical swords. Everyone roll a DEX save to see if you can act before they do."_
+**Хранитель**: _"Ты выкрикиваешь традиционное предупреждение в сторону кургана. Ответа нет, лишь смешок. Кажется, они над вами смеются! Через мгновение из тумана выходят три фигуры прямо в ваше поле зрения, каждая с оружием в руках. Самый крупный из них ухмыляется, размахивая двуручным боевым топором, а двое других (мужчина и женщина, явно брат и сестра) держат одинаковые мечи. Все кидайте спасбросок ЛОВ, чтобы определить, успеете ли вы действовать раньше них."_
 
-> Wolfram, Lucius, and Freya each save DEX to see whether they can take a turn in the first round. Wolfram and Freya succeed, but Lucius does not.
+> Вольфрам, Луций и Фрея делают спасброски ЛОВ, чтобы узнать, смогут ли они действовать в первом раунде. Вольфрам и Фрея проходят, а Луций — нет.
 
-**Lucius**: _"Well, shoot. I guess I fumbled my cane sword in all the excitement?"_
+**Луций**: _"Ну вот, черт. Похоже, я выронил свой меч-трость в этом переполохе?"_
 
-**Warden**: _"Indeed. Alright, Wolfram and Freya, each of you can move and take one action this turn. Assuming they survive, your three opponents will then have a chance to retaliate. Then it will be the PCs' turn to act, including Lucius."_
+**Хранитель**: _"Именно так. Хорошо, Вольфрам и Фрея, каждый из вас может переместиться и совершить одно действие в этот ход. Если противники выживут, они смогут ответить. Затем будет ход персонажей игроков, включая Луция."_
 
-**Wolfram**: _"I don't have my crossbow ready, so I'm going to go after the big one with my silver knife. If we can take him down, the others might flee."_
+**Вольфрам**: _"У меня не готов арбалет, так что я иду на большого с моим серебряным ножом. Если мы его одолеем, остальные могут сбежать."_
 
-**Freya**: _"Hey, that was my plan as well! Why don't we both go after him?"_
+**Фрея**: _"Эй, это был и мой план! Давай оба на него!"_
 
-> Wolfram and Freya each make individual attack rolls, but only the highest number counts as damage against the large man [8 HP, 15 STR, 7 DEX, 9 WIL, battleax (d10)]. Wolfram rolls a 4, and Freya a 5 and a 1 for each dagger respectively.
+> Вольфрам и Фрея делают индивидуальные броски атаки, но учитывается только наибольший результат урона против крупного мужчины [8 ОЗ, 15 СИЛ, 7 ЛОВ, 9 ВОЛ, боевой топор (d10)]. Вольфрам выбрасывает 4, а Фрея — 5 и 1 для каждого кинжала соответственно.
 
-**Warden**: _"You each rush the man with the war ax. He easily sidesteps Wolfram's initial jab but nearly isn't quick enough for Freya! He is nearly eviscerated as her twin daggers slice the air where he stood only a millisecond before. That was a close one!"_
+**Хранитель**: _"Вы оба бросаетесь на мужчину с топором. Он легко уклоняется от выпада Вольфрама, но едва успевает увернуться от Фреи! Ее парные кинжалы рассекают воздух там, где он только что стоял. Это было близко!"_
 
-**Freya**: _"Thanks. That isn't much comfort though."_
+**Фрея**: _"Спасибо. Но это не особо утешает."_
 
-> It is now the opponents' turn to attack or take an action. Although the description of these events is delivered consecutively, the results happen roughly at the same time. The Warden rolls an attack die for each enemy combatant, targeting each PC only once. The large man rolls a d10 but deals only 3 damage against Freya, while his associates each roll a d6, dealing 1 and a 6 damage against Wolfram and Lucius respectively. As the Warden narrates the results, each player records any lost HP or STR on their character sheet.
+> Теперь ход противников атаковать или совершить действие. Хотя описание этих событий подается последовательно, результаты происходят примерно одновременно. Хранитель бросает кубик атаки для каждого врага, нацеливаясь на каждого персонажа только один раз. Крупный мужчина бросает d10 и наносит только 3 урона Фрее, а его спутники бросают по d6, нанося 1 и 6 урона Вольфраму и Луцию соответственно. Хранитель описывает результаты, а игроки записывают потерянные ОЗ или СИЛ на своих листах персонажей.
 
-**Warden**: _"Now your opponents will get a crack at it. The large man swings his ax at Freya, but it misses, leaving a wide gap between her and the ax edge. You don't know if you'll be so lucky next time, however. Next, the shorter man stabs at Wolfram, who is the closer of the three. Luckily, the man's blade only glances off his armor. Now on to the man's sister, who nearly takes Lucius's head off with her blade. Somehow the blade doesn't draw blood but instead knocks him back so hard he nearly keels over, and his vision is filled with bright lights and sparkling things."_
+**Хранитель**: _"Теперь ваши противники получают шанс. Крупный мужчина замахивается топором на Фрею, но промахивается, оставляя широкий зазор между ней и лезвием топора. Не факт, что в следующий раз тебе так повезет. Далее, низкорослый мужчина колет Вольфрама, который ближе всех. К счастью, его клинок лишь скользит по доспехам. Теперь сестра мужчины чуть не отрубает Луцию голову своим мечом. Каким-то чудом клинок не проливает кровь, но отбрасывает его назад с такой силой, что он едва не теряет сознание, а в глазах мелькают яркие вспышки и искры."_
 
-**Lucius**: _"Ouch. I think that takes me to exactly 0 HP. I should check the Scars table, right?"_
+**Луций**: _"Ай. Кажется, это доводит мои ОЗ ровно до 0. Мне нужно посмотреть таблицу Шрамов, верно?"_
 
-**Warden**: _"Yes, and you'll need to reference how much HP you lost in the attack. Now let's see... You had 6 HP but no armor, and you took 6 damage in the attack. That means you should receive a **Reorienting Head Wound**!"_
+**Хранитель**: _"Да, и тебе нужно учесть, сколько ОЗ ты потерял в атаке. Так, посмотрим... У тебя было 6 ОЗ, без брони, и ты получил 6 урона. Это значит, ты получаешь **Ошеломляющую Рану Головы**!"_
 
-**Lucius**: _"You sound a little too excited about this. OK, it says I need to roll 1d6... I got a 3, which indicates DEX. Now I need to roll 3d6, and if the total is greater than my current Dexterity score, I get to keep it, right? Alright... hey, a 14! That's slightly higher than what I have already! Maybe getting knocked in the head isn't all that bad?"_
+**Луций**: _"Ты звучишь слишком радостно. Ладно, тут сказано, что я бросаю 1d6... Выпало 3, это ЛОВ. Теперь я бросаю 3d6, и если сумма больше моего текущего значения Ловкости, я его сохраняю, верно? Так... о, 14! Это чуть выше, чем у меня сейчас! Может, удар по голове не так уж плох?"_
 
-**Warden**: _"Perhaps. One point fewer and you'd have been diseased, and one point greater and you'd lose your hearing for a while. Write down your new DEX score. You really are lucky, you know that? Anyway, it's now time for the PCs to act again."_
+**Хранитель**: _"Пожалуй. На один меньше — и ты бы заболел, на один больше — и ты бы временно оглох. Запиши новое значение ЛОВ. Тебе действительно повезло, знаешь? В любом случае, теперь снова ход персонажей игроков."_
 
-**Wolfram**: _"I shall riposte against the shorter man!"_
+**Вольфрам**: _"Я контратакую на низкорослого!"_
 
-**Freya**: _"I'm going to take another swing at the big fella."_
+**Фрея**: _"Я снова замахиваюсь на большого."_
 
-**Lucius**: _"I am going to try and stab that woman with my cane sword."_
+**Луций**: _"Я попробую заколоть ту женщину своим мечом-тростью."_
 
-> Wolfram rolls a d6, dealing 2 damage to the shorter man, who has enough HP to absorb the attack. Freya rolls a d6 for each of her daggers, dealing a 1 and a 3. She keeps only the higher die, and the large man is able to absorb the damage, taking his HP down to 0 (but only PCs gain Scars). Lucius rolls a 6 against the woman [5 HP, 11 STR, 8 DEX, 14 WIL]. She loses 1 point of STR in the attack and so must then roll a Critical Damage save using her _new_ STR score.
+> Вольфрам бросает d6, нанося 2 урона низкорослому, у которого хватает ОЗ, чтобы выдержать атаку. Фрея бросает d6 для каждого кинжала, нанося 1 и 3. Она учитывает только больший кубик, и крупный мужчина выдерживает урон, снижая свои ОЗ до 0 (но только персонажи игроков получают Шрамы). Луций выбрасывает 6 против женщины [5 ОЗ, 11 СИЛ, 8 ЛОВ, 14 ВОЛ]. Она теряет 1 пункт СИЛ от атаки и должна пройти спасбросок на Критический Урон, используя новое значение СИЛ.
 
-**Warden**: _"Wolfram, you stab at the shorter man, but he deftly avoids your attack! Freya, your daggers slice at the large man with impressive speed and intensity, and it's clear that you've put him on the defensive, as you can see the sweat begin pouring down the sides of his head. He is running out of steam! Lucius, your cane sword pierces the woman in the stomach! She makes a STR save to see if she can stay in the fight. She rolls a 13, a fail! She goes down!"_
+**Хранитель**: _"Вольфрам, ты колешь низкорослого, но он ловко избегает твоей атаки! Фрея, твои кинжалы рассекают крупного мужчину с впечатляющей скоростью и яростью, и ясно, что ты загнала его в оборону — пот льется по его вискам. Он выдыхается! Луций, твой меч-трость пронзает женщину в живот! Она делает спасбросок СИЛ, чтобы остаться в бою. Она выбрасывает 13 — провал! Она падает!"_
 
-> This is the first casualty of the fight, so the woman's allies must make a WIL save to continue or flee. The Warden rolls using the leader's WIL, and he fails!
+> Это первая жертва боя, так что союзники женщины должны пройти спасбросок ВОЛ, чтобы продолжить бой или сбежать. Хранитель бросает за ВОЛ лидера, и он проваливает!
 
-**Warden**: _"The short man sees his sister fall and screams a cry of anguish. He drops his sword and commands the larger man to drop his ax. 'Please,' he begs. 'I don't care about whatever is in that barrow. I beg of you: have mercy. Save my sister, if you have the means.'"_
+**Хранитель**: _"Низкорослый мужчина видит, как падает его сестра, и издает крик полный боли. Он бросает меч и приказывает крупному мужчине опустить топор. 'Пожалуйста, — умоляет он, — мне плевать на то, что в этом кургане. Я вас умоляю: пощадите. Спасите мою сестру, если у вас есть средства.'"_
 
-**Wolfram**: _"My order takes mercy on all folk willing to forge a new path. If we save your sister with our skills and resources, will you vow to pledge yourself to a life of piety, poverty, and kindness?"_
+**Вольфрам**: _"Мой орден милосерден ко всем, кто готов идти новым путем. Если мы спасем твою сестру своими умениями и ресурсами, поклянешься ли ты посвятить себя жизни в благочестии, бедности и доброте?"_
 
-**Warden**: _"The shorter man nods, then rushes to his sister. The larger man only smiles, then says, 'I ain't swearin' nothin'. But I do what he says, so long as he pays. Just let me keep my ax.'"_
+**Хранитель**: _"Низкорослый кивает и бросается к сестре. Крупный мужчина лишь ухмыляется и говорит: 'Я ничего не клянусь. Но я делаю, что он скажет, пока он платит. Только оставьте мне мой топор.'"_
 
-> The party bandage up the woman, stabilizing her. Had they not, she would have bled out within the hour. Now out of danger, the PCs take a quick swig of water and regain their lost HP. Lucius tries to impress Freya by showing off the new battle scar on his eyebrow, but it doesn't work.
+> Отряд перевязывает женщину, стабилизируя ее. Если бы они этого не сделали, она бы истекла кровью в течение часа. Теперь, вне опасности, персонажи делают глоток воды и восстанавливают потерянные ОЗ. Луций пытается впечатлить Фрею, показывая новый боевой шрам на брови, но это не срабатывает.
 
-**Wolfram**: _"Alright, that's all sorted then. You lot make your way back to town, and we'll convene later. For now, we've got business with this Cutlass King I've read so much about."_
+**Вольфрам**: _"Хорошо, с этим разобрались. Вы, ребята, возвращайтесь в город, мы встретимся позже. А пока у нас есть дела с этим Королем Сабли, о котором я столько читал."_

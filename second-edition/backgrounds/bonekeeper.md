@@ -5,42 +5,41 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Bonekeeper
+# Хранитель Костей
 
-> You are a shepherd to the departed. You listen to the final whispers of the dead as they descend into the cold, unyielding earth. You know that to fully celebrate the gift of life, we must honor its finale as well. 
+> Вы — пастырь ушедших. Вы слушаете последние шепоты мертвых, когда они опускаются в холодную, неумолимую землю. Вы знаете, что, чтобы по-настоящему ценить дар жизни, нужно чтить ее финал.
 
-## Names
+## Имена
 
-Rook, Ebon, Moro, Yew, Pall, Leth, Bea, Barnaby, Vesper, Leder
+Рук, Эбон, Моро, Тис, Палл, Лет, Беа, Барнаби, Веспер, Ледер
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Lantern
-- Oil Can (6 uses)
-- Stake (d6)
-- Chains (10ft)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Фонарь
+- Масляная канистра (6 использований)
+- Кол (d6)
+- Цепи (10 футов)
 
-## What did you take from the dead? Roll 1d6:
+## Что вы взяли у мертвых? Бросьте 1d6:
 
 |       |                                                                                                                                                                                                                                                                                                                                      |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **1** | A **crow-shaped amulet**. You can ask a question of the dead but must add a **Fatigue** each time. They do not always speak truthfully.                                                                                                                                                                                              |
-| **2** | A **mortal wound** from a freed _revenant_. You were healed, but the disfigurement has made you a pariah. You require neither air nor sustenance but are still subject to pain and death. Trapped between worlds, the dead see you as one of their own.                                                                              |
-| **3** | A **Blood Pail** (_bulky_) from a local death-cult. Empty it to raise a servant built from whatever is buried below, with 6 HP, 1 Armor, 13 STR, 11 DEX, 4 WIL, and shard fists (d8+d8). Only one servant can be raised at a time. If destroyed, you permanently lose 1d4 STR. **Recharge**: Fill with the blood of a dying warrior. |
-| **4** | A **burial wagon** (+6 slots, _slow_) from your last job. It came with a stubborn old **donkey** (+4 slots, only +2 slots if pulling wagon).                                                                                                                                                                                         |
-| **5** | The **Detect Magic** Spellbook, stolen from an ancient library. Your family worked in service to an obscure underworld deity, but you lost your faith. Though exiled, you continue to serve, even as an apostate. Detect Magic: You can see or hear nearby magical auras. _Becomes warm to the touch when magic is used nearby._     |
-| **6** | A **plague doctor's mask**, after its owner succumbed to the disease that wiped out everyone you once knew. They should have kept it on.                                                                                                                                                                                             |
+| **1** | **Амулет в форме ворона**. Вы можете задать вопрос мертвым, но каждый раз добавляете **Усталость**. Они не всегда говорят правду. |
+| **2** | **Смертельная рана** от освобожденного _реванта_. Вы исцелились, но уродство сделало вас изгоем. Вам не нужны воздух и пища, но вы все еще подвержены боли и смерти. Застряв между мирами, мертвые видят вас как своего. |
+| **3** | **Кровавое ведро** (_громоздкое_) от местного культа смерти. Опорожните его, чтобы поднять слугу из того, что похоронено ниже, с 6 ОЗ, 1 броней, 13 СИЛ, 11 ЛОВ, 4 ВОЛ и кулаками-осколками (d8+d8). Можно поднять только одного слугу за раз. Если он уничтожен, вы навсегда теряете 1d4 СИЛ. **Перезарядка**: Наполните кровью умирающего воина. |
+| **4** | **Погребальная повозка** (+6 слотов, _медленная_) с вашей последней работы. В придачу идет упрямый старый **осел** (+4 слота, только +2 слота, если тянет повозку). |
+| **5** | Книга заклинаний **Обнаружение магии**, украденная из древней библиотеки. Ваша семья служила малоизвестному божеству подземного мира, но вы потеряли веру. Хотя вас изгнали, вы продолжаете служить, даже будучи отступником. Обнаружение магии: Вы видите или слышите магические ауры поблизости. _Становится теплым при использовании магии рядом._ |
+| **6** | **Маска чумного доктора**, после того как ее владелец пал от болезни, уничтожившей всех, кого вы знали. Им стоило не снимать ее. |
 
-## What tool was invaluable in your work? Roll 1d6:
+## Какой инструмент был незаменим в вашей работе? Бросьте 1d6:
 
-|     |               |                                                                                                                            |
-| --- | ------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| 1   | **Manacles**  | Though old, it's still effective even against the very strong. You don't have the key.                                     |
-| 2   | **Sponge**    | Supposedly made from the remains of a rare sea creature. It never seems to dry out.                                        |
-| 3   | **Pulley**    | Great for moving gravestones, rocks, or even bodies.                                                                       |
-| 4   | **Incense**   | Perfect for rituals or to keep the flies at bay. Cools the blood.                                                         |
-| 5   | **Crowbar**   | d6 damage. Sometimes you just need to get the damn thing open!                                                             |
-| 6   | **Repellent** | Powerful stuff. Its faded label makes it unclear what it is actually _meant_ to repel, though. Perhaps everything. 3 uses. |
-
+|   |                |                                                                                                                     |
+|---|----------------|---------------------------------------------------------------------------------------------------------------------|
+| 1 | **Кандалы**    | Хоть и старые, но все еще эффективны даже против очень сильных. У вас нет ключа.                                    |
+| 2 | **Губка**      | Предположительно сделана из останков редкого морского существа. Никогда не высыхает.                                |
+| 3 | **Блок**       | Отлично подходит для перемещения надгробий, камней или даже тел.                                                    |
+| 4 | **Благовония** | Идеальны для ритуалов или отпугивания мух. Охлаждают кровь.                                                         |
+| 5 | **Лом**        | d6 урона. Иногда нужно просто открыть эту чертову штуку!                                                            |
+| 6 | **Репеллент**  | Мощная штука. Выцветшая этикетка не дает понять, что именно он _должен_ отпугивать. Возможно, всё. 3 использования. |

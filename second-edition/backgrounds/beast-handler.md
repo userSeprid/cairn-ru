@@ -5,43 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Beast Handler
+# Укротитель Зверей
 
-> You alone can walk among the creatures of the wild, fearless and in control. You share a connection with animals that others can only dream of... so long as you don't become their snack.
+> Вы можете спокойно ходить среди диких созданий, бесстрашный и властный. Ваша связь с животными — то, о чем другие могут только мечтать... если только вы не станете их добычей.
 
-## Names
+## Имена
 
-Amara, Wulf, Mireille, Soren, Freki, Aster, Gerrik, Boreas, Veda, Matheus
+Амара, Вульф, Мирей, Сорен, Фреки, Астер, Геррик, Борей, Веда, Матеус
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses)   
-- Leather Whip (d6)
-- Soporific Darts (STR save or fall asleep, 6 uses)
-- Lure
-- Rope (25ft)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Кожаный хлыст (d6)
+- Усыпляющие дротики (проверка СИЛ или засыпание, 6 использований)
+- Приманка
+- Веревка (25 футов)
 
-## What creature is your specialty? Roll 1d6:
+## Какое существо — ваша специализация? Бросьте 1d6:
 
-|       |               |                                                                                                                                                                                   |
-| ----- | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **Arachnids** | Take a **Quick-Flame Rod** and an **Oil Can** (6 uses). It can destroy a large spider nest in seconds.                                                                            |
-| **2** | **Felines**   | Take a sack of **Whiskerwort**. Its odor can calm and control even the largest of cats.                                                                                           |
-| **3** | **Canines**   | Take a wreath of **Wolfsbane** and a **Large Net**. Effective against werewolves as well.                                                                                         |
-| **4** | **Birds**     | Take a **Warble-Whistle** (3 charges). It can imitate any bird call and can even be used to send simple messages. **Recharge**: Feed a baby bird as its mother would, then blow. |
-| **5** | **Rodents**   | Take a **Pan Flute** that emits a high-pitched sound that only rodents can hear. So long as you play, they will follow, even to their deaths.                                     |
-| **6** | **Serpents**  | Take a **Warming Stone** that generates an irresistible heat and a vial of **Antitoxin** (2 uses).                                                                               |
+|       |                   |                                                                                                                                                                                       |
+|-------|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Паукообразные** | Возьмите **Жезл быстрого пламени** и **Масляную канистру** (6 использований). Может уничтожить большое паучье гнездо за секунды.                                                      |
+| **2** | **Кошачьи**       | Возьмите мешок **Усатой травы**. Ее запах успокаивает и подчиняет даже самых крупных кошек.                                                                                           |
+| **3** | **Псовые**        | Возьмите венок из **Волчьего аконита** и **Большую сеть**. Эффективно и против оборотней.                                                                                             |
+| **4** | **Птицы**         | Возьмите **Свисток-пересмешник** (3 заряда). Может имитировать любой п birdий крик и даже передавать простые сообщения. **Перезарядка**: Покормите птенца, как его мать, затем дуйте. |
+| **5** | **Грызуны**       | Возьмите **Пан-флейту**, издающую высокий звук, слышимый только грызунами. Пока вы играете, они следуют за вами, даже на смерть.                                                      |
+| **6** | **Змеи**          | Возьмите **Нагревательный камень**, излучающий непреодолимый жар, и флакон **Антидота** (2 использования).                                                                            |
 
+## Чему вы научились у диких созданий? Бросьте 1d6:
 
-## What have you learned from the creatures of the wild? Roll 1d6: 
-
-|       |                                                                                                                                                                                          |
-| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | That there is far more to the world than meets the eye. With quiet concentration, you can borrow the senses of a nearby creature of your **specialty**.                                       |
-| **2** | That the behavior of beasts is a language in itself. When observing beasts of your **specialty** you gain insight into weather patterns and impending disasters.                             |
-| **3** | That the pulse of the hunt is a powerful impulse. You have a sense for when predators, even those **not of your specialty** are near.                                                        |
-| **4** | That the land is a language unto itself. Your chance of becoming lost in a terrain dominated by the beasts of your **specialty** is reduced by one step (e.g. 4-in-6 becomes 3-in-6).             |
-| **5** | That nature's symphony can be heard if you attune to its rhythm. When surrounded by creatures of your **specialty**, they can alert you to approaching danger before it arrives.               |
-| **6** | That survival is all about adaptability. Once per day, you may take on a simple feature from a creature of your **specialty** (webbed fingers, night vision, etc.). Add a **Fatigue** each time. |
+|       |                                                                                                                                                                                               |
+|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | Что мир гораздо сложнее, чем кажется. При тихой концентрации вы можете заимствовать чувства ближайшего существа вашей **специализации**.                                                      |
+| **2** | Что поведение зверей — это язык. Наблюдая за зверями вашей **специализации**, вы предугадываете погодные изменения и надвигающиеся катастрофы.                                                |
+| **3** | Что инстинкт охоты — мощный импульс. Вы чувствуете, когда поблизости хищники, даже **не вашей специализации**.                                                                                |
+| **4** | Что земля сама по себе — язык. Ваш шанс заблудиться в местности, где доминируют звери вашей **специализации**, уменьшается на один шаг (например, 4 из 6 становится 3 из 6).                  |
+| **5** | Что симфонию природы можно услышать, настроившись на ее ритм. В окружении существ вашей **специализации** они предупреждают вас о приближающейся опасности.                                   |
+| **6** | Что выживание — это адаптация. Раз в день вы можете принять простую черту существа вашей **специализации** (перепончатые пальцы, ночное зрение и т.д.). Добавьте **Усталость** за каждый раз. |

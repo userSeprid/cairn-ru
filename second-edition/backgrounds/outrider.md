@@ -5,43 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Outrider
+# Наездник
 
-> Your coin comes from escorting caravans, tracking fugitives, or lending your blade to a cause. You've been a savior, an executioner, a hero, and even a villain. Yours is not a solitary path, however: you'll always have your horse.
+> Ваши деньги приходят от сопровождения караванов, выслеживания беглецов или предоставления вашего клинка для дела. Вы были спасителем, палачом, героем и даже злодеем. Однако ваш путь не одинок: у вас всегда есть ваш конь.
 
-## Names
+## Имена
 
-Drake, Cyra, Keir, Darius, Valen, Rorik, Yara, Rui, Talon, Jory
+Дрейк, Сира, Кейр, Дариус, Вален, Рорик, Яра, Руй, Талон, Джори
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Long Sword (d10, _bulky_)
-- Leather Jerkin (1 Armor)
-- Crossbow (d8, _bulky_)
-- Spyglass
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Длинный меч (d10, _громоздкий_)
+- Кожаный жакет (1 броня)
+- Арбалет (d8, _громоздкий_)
+- Подзорная труба
 
-## What personal code or principle do you uphold? Roll 1d6:
+## Какой личный код или принцип вы поддерживаете? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                                                                                                       |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **No innocent blood**: No bystander will come to harm on your watch. Take a **Steadymade Buckler** (+1 Armor). While holding this shield, you cannot be moved so long as both feet are planted on firm ground.                                                                         |
-| **2** | **Revere the tools of death**: Weapons are to be respected and maintained. Take a **Wyrmbone Whetstone**. Following a half-hour ritual sharpening, attacks with the weapon are _enhanced_ until STR damage is dealt.                                                                  |
-| **3** | **To the death, always**: You never back down from a fight, no matter the odds. Take a **Death-Whistle**, 1 charge. Its scream frightens away all who hear it (save WIL or flee). **Recharge**: Capture the final breath of a dying warrior.                                          |
-| **4** | **Revere the dead**: Death is a journey we all take, and it deserves respect. Take an extra **30gp**. You always place two gold pieces on the eyelids of a slain foe. Somehow, you always find the coin.                                                                              |
-| **5** | **Loyalty to the work**: Your word is your bond. Once you've accepted a job, you see it through to the end. Take a weathered **Tally Stick**. Once a vow is marked onto its face, the stick hardens (d8) until it is complete. The stick will snap in half if the vow is ever broken. |
-| **6** | **Always pay your debts**: You always repay what you owe, whether in coin or in kind. You expect nothing less from all others. Take a **Blacked-Out Ledger**, then roll a second time on the **Bonds** table.                                                                         |
+|       |                                                                                                                                                                                                                                                                           |
+|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Ни капли невинной крови**: Ни один случайный человек не пострадает под вашим надзором. Возьмите **Устойчивый баклер** (+1 броня). Держа этот щит, вас нельзя сдвинуть, пока обе ноги твердо стоят на земле.                                                             |
+| **2** | **Почитание орудий смерти**: Оружие должно уважаться и содержаться в порядке. Возьмите **Точильный камень из кости дракона**. После получасового ритуала заточки атаки оружием _усилены_, пока не получен урон по СИЛ.                                                    |
+| **3** | **До смерти, всегда**: Вы никогда не отступаете от боя, несмотря на шансы. Возьмите **Свисток смерти**, 1 заряд. Его крик пугает всех, кто слышит (проверка ВОЛ или бегство). **Перезарядка**: Поймайте последнее дыхание умирающего воина.                               |
+| **4** | **Почитание мертвых**: Смерть — это путешествие, которое мы все совершаем, и оно заслуживает уважения. Возьмите дополнительные **30зм**. Вы всегда кладете две золотые монеты на веки убитого врага. Каким-то образом вы всегда находите эти монеты.                      |
+| **5** | **Верность работе**: Ваше слово — ваша клятва. Приняв работу, вы доводите ее до конца. Возьмите потрепанную **Палочку учета**. После нанесения клятвы на ее поверхность палочка твердеет (d8), пока клятва не выполнена. Палочка сломается пополам, если клятва нарушена. |
+| **6** | **Всегда плати свои долги**: Вы всегда возвращаете долги, будь то деньгами или натурой. Вы ожидаете того же от других. Возьмите **Затемненную книгу учета**, затем бросьте еще раз на таблице **Связей**.                                                                 |
 
+## Какой породы ваш конь? Бросьте 1d6:
 
-## What breed is your horse? Roll 1d6:
-
-|       |                       |                                                                                                                 |
-| ----- | --------------------- | --------------------------------------------------------------------------------------------------------------- |
-| **1** | **Heavy Destrier**    | A beast built for war, an imposing creature. 8 HP, 1 Armor, hooves (d10+d10), +2 slots.                         |
-| **2** | **Blacklegged Dandy** | Hardy and adaptable. **Tough** or **Perilous** terrain are one step easier. 6 HP. +4 slots.                     |
-| **3** | **Rivertooth**        | Impressively strong, capable of carrying heavy loads. 4 HP. +6 slots (only +2 slots if carrying two people).    |
-| **4** | **Piebald Cob**       | Intelligent, it can understand simple commands and even has an instinct for danger. 6 HP. +4 slots.            |
-| **5** | **Linden White**      | Highly trained and agile, it can perform intricate maneuvers in a time of need (no DEX save to flee). 4 HP. +3 slots. |
-| **6** | **Stray Fogger**      | Wild but very fast (even in **Tough** terrain). Rides light. 4 HP. +2 slots.                                 |
+|       |                         |                                                                                                                            |
+|-------|-------------------------|----------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Тяжелый боевой конь** | Зверь, созданный для войны, внушительное существо. 8 ОЗ, 1 броня, копыта (d10+d10), +2 слота.                              |
+| **2** | **Черноногий денди**    | Выносливый и адаптируемый. **Сложная** или **Опасная** местность на один шаг легче. 6 ОЗ. +4 слота.                        |
+| **3** | **Речной зуб**          | Впечатляюще сильный, способен нести тяжелые грузы. 4 ОЗ. +6 слотов (только +2 слота при перевозке двух человек).           |
+| **4** | **Пегий коб**           | Умный, понимает простые команды и даже имеет инстинкт к опасности. 6 ОЗ. +4 слота.                                         |
+| **5** | **Липовый белый**       | Высоко обученный и ловкий, может выполнять сложные маневры в нужный момент (без проверки ЛОВ для бегства). 4 ОЗ. +3 слота. |
+| **6** | **Бродячий туманник**   | Дикий, но очень быстрый (даже в **Сложной** местности). Легок в езде. 4 ОЗ. +2 слота.                                      |

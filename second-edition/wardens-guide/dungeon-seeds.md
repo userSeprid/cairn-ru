@@ -1,577 +1,577 @@
 ---
 layout: default
-title: Dungeon Seeds
-parent: Warden's Guide 
-grand_parent: Second Edition
+title: Семена Подземелий
+parent: Руководство Хранителя
+grand_parent: Второе Издание
 ---
 
-# Dungeon Seeds
+# Семена Подземелий
 
-## Dungeon Principles
+## Принципы подземелий
 
-- **Purpose**: Consider what the dungeon's original purpose was, as well as what it is being used for today. Demonstrate a dungeon's history by including signs of its original inhabitants and their goals. Sometimes a dungeon will have multiple purposes, and these can collide against each other to create tension among its denizens.
-- **Levels**: Though they should make sense as part of the dungeon's construction and purpose, levels should also represent increasing danger. On each level, try to push players to weigh the risk of further exploration versus a potential reward. 
-- **Layout**: Create multiple entrances and exits, offer multiple routes, design choke points, and provide hiding spots. Add meaningful and obvious information to room entrances and exits.
-- **Verticality**: Incorporate tall rooms, climbable structures, and paths that allow movement around and over obstacles.
-- **Secret Areas**: Include hidden zones, including at least one that will likely remain undiscovered but is still worth finding. Try to avoid hiding crucial information behind secret rooms.
-- **Rooms**: Vary room shapes, sizes, and functions. Use architectural motifs to connect rooms and provide hints of what's to come. Room descriptions should be easy to map and recall.
-- **Treasure**: Incorporate a variety of treasures beyond mere gold, such as knowledge, allies, trade goods, and artifacts. Add narrative elements to treasure to increase its non-monetary value.
-- **Challenges**: Allow the characters to drive the story by writing challenges without prescribed outcomes. Create a sense of peril, but avoid making obstacles seem unbeatable. Overly dangerous areas and creatures should be obvious. Create encounters that can be avoided with critical thinking and problem-solving, not just violence. Remember that monsters and other obstacles are another way to tell the dungeon's story.
-- **NPCs**: Include engaging NPCs with their own goals and agendas. These characters may _want_ to stay in the dungeon; they may even love it! NPCs and monsters should communicate with the PCs, even during combat. Have them make threats, suggest compromises, or try to persuade the PCs whenever possible. Every character wants something, and has a limit to what they might do to get it. 
-- **Factions**: Factions should interact with both the characters and one another, acting on their own regardless of the character's actions. Give them hierarchies and divisions that can be exploited. 
-- **Puzzles**: Create puzzles that have clear, actionable goals. Puzzles should reinforce the themes of the dungeon and build on its history. Make the challenge of the puzzle obvious, but the solution less so. Allow for multiple solutions, and for players to solve them using intelligence and critical thinking, not just special abilities or tools. Create built-in clues suggesting the puzzle's origin and its effects. 
-- **The Dungeon Map**: Put boring or repetitive stuff (exits, room shapes, etc.) on the map, rather than in the room description. Obvious exits should be described using clear, distinct language. Number your rooms to help avoid confusion when referencing the map.
-- **Room Keying**: Emphasize a room's most important aspects (typically obvious threats or NPCs). Describe elements that help orient the party to their surroundings. Be specific, but avoid describing how the characters should _feel_. Only describe what's happening _now_. If there is history here, the characters will discover it in play. Name each room!
-- **Encounter Tables**: Create random events to help make a dungeon feel alive by making exploration tense and unpredictable, as parties may encounter wandering monsters, factions, NPCs, or signs of an approaching threat. Try to provide challenges, moments of respite, or opportunities for roleplay. 
+- **Назначение**: Определите, какова была изначальная цель подземелья и как оно используется сегодня. Покажите историю подземелья, включая следы его первоначальных обитателей и их целей. Иногда подземелье может иметь несколько назначений, которые могут конфликтовать друг с другом, создавая напряжение среди его обитателей.
+- **Уровни**: Уровни должны соответствовать конструкции и назначению подземелья, но также представлять возрастающую опасность. На каждом уровне старайтесь заставить игроков взвешивать риск дальнейшего исследования против потенциальной награды.
+- **Планировка**: Создайте несколько входов и выходов, предложите разные маршруты, спроектируйте узкие места и предусмотрите укрытия. Добавьте значимую и очевидную информацию к входам и выходам из комнат.
+- **Вертикальность**: Включите высокие комнаты, конструкции, на которые можно взбираться, и пути, позволяющие обходить препятствия сверху или вокруг них.
+- **Секретные зоны**: Добавьте скрытые области, включая хотя бы одну, которая, скорее всего, останется незамеченной, но её обнаружение будет стоить усилий. Старайтесь не прятать ключевую информацию за секретными комнатами.
+- **Комнаты**: Разнообразьте формы, размеры и функции комнат. Используйте архитектурные мотивы для связи комнат и намёков на то, что ждёт впереди. Описания комнат должны быть удобны для составления карты и запоминания.
+- **Сокровища**: Включите разнообразные сокровища, помимо простого золота, такие как знания, союзники, торговые товары и артефакты. Добавьте к сокровищам повествовательные элементы, чтобы повысить их ценность помимо денежной.
+- **Испытания**: Позвольте персонажам вести историю, создавая испытания без заранее заданных исходов. Создайте ощущение опасности, но избегайте впечатления, что препятствия непреодолимы. Чрезвычайно опасные зоны и существа должны быть очевидны. Создавайте встречи, которые можно избежать с помощью критического мышления и решения проблем, а не только насилия. Помните, что монстры и другие препятствия — это ещё один способ рассказать историю подземелья.
+- **NPC**: Включите интересных NPC с собственными целями и намерениями. Эти персонажи могут _хотеть_ оставаться в подземелье; возможно, оно им даже нравится! NPC и монстры должны общаться с персонажами, даже во время боя. Пусть они угрожают, предлагают компромиссы или пытаются убедить персонажей, когда это возможно. Каждый персонаж чего-то хочет и имеет предел того, что он готов сделать ради этого.
+- **Фракции**: Фракции должны взаимодействовать как с персонажами, так и между собой, действуя независимо от действий персонажей. Дайте им иерархии и разделения, которые можно использовать в своих целях.
+- **Головоломки**: Создавайте головоломки с ясными, достижимыми целями. Головоломки должны подкреплять тематику подземелья и опираться на его историю. Сделайте задачу головоломки очевидной, а решение — менее явным. Допускайте несколько решений и позволяйте игрокам решать их с помощью интеллекта и критического мышления, а не только специальных способностей или инструментов. Включите встроенные подсказки, указывающие на происхождение головоломки и её эффекты.
+- **Карта подземелья**: Разместите скучные или повторяющиеся элементы (выходы, формы комнат и т.д.) на карте, а не в описании комнат. Очевидные выходы должны быть описаны чётким, ясным языком. Нумеруйте комнаты, чтобы избежать путаницы при обращении к карте.
+- **Ключи к комнатам**: Подчеркните наиболее важные аспекты комнаты (обычно очевидные угрозы или NPC). Опишите элементы, которые помогают партии ориентироваться в окружении. Будьте конкретны, но избегайте описания того, что персонажи должны _чувствовать_. Описывайте только то, что происходит _сейчас_. Если здесь есть история, персонажи обнаружат её в процессе игры. Называйте каждую комнату!
+- **Таблицы встреч**: Создайте случайные события, чтобы подземелье ощущалось живым, делая исследование напряжённым и непредсказуемым, поскольку партии могут столкнуться с бродящими монстрами, фракциями, NPC или признаками приближающейся угрозы. Старайтесь предоставить испытания, моменты отдыха или возможности для ролевой игры.
 
-## Creating a Dungeon
+## Создание подземелья
 
-### Materials Required
+### Необходимые материалы
 
-- A sheet of paper and a notebook. Letter/A4 is fine.
-- Pencils and erasers.
-- At least one d6 and one d20, but 6d6 and 2d20 would be ideal.
+- Лист бумаги и блокнот. Формат Letter/A4 подойдёт.
+- Карандаши и ластики.
+- Как минимум один d6 и один d20, но идеально иметь 6d6 и 2d20.
 
-> Going forward, we will refer to the sheet of paper as the **dungeon map**.
-> As with any other rule, if you don't like a table result, roll again or tweak as desired!
+> Далее мы будем называть лист бумаги **картой подземелья**.
+> Как и в случае с любым другим правилом, если результат таблицы вам не нравится, бросьте кубик снова или измените его по своему усмотрению!
 
-Follow this procedure for any dungeon POIs in your setting. Refer to the dungeon type table results from earlier, reading the results from your map. What image springs immediately to mind? Where is the dungeon located? What does its entrance look like? Don't worry if you can't answer these questions yet. By the end of this process, you should be able to.
+Следуйте этой процедуре для любых точек интереса (POI) подземелья в вашем сеттинге. Обратитесь к результатам таблицы типов подземелий, полученным ранее, читая результаты с вашей карты. Какой образ сразу приходит на ум? Где расположено подземелье? Как выглядит его вход? Не переживайте, если пока не можете ответить на эти вопросы. К концу этого процесса вы сможете это сделать.
 
-### Overview
+### Обзор
 
-1. Define the dungeon's original purpose, its construction, and finally its ruination.
-2. Define the dungeon's NPCs and factions, including their unique traits and agendas.
-3. Finalize the dungeon theme.
-4. Create the map.
-5. Stock the dungeon's rooms.
+1. Определите изначальное назначение подземелья, его конструкцию и, наконец, его разрушение.
+2. Определите NPC и фракции подземелья, включая их уникальные черты и цели.
+3. Завершите тему подземелья.
+4. Создайте карту.
+5. Наполните комнаты подземелья.
 
-### History
+### История
 
-Who built the dungeon? What was its originally used for? Perhaps it was once a great forge, capable of building the world's most powerful weapon. Or maybe it was once a burial site for ancient kings, binding their souls to the lands they once ruled. Roll on the tables below, noting the results in your notebook, keeping the following questions in mind: 
+Кто построил подземелье? Для чего оно изначально использовалось? Возможно, это была великая кузница, способная создать самое мощное оружие в мире. Или, может быть, это был некрополь для древних королей, связывающий их души с землями, которыми они когда-то правили. Бросьте кубики по таблицам ниже, записывая результаты в блокнот, держа в уме следующие вопросы:
 
-_"What kind of dungeon is this, and what makes it unusual?"_
+_«Какого рода это подземелье, и что делает его необычным?»_
 
-_"Why was this dungeon built, how was it built, and what caused its downfall?"_
+_«Зачем было построено это подземелье, как оно было построено, и что привело к его упадку?»_
 
-#### Purpose
+#### Назначение
 
-Roll 1d20 for each column and combine the results.
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
-|         |                              |                        |
-| ------- | ---------------------------- | ---------------------- |
-| **d20** | **Original Use**             | **Built By**           |
-| **1**   | Ancestral Rites              | A Fallen Hero          |
-| **2**   | Arcane Library               | A Fanatical Cult       |
-| **3**   | Astral Trading Hub           | A Forgotten Empire     |
-| **4**   | Bestial Creations            | A Long-Dead Poet       |
-| **5**   | Breeding Grounds             | A Militant Order       |
-| **6**   | Burial Site                  | A Renowned Alchemist   |
-| **7**   | Celestial Observations       | A Royal Dynasty        |
-| **8**   | Covert Experiments           | A Secret Society       |
-| **9**   | Forbidden Trysts             | A Tyrannical Ruler     |
-| **10**  | Forge for a Great Weapon     | A Warrior Tribe        |
-| **11**  | Hideout                      | A Wealthy Recluse      |
-| **12**  | Impenetrable Vault           | Desperate Rebels       |
-| **13**  | Invasion of Dreams           | Heretical Alchemists   |
-| **14**  | Isolated Refuge              | Heretical Monks        |
-| **15**  | Military Outpost             | Immoral Sorcerers      |
-| **16**  | Observatory                  | Inverted Astrologers   |
-| **17**  | Pilgrimage Site              | Mob Families           |
-| **18**  | Protection of Rare Artifacts | Opulent Merchants      |
-| **19**  | Secret Meeting Place         | Pilgrims to a Dead God |
-| **20**  | Treasure Horde               | Rogue Scholars         |
+|         |                               |                         |
+|---------|-------------------------------|-------------------------|
+| **d20** | **Изначальное использование** | **Кем построено**       |
+| **1**   | Обряды предков                | Павший герой            |
+| **2**   | Магическая библиотека         | Фанатичный культ        |
+| **3**   | Астральный торговый узел      | Забытая империя         |
+| **4**   | Создание зверей               | Давно умерший поэт      |
+| **5**   | Место размножения             | Воинственный орден      |
+| **6**   | Некрополь                     | Известный алхимик       |
+| **7**   | Наблюдение за звёздами        | Королевская династия    |
+| **8**   | Тайные эксперименты           | Тайное общество         |
+| **9**   | Запретные связи               | Тиранический правитель  |
+| **10**  | Кузница великого оружия       | Племя воинов            |
+| **11**  | Укрытие                       | Богатый отшельник       |
+| **12**  | Неприступное хранилище        | Отчаянные повстанцы     |
+| **13**  | Вторжение в сны               | Еретические алхимики    |
+| **14**  | Изолированное убежище         | Еретические монахи      |
+| **15**  | Военный форпост               | Аморальные колдуны      |
+| **16**  | Обсерватория                  | Перевёрнутые астрологи  |
+| **17**  | Место паломничества           | Семьи мафии             |
+| **18**  | Защита редких артефактов      | Богатые торговцы        |
+| **19**  | Тайное место встреч           | Паломники мёртвого бога |
+| **20**  | Сокровищница                  | Отступники-учёные       |
 
-#### Construction
+#### Конструкция
 
-Roll 1d20 for each column and combine the results.
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
-|         |                       |                    |
-| ------- | --------------------- | ------------------ |
-| **d20** | **Entrance**          | **Composition**    |
-| **1**   | A Creature's Lair     | Bone               |
-| **2**   | A Dream               | Coral              |
-| **3**   | A Massive Tree        | Crystal            |
-| **4**   | A Well                | Earth              |
-| **5**   | An Enormous Grave     | Ethereal Fabric    |
-| **6**   | Behind a Waterfall    | Flesh              |
-| **7**   | Between Menhirs       | Floating Platforms |
-| **8**   | Cave                  | Fungi              |
-| **9**   | Center of a Maze      | Glass              |
-| **10**  | Cliff door            | Ice                |
-| **11**  | Hollow Statue         | Living Plants      |
-| **12**  | Illusory Wall         | Marble             |
-| **13**  | Mine Shaft            | Metal              |
-| **14**  | Sinking Sand          | Obsidian           |
-| **15**  | Skyward Beam of Light | Petrified Wood     |
-| **16**  | Starlight Path        | Sand               |
-| **17**  | Through a Painting    | Shadow Material    |
-| **18**  | Under a Bridge        | Stone              |
-| **19**  | Underwater Tunnel     | Webs               |
-| **20**  | Veil of Mist          | Wood               |
+|         |                   |                   |
+|---------|-------------------|-------------------|
+| **d20** | **Вход**          | **Материал**      |
+| **1**   | Логово существа   | Кость             |
+| **2**   | Сон               | Коралл            |
+| **3**   | Огромное дерево   | Кристалл          |
+| **4**   | Колодец           | Земля             |
+| **5**   | Огромная могила   | Эфирная ткань     |
+| **6**   | За водопадом      | Плоть             |
+| **7**   | Между менгирами   | Парящие платформы |
+| **8**   | Пещера            | Грибы             |
+| **9**   | Центр лабиринта   | Стекло            |
+| **10**  | Дверь в скале     | Лёд               |
+| **11**  | Полая статуя      | Живые растения    |
+| **12**  | Иллюзорная стена  | Мрамор            |
+| **13**  | Шахта             | Металл            |
+| **14**  | Зыбучий песок     | Обсидиан          |
+| **15**  | Луч света в небо  | Окаменелое дерево |
+| **16**  | Звёздный путь     | Песок             |
+| **17**  | Через картину     | Теневая материя   |
+| **18**  | Под мостом        | Камень            |
+| **19**  | Подводный туннель | Паутина           |
+| **20**  | Завеса тумана     | Дерево            |
 
-#### Ruination
+#### Разрушение
 
-Roll 1d20 for each column and combine the results.
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
-|         |                  |                             |
-| ------- | ---------------- | --------------------------- |
-| **d20** | **Condition**    | **Cause**                   |
-| **1**   | Corpse           | Alchemical Accident         |
-| **2**   | Crumbling        | Ancient Curse               |
-| **3**   | Cursed           | Cataclysmic Flood           |
-| **4**   | Desecrated       | Civil War                   |
-| **5**   | Devoured         | Competing Rituals           |
-| **6**   | Displaced        | Consumed by a Beast         |
-| **7**   | Divided          | Disease                     |
-| **8**   | Frozen           | Hedonism                    |
-| **9**   | Haunted          | Invasion                    |
-| **10**  | Infested         | Long-Term Abandonment       |
-| **11**  | Overgrown        | Magic Gone Awry             |
-| **12**  | Overpopulated    | Magical Seal                |
-| **13**  | Petrified        | Natural Disaster            |
-| **14**  | Plundered        | Natural Erosion             |
-| **15**  | Poisoned         | Obfuscation                 |
-| **16**  | Scorched         | Overrun with Monsters       |
-| **17**  | Shrouded in Mist | Sudden Change in Climate    |
-| **18**  | Submerged        | Teleported to Another Realm |
-| **19**  | Unending         | Turned to Stone             |
-| **20**  | Warped           | Unresolved Spirits          |
+|         |                 |                                 |
+|---------|-----------------|---------------------------------|
+| **d20** | **Состояние**   | **Причина**                     |
+| **1**   | Труп            | Алхимическая авария             |
+| **2**   | Рушится         | Древнее проклятие               |
+| **3**   | Проклято        | Катастрофическое наводнение     |
+| **4**   | Осквернено      | Гражданская война               |
+| **5**   | Поглощено       | Конкурирующие ритуалы           |
+| **6**   | Смещено         | Поглощено зверем                |
+| **7**   | Разделено       | Болезнь                         |
+| **8**   | Заморожено      | Гедонизм                        |
+| **9**   | Призрачно       | Вторжение                       |
+| **10**  | Заражено        | Долгосрочное заброшение         |
+| **11**  | Заросло         | Магия, вышедшая из-под контроля |
+| **12**  | Перенаселено    | Магическая печать               |
+| **13**  | Окаменело       | Природная катастрофа            |
+| **14**  | Разграблено     | Естественная эрозия             |
+| **15**  | Отравлено       | Запутывание                     |
+| **16**  | Выжжено         | Нашествие монстров              |
+| **17**  | Окутано туманом | Внезапное изменение климата     |
+| **18**  | Затоплено       | Телепортация в другой мир       |
+| **19**  | Бесконечно      | Обращение в камень              |
+| **20**  | Искажено        | Неразрешённые духи              |
 
-### Dungeon Denizens
+### Обитатели подземелья
 
-Most dungeons will have creatures that _live_ there and make it their home. The following table can be used to describe the general attitude of any or all of the intelligent creatures in the dungeon. Roll on the Traits table, writing the results in your notebook. This describes the general attitude of the creatures found in the dungeon.
+Большинство подземелий населены существами, которые _живут_ там и считают его своим домом. Следующая таблица может быть использована для описания общего настроя любых или всех разумных существ в подземелье. Бросьте кубик по таблице черт, записывая результаты в блокнот. Это описывает общее поведение существ, найденных в подземелье.
 
-Meanwhile, every dungeon should have at least one NPC that stands out from all the others. These types _prefer_ the dungeon life over any other, but still act differently from their brethren. They should be NPCs that the party can interact with, trade with, hire, aid, and so on. These strange creatures can be deeply involved or entirely neutral towards the dungeon's other denizens and factions. Roll on the Traits table again, writing the results in your notebook, keeping the following questions in mind: 
+В то же время, в каждом подземелье должен быть хотя бы один NPC, выделяющийся среди остальных. Эти типы _предпочитают_ жизнь в подземелье любой другой, но всё же отличаются от своих собратьев. Это должны быть NPC, с которыми партия может взаимодействовать, торговать, нанимать, помогать и так далее. Эти странные существа могут быть глубоко вовлечены или полностью нейтральны к другим обитателям и фракциям подземелья. Бросьте кубик по таблице черт снова, записывая результаты в блокнот, держа в уме следующие вопросы:
 
-_"What do we know about the creatures and factions that occupy the dungeon?"_
+_«Что мы знаем о существах и фракциях, которые населяют подземелье?»_
 
-_"What is each faction trying to achieve, and what stands in their way?"_
+_«Что каждая фракция пытается достичь, и что стоит на их пути?»_
 
-#### Traits
+#### Черты
 
-Roll 1d20 for each column and combine the results.
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                 |                   |
+|---------|-----------------|-------------------|
+| **d20** | **Добродетели** | **Пороки**        |
+| **1**   | Сострадательный | Рассеянный        |
+| **2**   | Отважный        | Отстранённый      |
+| **3**   | Творческий      | Критичный         |
+| **4**   | Дедуктивный     | Циничный          |
+| **5**   | Честный         | Жадный            |
+| **6**   | Проницательный  | Импульсивный      |
+| **7**   | Неподкупный     | Непреклонный      |
+| **8**   | Индивидуалист   | Наивный           |
+| **9**   | Лояльный        | Упрямый           |
+| **10**  | Методичный      | Пассивный         |
+| **11**  | Вежливый        | Педантичный       |
+| **12**  | Практичный      | Перфекционист     |
+| **13**  | Устойчивый      | Саркастичный      |
+| **14**  | Учёный          | Эгоистичный       |
+| **15**  | Самодостаточный | Скептичный        |
+| **16**  | Надёжный        | Упрямый           |
+| **17**  | Прилежный       | Поверхностный     |
+| **18**  | Обходительный   | Несфокусированный |
+| **19**  | Непоколебимый   | Необразованный    |
+| **20**  | Остроумный      | Тщеславный        |
+
+### Фракции подземелья
+
+Все подземелья должны иметь одну или несколько фракций с собственными уникальными целями, препятствиями, лидерами и иерархией.
+
+#### Цели
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                |                  |
+|---------|----------------|------------------|
+| **d20** | **Цель**       | **Препятствие**  |
+| **1**   | Возвышение     | Конфликт         |
+| **2**   | Создание       | Коррупция        |
+| **3**   | Разрушение     | Стоимость        |
+| **4**   | Господство     | Опасность        |
+| **5**   | Просветление   | Упадок           |
+| **6**   | Исследование   | Разногласия      |
+| **7**   | Рост           | Разделение       |
+| **8**   | Инновация      | Догма            |
+| **9**   | Справедливость | Уязвимость       |
+| **10**  | Знание         | Фракционность    |
+| **11**  | Освобождение   | Страх            |
+| **12**  | Мир            | Невежество       |
+| **13**  | Власть         | Некомпетентность |
+| **14**  | Сохранение     | Несправедливость |
+| **15**  | Защита         | Изоляция         |
+| **16**  | Искупление     | Оппозиция        |
+| **17**  | Месть          | Жертва           |
+| **18**  | Выживание      | Застой           |
+| **19**  | Трансформация  | Традиция         |
+| **20**  | Богатство      | Слабость         |
+
+## Построение подземелья
+
+### Создание карты
+
+- Бросьте **6-20 d6** кубиков на карту подземелья, игнорируя те, что упали за её пределы. Это _комнаты_ подземелья.
+- Запишите результаты, оказавшиеся лицом вверх, на странице, используя [Таблицу бросков кубиков подземелья](#таблица-бросков-кубиков-подземелья). Например, число **4** указывает на **Особую** комнату, которую можно обозначить на странице буквой "О".
+  - Если комната кажется "слишком далёкой" от остальных, бросьте ещё один кубик и следуйте предыдущему процессу, чтобы добавить новую комнату.
+- Выберите комнату, ближайшую к краю страницы. Это _вход_ в подземелье.
+- Начиная с входа, пронумеруйте каждую комнату на карте подземелья.
+
+#### Таблица бросков кубиков подземелья
+
+|         |             |
+|---------|-------------|
+| **d6**  | **Комната** |
+| **1**   | Монстр      |
+| **2-3** | Знания      |
+| **4**   | Особая      |
+| **5-6** | Ловушка     |
+
+## Построение путей
+
+### Типы путей
+
+- **Стандартные** пути — это очевидные соединители между комнатами. _Обозначаются толстой линией._
+- **Скрытые** пути не отображаются на известных картах. Их обнаружение всегда требует какой-либо цены. _Обозначаются пунктирной линией._
+- **Условные** пути могут быть заблокированы или требовать специальных инструментов (скрытые рычаги, снаряжение для лазания и т.д.) для прохождения. Некоторые могут быть даже непроходимы без карты или проводника. _Обозначаются перечёркнутой линией._
+
+- Начиная с входа, создайте 1-4 пути между каждой комнатой.
+  - Создайте петли, разветвлённые коридоры, тупики и короткие пути между комнатами.
+  - Некоторые пути являются Условными, обозначаются перечёркнутой линией.
+  - Некоторые пути являются Скрытыми, обозначаются пунктирной линией.
+- Создайте пересечения (перечёркнутые линии) без комнат между ними.
+
+### Наполнение комнат
+
+- Бросьте кубики по соответствующим таблицам для каждой комнаты, записывая результаты в блокнот.
+- Для каждой комнаты фильтруйте результаты таблиц через тему, созданную ранее в этом процессе.
+
+#### Монстр
+
+Монстры — это любые опасные существа, живущие в подземелье. Это не значит, что они по умолчанию атакуют незваных гостей! Монстры не просто "ждут", пока персонажи их найдут, а имеют свои собственные желания и цели, даже если это просто поиск следующей еды. Некоторые монстры могут говорить, рассуждать и даже молить о пощаде. _Люди тоже могут быть монстрами_.
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |                     |                |
+|---------|---------------------|----------------|
+| **d20** | **Группа**          | **Действие**   |
+| **1**   | Птицы               | Строительство  |
+| **2**   | Звери               | Поглощение     |
+| **3**   | Гиганты             | Умирание       |
+| **4**   | Конструкты          | Сражение       |
+| **5**   | Демоны              | Рост           |
+| **6**   | Внепространственные | Призрачность   |
+| **7**   | Феи                 | Скрытие        |
+| **8**   | Великаны            | Убийство       |
+| **9**   | Гоблиноиды          | Спаривание     |
+| **10**  | Гуманоиды           | Скорбь         |
+| **11**  | Гибриды             | Патрулирование |
+| **12**  | Бестелесные         | Молитва        |
+| **13**  | Насекомые           | Защита         |
+| **14**  | Ящеры               | Восстановление |
+| **15**  | Магические          | Интриги        |
+| **16**  | Мифические          | Сон            |
+| **17**  | Растения            | Охота          |
+| **18**  | Оборотни            | Пытки          |
+| **19**  | Нежить              | Тренировка     |
+| **20**  | Необычные           | В ловушке      |
+
+#### Знания
+
+Комнаты знаний должны опираться на тему подземелья, предоставлять ценный урок или связывать персонажей с NPC или фракцией. Они могут создать дилемму, которая объединяет партию или ставит её в противоречие с их миссией. Как минимум, эти комнаты служат любопытным элементом, добавляя что-то запоминающееся в опыт, помимо опасностей и решения головоломок. Конечно, персонажи не должны знать, что эти комнаты не содержат опасностей или испытаний. Это помогает усилить напряжение в подземелье, предоставляя потенциальную передышку и возможность для развития сюжета.
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
 |         |                 |               |
-| ------- | --------------- | ------------- |
-| **d20** | **Virtues**     | **Vices**     |
-| **1**   | Compassionate   | Absent-Minded |
-| **2**   | Courageous      | Aloof         |
-| **3**   | Creative        | Critical      |
-| **4**   | Deductive       | Cynical       |
-| **5**   | Honest          | Greedy        |
-| **6**   | Incisive        | Impulsive     |
-| **7**   | Incorruptible   | Inflexible    |
-| **8**   | Individualistic | Naive         |
-| **9**   | Loyal           | Obstinate     |
-| **10**  | Methodical      | Passive       |
-| **11**  | Polite          | Pedantic      |
-| **12**  | Practical       | Perfectionist |
-| **13**  | Resilient       | Sarcastic     |
-| **14**  | Scholarly       | Selfish       |
-| **15**  | Self-Sufficient | Skeptical     |
-| **16**  | Solid           | Stubborn      |
-| **17**  | Studious        | Superficial   |
-| **18**  | Suave           | Unfocused     |
-| **19**  | Unwavering      | Unimaginative |
-| **20**  | Witty           | Vain          |
-
-### Dungeon Factions
-
-All dungeons should have one or more factions with their own unique agenda, obstacles, leaders, and hierarchy.
-
-#### Agendas
-
-Roll 1d20 for each column and combine the results.
-
-|         |                |              |
-| ------- | -------------- | ------------ |
-| **d20** | **Goal**       | **Obstacle** |
-| **1**   | Ascension      | Conflict     |
-| **2**   | Creation       | Corruption   |
-| **3**   | Destruction    | Cost         |
-| **4**   | Dominion       | Danger       |
-| **5**   | Enlightenment  | Decay        |
-| **6**   | Exploration    | Discord      |
-| **7**   | Growth         | Division     |
-| **8**   | Innovation     | Dogma        |
-| **9**   | Justice        | Exposure     |
-| **10**  | Knowledge      | Factionalism |
-| **11**  | Liberation     | Fear         |
-| **12**  | Peace          | Ignorance    |
-| **13**  | Power          | Incompetence |
-| **14**  | Preservation   | Injustice    |
-| **15**  | Protection     | Isolation    |
-| **16**  | Redemption     | Opposition   |
-| **17**  | Revenge        | Sacrifice    |
-| **18**  | Survival       | Stagnation   |
-| **19**  | Transformation | Tradition    |
-| **20**  | Wealth         | Weakness     |
-
-## Build a Dungeon
-
-### Create the Map
-
-- Roll **6-20 d6** dice on the dungeon map, ignoring any dice that fall off the page. These are the dungeon's _rooms_.
-- Write the face-up results on the page using the [Dungeon Die Drop Table](#dungeon-die-drop-table). For example, the number **4** would indicate a **Special** room, which you can denote on the page with the letter "S."
-  - If a room feels "too far" from the rest, roll another die and follow the previous process to add a new room.
-- Select the room closest to the page border. This is the _entrance_ to the dungeon.
-- Starting with the entrance, number each room on the dungeon map.
-
-#### Dungeon Die Drop Table
-
-|         |          |
-| ------- | -------- |
-| **d6**  | **Room** |
-| **1**   | Monster  |
-| **2-3** | Lore     |
-| **4**   | Special  |
-| **5-6** | Trap     |
-
-## Draw Paths
-
-### Path Types
-
-- **Standard** paths are obvious connectors between rooms. _Represented by a thick line._
-- **Hidden** paths do not appear on any known maps. Their discovery always requires some kind of cost. _Represented by a dashed line._
-- **Conditional** paths may be blocked, or requires specialized tools (hidden levers, climbing gear, etc.) to cross. Others may even be impossible to navigate without a map or guide. _Represented by a crossed line._
-
-- Starting with the entrance, create 1-4 paths between each room. 
- - Create loops, branching hallways, dead-ends, and shortcuts between rooms.
- - Some paths are Conditional, represented by a crossed line.
- - Some paths are Hidden, represented by a dashed line.
-- Create intersections (crossed lines) with no rooms in between.
-
-### Stock the Rooms
-
-- Roll on the relevant tables for each room, writing the results in your notebook. 
-- For each room, filter the table results through the theme you generated earlier in this process. 
-
-#### Monster
-
-Monsters are any dangerous creature that lives in a dungeon. This does not mean it will attack intruders by default! Monsters are not simply "waiting around" for the characters to find them, but instead have their own wants and goals, even if they are simply looking for their next meal. Some monsters can talk, reason, and even beg for mercy. _People can be monsters, too_.
-
-Roll 1d20 for each column and combine the results.
-
-|         |               |              |
-| ------- | ------------- | ------------ |
-| **d20** | **Group**     | **Activity** |
-| **1**   | Avian         | Building     |
-| **2**   | Beast         | Devouring    |
-| **3**   | Behemoth      | Dying        |
-| **4**   | Construct     | Fighting     |
-| **5**   | Demon         | Growing      |
-| **6**   | Extraplanar   | Haunting     |
-| **7**   | Fey           | Hiding       |
-| **8**   | Giant         | Killing      |
-| **9**   | Goblinoid     | Mating       |
-| **10**  | Humanoid      | Mourning     |
-| **11**  | Hybrid        | Patrolling   |
-| **12**  | Incorporeal   | Praying      |
-| **13**  | Insectoid     | Protecting   |
-| **14**  | Lizard        | Recuperating |
-| **15**  | Magical       | Scheming     |
-| **16**  | Mythical      | Sleeping     |
-| **17**  | Plant         | Stalking     |
-| **18**  | Shape Shifter | Torturing    |
-| **19**  | Undead        | Training     |
-| **20**  | Unusual       | Trapped      |
-
-#### Lore
-
-Lore rooms should build on the theme of the dungeon, provide a valuable lesson, or connect the characters with an NPC or Faction. They might create a dilemma that unites the party or puts them at odds with their mission. At a minimum, these rooms act as a curiosity, adding something memorable to the experience beyond danger and puzzle-solving. Of course, the characters should not know that these rooms do not contain danger or challenges. This helps increase tension in the dungeon, while offering a potential respite and opportunity for growing the narrative. 
-
-Roll 1d20 for each column and combine the results.
-
-|         |               |               |
-| ------- | ------------- | ------------- |
-| **d20** | **Room Type** | **Clue**      |
-| **1**   | Armory        | Decay         |
-| **2**   | Barracks      | Decor         |
-| **3**   | Bath          | Draft         |
-| **4**   | Cistern       | Echoes        |
-| **5**   | Court         | Footprints    |
-| **6**   | Crypt         | Leavings      |
-| **7**   | Den           | Light         |
-| **8**   | Dining Hall   | Markings      |
-| **9**   | Guard Post    | Moisture      |
-| **10**  | Infirmary     | Noise         |
-| **11**  | Kitchen       | Paraphernalia |
-| **12**  | Latrine       | Residue       |
-| **13**  | Library       | Scurrying     |
-| **14**  | Shrine        | Signs         |
-| **15**  | Smith         | Smell         |
-| **16**  | Stable        | Stains        |
-| **17**  | Storage       | Tapping       |
-| **18**  | Study         | Temperature   |
-| **19**  | Vault         | Vibrations    |
-| **20**  | Workshop      | Writing       |
-
-#### Special
-
-Special rooms areas are uncommon areas that feature a hidden or interactive element. This element can be a challenge, an obstacle, a puzzle, or all of the above. These rooms should offer difficult choices with long-term impacts. They might make dungeon exploration easier, but with a serious cost.
-
-Roll 1d20 for each column and combine the results.
-
-|         |             |             |
-| ------- | ----------- | ----------- |
-| **d20** | **Special** | **Feature** |
-| **1**   | Books       | Ages        |
-| **2**   | Bridge      | Alarms      |
-| **3**   | Contraption | Animates    |
-| **4**   | Creature    | Attracts    |
-| **5**   | Door        | Charges     |
-| **6**   | Flames      | Closes      |
-| **7**   | Furniture   | Falls       |
-| **8**   | Hole        | Glows       |
-| **9**   | Liquid      | Grows       |
-| **10**  | Mirror      | Illusion    |
-| **11**  | Mural       | Levitates   |
-| **12**  | Pool        | Locks       |
-| **13**  | Shadows     | Opens       |
-| **14**  | Smoke       | Reflects    |
-| **15**  | Statue      | Repels      |
-| **16**  | Surface     | Reveals     |
-| **17**  | Treasure    | Shifts      |
-| **18**  | Voices      | Silences    |
-| **19**  | Wheel       | Teleport    |
-| **20**  | Writing     | Transforms  |
-
-#### Trap
-
-A trap is a dangerous and hidden object, typically triggered through interaction with a character. While traps are by their very nature not obvious, a good trap should contain hints as to their presence or the room's true purpose.
-
-Roll 1d20 for each column and combine the results.
-
-|         |            |               |
-| ------- | ---------- | ------------- |
-| **d20** | **Trap**   | **Trigger**   |
-| **1**   | Ages       | Activating    |
-| **2**   | Burns      | Breaking      |
-| **3**   | Captures   | Crossing      |
-| **4**   | Carries    | Disturbing    |
-| **5**   | Confuses   | Entering      |
-| **6**   | Crushes    | Extinguishing |
-| **7**   | Curses     | Focusing      |
-| **8**   | Cuts       | Interacting   |
-| **9**   | Deafens    | Lighting      |
-| **10**  | Drops      | Moving        |
-| **11**  | Drowns     | Opening       |
-| **12**  | Freezes    | Pulling       |
-| **13**  | Glues      | Pushing       |
-| **14**  | Hypnotizes | Reading       |
-| **15**  | Impales    | Speaking      |
-| **16**  | Infects    | Stepping      |
-| **17**  | Lifts      | Taking        |
-| **18**  | Poisons    | Talking       |
-| **19**  | Shocks     | Touching      |
-| **20**  | Shoots     | Tripping      |
-
-## Example Dungeon
+|---------|-----------------|---------------|
+| **d20** | **Тип комнаты** | **Подсказка** |
+| **1**   | Оружейная       | Упадок        |
+| **2**   | Казармы         | Декор         |
+| **3**   | Ванная          | Сквозняк      |
+| **4**   | Цистерна        | Эхо           |
+| **5**   | Двор            | Следы         |
+| **6**   | Склеп           | Остатки       |
+| **7**   | Логово          | Свет          |
+| **8**   | Столовая        | Метки         |
+| **9**   | Пост охраны     | Влажность     |
+| **10**  | Лазарет         | Шум           |
+| **11**  | Кухня           | Вещи          |
+| **12**  | Уборная         | Остатки       |
+| **13**  | Библиотека      | Суетливость   |
+| **14**  | Святилище       | Знаки         |
+| **15**  | Кузница         | Запах         |
+| **16**  | Конюшня         | Пятна         |
+| **17**  | Склад           | Постукивание  |
+| **18**  | Кабинет         | Температура   |
+| **19**  | Хранилище       | Вибрации      |
+| **20**  | Мастерская      | Надписи       |
+
+#### Особая
+
+Особые комнаты — это необычные зоны, содержащие скрытый или интерактивный элемент. Этот элемент может быть испытанием, препятствием, головоломкой или всем сразу. Эти комнаты должны предлагать сложные выборы с долгосрочными последствиями. Они могут облегчить исследование подземелья, но за серьёзную цену.
+
+Бросьте 1d20 для каждого столбца и объедините результаты.
+
+|         |             |                 |
+|---------|-------------|-----------------|
+| **d20** | **Особая**  | **Особенность** |
+| **1**   | Книги       | Стареет         |
+| **2**   | Мост        | Тревога         |
+| **3**   | Механизм    | Оживает         |
+| **4**   | Существо    | Притягивает     |
+| **5**   | Дверь       | Заряжается      |
+| **6**   | Пламя       | Закрывается     |
+| **7**   | Мебель      | Падает          |
+| **8**   | Дыра        | Светится        |
+| **9**   | Жидкость    | Растёт          |
+| **10**  | Зеркало     | Иллюзия         |
+| **11**  | Фреска      | Левитирует      |
+| **12**  | Бассейн     | Запирается      |
+| **13**  | Тени        | Открывается     |
+| **14**  | Дым         | Отражает        |
+| **15**  | Статуя      | Отталкивает     |
+| **16**  | Поверхность | Раскрывает      |
+| **17**  | Сокровище   | Смещается       |
+| **18**  | Голоса      | Заглушает       |
+| **19**  | Колесо      | Телепортирует   |
+| **20**  | Надпись     | Преображает     |
 
-For this example, let's assume we are looking at a POI generated using the methods described in the Setting Seeds chapter. Our relevant results were:
+#### Ловушка
 
-- **Terrain**: _Forest_
-- **Type**: _Temple_
-- **Feature**: _Isolated_
+Ловушка — это опасный и скрытый объект, обычно активируемый при взаимодействии с персонажем. Хотя ловушки по своей природе не очевидны, хорошая ловушка должна содержать намёки на своё присутствие или истинное назначение комнаты.
 
-### What kind of dungeon is this, and what makes it unusual?
+Бросьте 1d20 для каждого столбца и объедините результаты.
 
-_A remote forest temple, cut off from the world by a vast ocean of trees and shrubbery._
+|         |               |                |
+|---------|---------------|----------------|
+| **d20** | **Ловушка**   | **Триггер**    |
+| **1**   | Старит        | Активация      |
+| **2**   | Сжигает       | Разрушение     |
+| **3**   | Захватывает   | Пересечение    |
+| **4**   | Уносит        | Нарушение      |
+| **5**   | Запутывает    | Вход           |
+| **6**   | Давит         | Тушение        |
+| **7**   | Проклинает    | Фокусировка    |
+| **8**   | Режет         | Взаимодействие |
+| **9**   | Оглохляет     | Зажигание      |
+| **10**  | Сбрасывает    | Движение       |
+| **11**  | Топит         | Открытие       |
+| **12**  | Замораживает  | Тяга           |
+| **13**  | Приклеивает   | Нажатие        |
+| **14**  | Гипнотизирует | Чтение         |
+| **15**  | Пронзает      | Разговор       |
+| **16**  | Заражает      | Шаг            |
+| **17**  | Поднимает     | Взятие         |
+| **18**  | Отравляет     | Разговор       |
+| **19**  | Шокирует      | Прикосновение  |
+| **20**  | Стреляет      | Спотыкание     |
 
-We then roll on the **Purpose**, **Construction**, and **Ruination** tables and get the following results:
+## Пример подземелья
 
-- **Purpose**: The _protection of rare artifacts_. Built by a _fanatical cult_. 
-- **Construction**: The entrance is _between a circle of menhirs_, and its foundation is built of the very same _petrified wood_ that surrounds it.
-- **Ruination**: _Divided_ (literally) by _competing rituals_.
+Для этого примера предположим, что мы рассматриваем POI, созданный с использованием методов, описанных в главе "Семена сеттинга". Наши соответствующие результаты были:
 
-### Why was this dungeon built and what caused its downfall?
+- **Местность**: _Лес_
+- **Тип**: _Храм_
+- **Особенность**: _Изолированный_
 
-_It was designed by an extremist cult of forest druids to house a reality-altering Relic. Its entrance is beneath a false stone in a circle of menhirs deep in the forest. The walls and ceiling of the dungeon are built from petrified wood, as the ancient artifact affects living plants, warping them to its will. A division within the cult faced off over control of the Relic but fell victim to their own hubris and nearly destroyed one another. When two opposing rituals collided, the temple was split in two, divided along Factional lines. The Relic was lost in the aftermath._
+### Какого рода это подземелье, и что делает его необычным?
 
-Continuing on to the current inhabitants of our dungeon, we get the following results (rolling for _two_ factions):
+_Удалённый лесной храм, отрезанный от мира огромным океаном деревьев и кустарников._
 
-- **Denizens**: The creatures living here are _practical,_ yet _unimaginative_.
-- **Faction A**: Goal: _Destruction_. Obstacle: _Opposition_.
-- **Faction B**: Goal: _Redemption_. Obstacle: _Tradition_.
+Затем мы бросаем кубики по таблицам **Назначение**, **Конструкция** и **Разрушение** и получаем следующие результаты:
 
-### What do we know about the creatures and Factions that occupy the dungeon?
+- **Назначение**: _Защита редких артефактов_. Построено _фанатичным культом_.
+- **Конструкция**: Вход находится _между кругом менгиров_, а его основание построено из того же _окаменелого дерева_, что окружает его.
+- **Разрушение**: _Разделено_ (буквально) из-за _конкурирующих ритуалов_.
 
-_The current denizens of this dungeon are the descendants of the original factions, are typically pragmatic about their ceaseless war, and cannot imagine a way out._
+### Зачем было построено это подземелье, и что привело к его упадку?
 
-### What is each Faction trying to achieve, and what stands in their way?
+_Оно было спроектировано экстремистским культом лесных друидов для хранения реликвии, изменяющей реальность. Вход находится под ложным камнем в кругу менгиров глубоко в лесу. Стены и потолок подземелья построены из окаменелого дерева, так как древний артефакт воздействует на живые растения, подчиняя их своей воле. Раскол внутри культа привёл к противостоянию за контроль над реликвией, но они пали жертвами собственной гордыни и почти уничтожили друг друга. Когда два противоборствующих ритуала столкнулись, храм раскололся пополам, разделённый по фракционным линиям. Реликвия была потеряна в последствиях._
 
-**The Crimson Path** would like to destroy their former brethren, the **Azure Legion**, but are cowed by their opponent's prowess in battle. The Azure Legion feel great shame over the actions of their forebears and believe that their redemption can only be achieved by way of finding and destroying the temple's hidden artifact. Unfortunately, an ancient custom decrees that no one wearing the Azure cloth may seek the lost Relic.
+Продолжая с текущими обитателями нашего подземелья, мы получаем следующие результаты (бросая кубики для _двух_ фракций):
 
-### Dungeon Theme
+- **Обитатели**: Существа, живущие здесь, _практичны_, но _необразованны_.
+- **Фракция А**: Цель: _Разрушение_. Препятствие: _Оппозиция_.
+- **Фракция Б**: Цель: _Искупление_. Препятствие: _Традиция_.
 
-With some idea on the history, purpose, and denizens of the dungeon, we finally have our theme. Let's put it all together:
+### Что мы знаем о существах и фракциях, которые населяют подземелье?
 
-_Nestled within a dense, shrouded forest lies a temple made entirely of petrified wood. Built by a fanatical cult called the Children of Eolith, the temple was designed to protect the Woodturn, an ancient Relic that could turn any plant to stone. The cult eventually split into two opposing factions, and when their dueling rituals collided, the temple was shattered, with each Faction taking one half. Today the descendants of these factions still vie for control, destruction, and redemption but are hindered by power imbalances and ancient tradition._
+_Нынешние обитатели этого подземелья — потомки изначальных фракций, обычно прагматичны в своей бесконечной войне и не могут представить себе выхода из неё._
 
-_The Crimson Path believe that if the original Relic were recovered, they might bend its power to destroy the Azure Legion forever. However, every attempt to plumb the temple's depths has been countered by their former brethren. A recent attack has left many of their number dead, and the remaining members have since fled the temple to regroup._
+### Что каждая фракция пытается достичь, и что стоит на их пути?
 
-_The Azure Legion feel a great sense of shame over their ancestor's actions and believe that if the original Relic were destroyed, the temple would be healed again and their shame expunged. Unfortunately, a long-standing tradition prohibits any members from seeking the Relic, so as to avoid the mistakes of the past._
+**Алый Путь** хочет уничтожить своих бывших собратьев, **Лазурный Легион**, но их сдерживает мастерство противников в бою. Лазурный Легион испытывает сильный стыд за действия своих предков и считает, что искупление возможно только через нахождение и уничтожение спрятанного артефакта храма. К сожалению, древний обычай запрещает любому, носящему лазурную ткань, искать потерянную реликвию.
 
-_In the center of the temple (between **3** and **4**), a massive crack (the Fracture) splits the dungeon in two, acting as a sort of demilitarized zone. Both factions realize that only death lies across its threshold._
+### Тема подземелья
 
-_Hidden deep within the dungeon is a Relic called the **Woodturn**. It is capable of petrifying trees, wood, or other plant life through mere contact. If not properly contained, it could turn an entire forest into a wasteland!_
+Имея некоторое представление об истории, назначении и обитателях подземелья, мы наконец-то определили его тему. Соберём всё вместе:
 
-#### Hooks
+_В глубине густого, окутанного туманом леса находится храм, полностью построенный из окаменелого дерева. Созданный фанатичным культом, именуемым Дети Эолита, храм был спроектирован для защиты Древооборотня, древней реликвии, способной превращать любое растение в камень. Культ со временем раскололся на две противоборствующие фракции, и когда их ритуалы столкнулись, храм был расколот пополам, каждая фракция заняла свою половину. Сегодня потомки этих фракций всё ещё борются за контроль, разрушение и искупление, но им мешают дисбаланс сил и древние традиции._
 
-- The Crimson Path has made a public offer of 300gp apiece for the safe retrieval of an "ancient relic" deep within the temple. The characters will be on their own in dealing with any "opposition." 
-- The party is contacted by an agent of the Azure Legion, acting in secret. The party is to find and destroy the **Woodturn**, an item of great power lost somewhere in the temple. The mission is to remain a secret, and members of any Faction will likely stand against them. The characters are to be paid 1000gp (total).
+_Алый Путь считает, что если оригинальная реликвия будет найдена, они смогут использовать её силу, чтобы навсегда уничтожить Лазурный Легион. Однако каждая попытка проникнуть в глубины храма была пресечена их бывшими собратьями. Недавнее нападение привело к гибели многих членов, и оставшиеся бежали из храма, чтобы перегруппироваться._
 
-### Map
+_Лазурный Легион испытывает сильный стыд за действия своих предков и считает, что если оригинальная реликвия будет уничтожена, храм будет исцелён, а их стыд смыт. К сожалению, давняя традиция запрещает любому из членов искать реликвию, чтобы избежать ошибок прошлого._
 
-[![Click Me!](/img/2e/dungeon-seed-example.webp "Click to embiggen"){:height="60%" width="60%"}](/img/2e/dungeon-seed-example.webp)
+_В центре храма (между **3** и **4**) огромная трещина (Разлом) разделяет подземелье пополам, действуя как своего рода демилитаризованная зона. Обе фракции понимают, что за её порогом ждёт только смерть._
 
-### The Fractured Temple
+_Глубоко в подземелье спрятана реликвия под названием **Древооборотень**. Она способна окаменять деревья, древесину или другую растительную жизнь при простом контакте. Если её не сдерживать должным образом, она может превратить целый лес в пустошь!_
 
-#### Features Throughout
+#### Крючки
 
-- **Light**: Wall sconces are built into the walls in every room. None are lit.
-- **Smell**: Damp, dirt, and hints of sulfur.
-- **Noise**: Distant shouting, along with an occasional rumbling and creaking throughout.
-- **Build**: The walls and floor are made of a white, petrified wood.
+- Алый Путь публично предложил 300 золотых за каждого за безопасное извлечение "древней реликвии" из глубин храма. Персонажам придётся самостоятельно разбираться с любой "оппозицией".
+- С партией связывается тайный агент Лазурного Легиона. Партия должна найти и уничтожить **Древооборотня**, предмет великой силы, потерянный где-то в храме. Миссия должна оставаться секретной, и члены любой фракции, скорее всего, будут противостоять им. Персонажам заплатят 1000 золотых (всего).
 
-### Entrance: Circle of Menhirs
+### Карта
 
-A small circle of 10' tall **stones** are set in a circle atop a **grassy** hill. White **trees** surround the glade on all sides.
+[![Нажмите сюда!](/img/2e/dungeon-seed-example.webp "Нажмите для увеличения"){:height="60%" width="60%"}](/img/2e/dungeon-seed-example.webp)
 
-- **Stones**: Moss-covered, with thin, ruined writing in an ancient script.
-  - An expert in such matters can still determine that the stones are many centuries old.
-- **Grass**: A patch in the center of the circle is browner than the rest.
-  - A trap door is concealed underneath. Petrified wooden steps lead down to **1**.
-- **Trees**: Petrified. As white as snow.
+### Расколотый Храм
 
-### 1 - Dining Hall
+#### Особенности повсюду
 
-**Lore**: _Dining Hall_. _Smell_.
+- **Свет**: Настенные светильники встроены в стены каждой комнаты. Ни один не горит.
+- **Запах**: Влажность, земля и намёки на серу.
+- **Шум**: Отдалённые крики, а также редкие гул и скрип по всему храму.
+- **Строение**: Стены и пол сделаны из белого окаменелого дерева.
 
-Long, rustic **tables** are arranged in horizontal rows. The **smell** of root vegetables and cloves lingers in the air.
+### Вход: Круг Менгиров
 
-- **Tables**: Large enough for 80 people, used by the cult before the split. 
-- **Smell**: Strongest near the North passage (towards **4**).
+Небольшой круг из 10-футовых **камней** установлен на **травянистом** холме. Белые **деревья** окружают поляну со всех сторон.
 
-### 2 - Sitting Room
+- **Камни**: Покрыты мхом, с тонкими, разрушенными надписями на древнем языке.
+  - Эксперт в таких делах может определить, что камням много веков.
+- **Трава**: Участок в центре круга более коричневый, чем остальная часть.
+  - Под ним скрыт люк. Окаменелые деревянные ступени ведут вниз к **1**.
+- **Деревья**: Окаменелые. Белые, как снег.
 
-**Special**: _Furniture_. _Falls_.
+### 1 - Столовая
 
-Plush, **dust-covered** chairs and couches are arranged in a semi-circle around a black, wooden **chair**. The air in the room tastes stale.
+**Знания**: _Столовая_. _Запах_.
 
-- **Dust**: Most of the furniture appears long-abandoned, but the black chair is dust-free.
-- **Chair**: Clean and shiny, as if new. Ankle straps are tied to the underside of the chair, which is bolted to the floor.
-  - A thin, nearly-invisible square line is cut around the chair.
-  - Sitting in the chair and attaching the straps causes the floor beneath the chair to lower, descending to **3**.
+Длинные, деревенские **столы** расположены горизонтальными рядами. В воздухе витает **запах** корнеплодов и гвоздики.
 
-### 3 - Basilisk Lair
+- **Столы**: Достаточно большие для 80 человек, использовались культом до раскола.
+- **Запах**: Наиболее сильный у северного прохода (к **4**).
 
-**Monster**: _Lizard_. _Recuperating_.
+### 2 - Гостиная
 
-A Basilisk sleeps on a nest built atop a slab of **wall** on the East side of the room. In the center of the room, a tall glass **cage** runs from the floor to the **ceiling**. A long, broken **chain** is attached to the South wall.
+**Особая**: _Мебель_. _Падает_.
 
-- **Basilisk**: Recuperating after having just birthed a new clutch of three eggs.
-  - She warms her eggs by sitting atop them and will not leave them for very long. 
-  - The eggs are worth 1000gp each. They are _bulky_ and extremely fragile.
-- **Wall**: The passage East is still accessible, despite having collapsed. The Basilisk is too large to traverse the rubble.
-- **Cage**: Acts as an observation chute from **2**, where new acolytes were lowered into the chamber to observe the Basilisk.
-- **Chain**: Once used to trap the Basilisk here.
+Плюшевые, покрытые **пылью** стулья и диваны расположены полукругом вокруг чёрного деревянного **стула**. Воздух в комнате кажется спёртым.
 
-### Basilisk
+- **Пыль**: Большая часть мебели выглядит давно заброшенной, но чёрный стул свободен от пыли.
+- **Стул**: Чистый и блестящий, словно новый. К лодыжкам привязаны ремни под стулом, который прикручен к полу.
+  - Вокруг стула вырезана тонкая, почти невидимая квадратная линия.
+  - Сидение на стуле и закрепление ремней заставляет пол под стулом опускаться, спускаясь к **3**.
 
-10 HP, 1 Armor, 12 STR, 13 DEX, 13 WIL, bite (d10)
+### 3 - Логово Василиска
 
-- Long, serpentine lizards that nest deep below the earth or in brambles just underfoot. 
-- Fighting a **Basilisk** without meeting its gaze is difficult (attacks facing it are _impaired_).
-- **Gaze**: A target facing the Basilisk is slowly petrified, from the bottom up, completely frozen after three rounds. An antidote can be brewed from the Basilisk's gizzards. The creature's reflection is harmless.
+**Монстр**: _Ящер_. _Восстановление_.
 
-### 4 - Kitchen
+Василиск спит на гнезде, построенном на куске **стены** на восточной стороне комнаты. В центре комнаты высокая стеклянная **клетка** тянется от пола до **потолка**. Длинная, сломанная **цепь** прикреплена к южной стене.
 
-**Trap**: _Poisons_. _Stepping_.
+- **Василиск**: Восстанавливается после недавнего рождения трёх яиц.
+  - Она греет свои яйца, сидя на них, и не отходит от них надолго.
+  - Яйца стоят по 1000 золотых каждое. Они _громоздкие_ и чрезвычайно хрупкие.
+- **Стена**: Восточный проход всё ещё доступен, несмотря на обрушение. Василиск слишком велик, чтобы пройти через завалы.
+- **Клетка**: Служит смотровым жёлобом из **2**, куда новых послушников спускали, чтобы наблюдать за василиском.
+- **Цепь**: Когда-то использовалась для удержания василиска здесь.
 
-The withered **corpse** of a man is stretched atop a large butcher block. A **sconce** on the West wall, over the West exit, burns with twin blue flames. Open **cupboards** stand at knee-height on the North wall.
+### Василиск
 
-- **Corpse**: Dressed in the Red Robes of the Crimson Path. Looks at least two weeks dead.
-  - There are no obvious wounds or markings, save for a green crust around the man's lip.
-  - He carries a white dagger made of petrified wood (d8).
-- **Sconce**: Passing beneath the flames releases a poison gas spray into the room, dealing d4 STR damage to anyone nearby (save to avoid losing consciousness).
-- **Cupboards**: Bare. The arrangement of the cupboards and the block seem to imply that this room was once a communal kitchen. 
-  - One of the cupboards has a false back that can be depressed, disabling the poison gas trap for one minute.
+10 HP, 1 Броня, 12 СИЛ, 13 ЛОВ, 13 ВОЛ, укус (d10)
 
-### 5 - Study
+- Длинные, змееподобные ящерицы, гнездящиеся глубоко под землёй или в зарослях у самой поверхности.
+- Сражаться с **василиском**, не встречаясь с ним взглядом, сложно (атаки лицом к нему _ослаблены_).
+- **Взгляд**: Цель, смотрящая на василиска, медленно окаменевает снизу вверх, полностью застывая через три раунда. Противоядие можно приготовить из внутренностей василиска. Отражение существа безвредно.
 
-**Lore**: _Study_. _Decor_.
+### 4 - Кухня
 
-Bookshelves wrap around every inch of wall, their dusty **shelves** stacked with heaps of **books**. An unlit **candelabra** hangs from the ceiling.
+**Ловушка**: _Отравляет_. _Шаг_.
 
-- **Shelves**: Despite the lack of furniture, the room looks like it may have been a well-used study at one time.
-- **Books**: Untouched for decades. Clearing the dust from the spines reveal all manner of subjects.
-  - Nearly every word in every book has been blacked out in stark black.
-- **Candelabra**: Unusual design, worth 500gp (four slots, brittle). 
-  - The candles (5 uses) are still accessible (assuming they can be reached). When lit, they produce around 20ft of darkness that is impenetrable by non-magical light. They were placed here as a final insult against the old study.
+Иссохший **труп** мужчины растянут на большом мясницком столе. **Светильник** на западной стене, над западным выходом, горит двумя голубыми языками пламени. Открытые **шкафы** стоят на уровне колен на северной стене.
 
-### 6 - The Fractured Hall
+- **Труп**: Одет в красные мантии Алого Пути. Выглядит мёртвым как минимум две недели.
+  - Нет очевидных ран или меток, кроме зелёной корки вокруг губ мужчины.
+  - Он носит белый кинжал из окаменелого дерева (d8).
+- **Светильник**: Прохождение под пламенем выпускает ядовитый газ в комнату, нанося d4 урона СИЛ всем, кто рядом (спасбросок, чтобы избежать потери сознания).
+- **Шкафы**: Пустые. Расположение шкафов и стола наводит на мысль, что эта комната когда-то была общей кухней.
+  - Один из шкафов имеет ложную заднюю стенку, которую можно нажать, отключая ядовитую газовую ловушку на одну минуту.
 
-**Special**: _Smoke_. _Illusion_.
+### 5 - Кабинет
 
-Swirling **smoke** fills the air in a ceaseless typhoon of ash and embers, obscuring the exits. Faint **movement** is visible through the smoke, as well as occasional shouting from the West side of the room. The **floor** is not level, with the East side raised a full foot higher than the West.
+**Знания**: _Кабинет_. _Декор_.
 
-- **Smoke**: Magical, it emits no sound or smell and cannot be dissolved by normal means. The exits in this room are obscured.
-  - The doorway near the SW corridor contains the broken statue of a robed figure (see Basilisk, **3**).
-- **Movement**: Robed soldiers engaged in melee combat with unseen opponents.
-  - There are always at least 3 members of either Faction engaged in skirmishes here. They will generally attack any shapes that try to cross the room but are easily confused by the smoke.
-  - Due to the smoke, all attacks within the room are _impaired_.
-- **Floor**: Split when the temple fractured. Along with the smoke, navigation in this room is extremely difficult.
+Книжные полки обвивают каждый дюйм стены, их пыльные **полки** завалены грудами **книг**. Незажжённый **канделябр** висит на потолке.
 
-#### Druid Cultist 
+- **Полки**: Несмотря на отсутствие мебели, комната выглядит так, будто когда-то была активно используемым кабинетом.
+- **Книги**: Не тронуты десятилетиями. Очистка пыли с корешков открывает самые разные темы.
+  - Почти каждое слово в каждой книге зачёркнуто чёрным цветом.
+- **Канделябр**: Необычный дизайн, стоит 500 золотых (четыре слота, хрупкий).
+  - Свечи (5 использований) всё ещё доступны (если до них можно добраться). При зажигании они создают около 20 футов тьмы, непроницаемой для немагического света. Они были помещены сюда как последнее оскорбление старого кабинета.
 
-5 HP, 11 STR, 12 DEX, 8 WIL, petrified short sword (d8)
+### 6 - Расколотый Зал
 
-- Wears a red or blue robe to indicate their factional allegiance. Are otherwise indistinguishable.
+**Особая**: _Дым_. _Иллюзия_.
 
-### 7 - False Relic
+Вихрящийся **дым** заполняет воздух бесконечным тайфуном из пепла и углей, скрывая выходы. Сквозь дым видны слабые **движения**, а также редкие крики с западной стороны комнаты. **Пол** неровный, восточная сторона поднята на целый фут выше западной.
 
-**Trap**: _Crushes_. _Interacting_.
+- **Дым**: Магический, он не издаёт звука или запаха и не может быть рассеян обычными средствами. Выходы в этой комнате скрыты.
+  - Дверной проём у юго-западного коридора содержит разбитую статую фигуры в мантии (см. Василиск, **3**).
+- **Движение**: Фигуры в мантиях, сражающиеся в ближнем бою с невидимыми противниками.
+  - В комнате всегда сражаются как минимум 3 члена любой из фракций. Они обычно атакуют любые фигуры, пытающиеся пересечь комнату, но легко сбиваются с толку из-за дыма.
+  - Из-за дыма все атаки в комнате _ослаблены_.
+- **Пол**: Расколот, когда храм разделился. Вместе с дымом навигация в этой комнате чрезвычайно сложна.
 
-Four **pillars** are arranged in a **square** pattern around a white **rod** suspended in air. 
+#### Культист-Друид
 
-- **Pillars**: Built from floor to ceiling and made of petrified wood. 
-  - The space between the pillars is protected by a magical, impenetrable barrier. At least two pillars must be destroyed for the barrier to dissolve. 
-  - If two _adjacent_ pillars are destroyed, the room will collapse on its occupants (DEX save or take 12 STR damage).
-- **Rod**: A facsimile of the **Woodturn** found in **9**, but lacks any real power.
+5 HP, 11 СИЛ, 12 ЛОВ, 8 ВОЛ, короткий меч из окаменелого дерева (d8)
 
-### 8 - Nest
+- Носит красную или синюю мантию, чтобы обозначить принадлежность к фракции. В остальном неотличимы.
 
-**Monster**: _Insectoid_. _Hiding_.
+### 7 - Ложная Реликвия
 
-The floor is heavily broken, segmented by raised **tiles** of petrified flooring. Large **holes** are scattered throughout the low ceiling. There are no obvious exits.
+**Ловушка**: _Давит_. _Взаимодействие_.
 
-- **Tiles**: A maze of broken shards. The West exit is entirely obscured by the tiles.
-- **Holes**: Created by a _Burrowing Horror_. 
-  - If the party ignores the ceiling, it attacks the first PC that walks under a hole (ignore HP).
-  - A hole on the West side is actually a 30ft tunnel leading up to **9**. Small grooves along the tunnel make climbing easy, provided one can reach them.
+Четыре **столба** расположены в **квадратном** узоре вокруг белого **жезла**, подвешенного в воздухе.
 
-#### Burrowing Horror
+- **Столбы**: Построены от пола до потолка и сделаны из окаменелого дерева.
+  - Пространство между столбами защищено магическим, непроницаемым барьером. Для его разрушения нужно уничтожить как минимум два столба.
+  - Если два _соседних_ столба уничтожены, комната обрушится на своих обитателей (спасбросок ЛОВ или 12 урона СИЛ).
+- **Жезл**: Копия **Древооборотня**, найденного в **9**, но не обладает реальной силой.
 
-6 HP, 1 Armor, 16 STR, 11 DEX, 4 WIL, bite (d10), acid squirt (d8, _blast_)
+### 8 - Гнездо
 
-- Huge insectoids with multiple legs and shiny black eyes. Subsists from dirt, roots, and flesh.
-- Burrows just beneath the surfaces to ambush unsuspecting creatures.
-- **Critical Damage**: Target loses a body part. Roll 1d6. 1: Head, 2-4: Leg, 5-6: Arm. 
+**Монстр**: _Насекомое_. _Скрытие_.
 
-### 9 - Mirror Room
+Пол сильно разбит, разделён приподнятыми **плитками** окаменелого покрытия. Большие **дыры** разбросаны по низкому потолку. Очевидных выходов нет.
 
-**Special**: _Mirror_. _Opens_.
-  
-A **mirror** hangs on a **track** on the West wall. A large **hole** is dug into the ground on the East side.
+- **Плитки**: Лабиринт разбитых осколков. Западный выход полностью скрыт плитками.
+- **Дыры**: Созданы _Буровым Ужасом_.
+  - Если партия игнорирует потолок, он атакует первого персонажа, который пройдёт под дырой (игнорируйте HP).
+  - Дыра на западной стороне — это 30-футовый туннель, ведущий вверх к **9**. Маленькие борозды вдоль туннеля облегчают подъём, если до них можно добраться.
 
-**Track**: Runs in a full circle around the room, allowing the mirror to be moved along the track.
-- **Mirror**: If moved to the North wall, the reflection will reveal a small, invisible alcove on the South side.
-  - The alcove is hidden behind an otherwise illusory piece of wall. Hidden inside is the **Woodturn**. 
-  - If damaged, the mirror will explode (d6 STR damage to any nearby). The victim is _deprived_, and their cuts do not heal until they have left the temple.
-- **Hole**: Tunnel to **8** (30ft).
+#### Буровой Ужас
 
-#### Woodturn
+6 HP, 1 Броня, 16 СИЛ, 11 ЛОВ, 4 ВОЛ, укус (d10), кислотный плевок (d8, _взрыв_)
 
-- A white rod made of polished wood. Touching the rod to any living plant petrifies it. 3 Charges.
-- **Recharge**: Burn the rod in heavy flames for a day and a night. Pour the ashes into pure spring water. The rod will reform. 
+- Огромные насекомые с множеством ног и блестящими чёрными глазами. Питаются грязью, корнями и плотью.
+- Зарываются чуть ниже поверхности, чтобы устраивать засады на неосторожных существ.
+- **Критический урон**: Цель теряет часть тела. Бросьте 1d6. 1: Голова, 2-4: Нога, 5-6: Рука.
+
+### 9 - Зеркальная Комната
+
+**Особая**: _Зеркало_. _Открывается_.
+
+**Зеркало** висит на **рейке** на западной стене. Большая **дыра** вырыта в земле на восточной стороне.
+
+- **Рейка**: Проходит полным кругом по комнате, позволяя перемещать зеркало по рейке.
+- **Зеркало**: Если переместить его к северной стене, отражение покажет маленький, невидимый альков на южной стороне.
+  - Альков скрыт за иллюзорным куском стены. Внутри спрятан **Древооборотень**.
+  - Если зеркало повреждено, оно взорвётся (d6 урона СИЛ всем поблизости). Жертва становится _истощённой_, и её порезы не заживают, пока она не покинет храм.
+- **Дыра**: Туннель к **8** (30 футов).
+
+#### Древооборотень
+
+- Белый жезл из полированного дерева. Прикосновение жезла к любому живому растению окаменяет его. 3 заряда.
+- **Перезарядка**: Сожгите жезл в сильном пламени в течение дня и ночи. Высыпьте пепел в чистую родниковую воду. Жезл восстановится.

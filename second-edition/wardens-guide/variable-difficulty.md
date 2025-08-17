@@ -1,171 +1,165 @@
 ---
 layout: default
 title: Variable Difficulty
-parent: Warden's Guide 
+parent: Warden's Guide
 grand_parent: Second Edition
 ---
-# Variable Difficulty
+# Переменная Сложность
 
-## Introduction
+## Введение
 
-In Cairn, players are encouraged to overcome problems by asking questions, thinking critically, and working within the fiction of the game world to curry advantage. The following principles and examples should help Wardens create consistent and fair rulings that both challenge and reward players for their effort.
+В Cairn игроков поощряют преодолевать проблемы, задавая вопросы, критически мысля и работая в рамках вымышленного игрового мира, чтобы получить преимущество. Следующие принципы и примеры должны помочь Хранителям создавать последовательные и справедливые решения, которые одновременно бросают вызов и награждают игроков за их усилия.
 
-## Principles For Variable Difficulty 
+## Принципы Переменной Сложности
 
-- Reward thinking outside the box. This may be a simple mitigation of risk, a new piece of knowledge, character growth, and more.
-- Modify outcomes according to the effort that went into them. If the PCs worked really hard to make something succeed despite the danger involved, enhance the result to match their trouble.
-- Emphasize fictional consequences rather than mechanical buffs. Purely mechanical rewards are usually hollow and lack the potential of in-world benefits.
-- Many dangers can be mitigated or extinguished given time, effort, and skill. If there is no real risk, just skip the roll!
-- Create situations that emphasize non-mechanical solutions. A problem is more interesting when the key to solving it can be understood purely within the fiction.
+- Награждайте мышление за пределами рамок. Это может быть простое снижение риска, новое знание, рост персонажа и многое другое.
+- Изменяйте исходы в соответствии с усилиями, вложенными в них. Если ПК очень старались добиться успеха несмотря на опасность, улучшите результат, чтобы он соответствовал их трудам.
+- Подчеркивайте вымышленные последствия, а не механические бонусы. Чисто механические награды обычно пусты и истощенны потенциала преимуществ в мире.
+- Многие опасности можно смягчить или устранить, потратив время, усилия и навыки. Если нет реального риска, просто пропустите бросок!
+- Создавайте ситуации, подчеркивающие немеханические решения. Проблема интереснее, когда ключ к ее решению можно понять исключительно в рамках вымысла.
 
-## Examples
+## Примеры
 
-### Evening The Odds
+### Выравнивание Шансов
 
-> Freya is facing off against a Wood Troll after being separated from the rest of the party. Pinned between the creature and a cave wall, she has no choice but to engage in direct combat. She has already passed her initial DEX save and thus gets to attack before her opponent.
+> Фрея сталкивается с Лесным Троллем после того, как отделилась от остальной группы. Прижатая между существом и стеной пещеры, у нее нет выбора, кроме как вступить в прямой бой. Она уже прошла начальный спасбросок ЛОВ и поэтому атакует первой.
 
-**Freya**: _"I know I can't beat this guy fair and square, so I'd like to know if there is anything nearby that might even the odds a bit. I grew up on the streets, which means I know how to fight dirty. I'd like to try and blind him without getting clobbered in the process. What are my options?"_
+**Фрея**: _"Я знаю, что не смогу победить этого парня честно, так что мне хотелось бы узнать, есть ли что-то поблизости, что могло бы выровнять шансы. Я выросла на улицах, а значит, знаю, как драться грязно. Я хотела бы ослепить его, не получив по голове в процессе. Какие у меня варианты?"_
 
-**Warden**: _"I'll roll a Die of Fate to see how dusty things are around here. A 4! Alright, there is definitely some dust between you and your opponent, but you might need to get close to him in order to scoop some up. You'll need to make a DEX save."_ 
+**Хранитель**: _"Я брошу Кубик Судьбы, чтобы увидеть, насколько здесь пыльно. 4! Ладно, между вами и противником определенно есть пыль, но тебе может понадобиться подойти ближе, чтобы зачерпнуть ее. Тебе нужно будет сделать спасбросок ЛОВ."_
 
-> Freya rolls a 13: a success!
+> Фрея кидает 13: успех!
 
-**Warden**: _"You grab a fistful of dust off the ground in front of you and toss it straight into your opponent's face. He staggers backward and is unable to defend himself as he fights to clear the grit from his eyes!"_
+**Хранитель**: _"Ты зачерпываешь горсть пыли с земли перед собой и бросаешь ее прямо в лицо противнику. Он шатается назад и не может защитить себя, пока борется, чтобы очистить глаза от песка!"_
 
-> The Wood Troll loses a turn as he tries to remove the dust from his face. He cannot rely on HP in this state; damage will go directly to STR!
+> Лесной Тролль теряет ход, пытаясь удалить пыль с лица. Он не может полагаться на ОЗ в этом состоянии; урон пойдет прямо в СИЛ!
 
-**Freya**: _"I know I should run for it... but I can't help but take advantage of this situation. I'd like to introduce this fellow to the Twins."_
+**Фрея**: _"Я знаю, что должна бежать... но не могу не воспользоваться ситуацией. Я хотела бы представить этому парню Близнецов."_
 
-> Freya rolls d6+d6 for her daggers (a 3 and a 5), dealing 5 damage directly to the Wood Troll's STR Attribute. The Warden then makes a Critical Damage save for the Troll, rolling a 19: a fail!
+> Фрея кидает d6+d6 за свои кинжалы (3 и 5), нанося 5 урона прямо атрибуту СИЛ Лесного Тролля. Затем Хранитель делает спасбросок от Критического Урона для Тролля, кидая 19: провал!
 
-**Warden**: _"You stab him with both blades, green blood gushing from open wounds as the creature roars out in anger. Let's see if it survives the attack! Oooh, it fails its STR save and takes **Critical Damage**! It's down!"_
+**Хранитель**: _"Ты пронзаешь его обеими клинками, зеленая кровь хлещет из открытых ран, пока существо ревет от злости. Посмотрим, переживет ли оно атаку! Ох, оно проваливает спасбросок СИЛ и получает **Критический Урон**! Оно повержено!"_
 
-**Freya**: _"Alright, I'm taking this as a sign. Time to make my exit!"_
+**Фрея**: _"Хорошо, я принимаю это как знак. Время уходить!"_
 
-> Freya flees the scene (no DEX save required), leaving the Wood Troll to bleed out. If she had known that it can slowly regenerate its health, she might have stayed...
+> Фрея убегает со сцены (спасбросок ЛОВ не требуется), оставляя Лесного Тролля истекать кровью. Если бы она знала, что он может медленно регенерировать здоровье, она могла бы остаться...
 
-### Teamwork
+### Командная Работа
 
-> Wolfram, Lucius, and Freya are investigating rumors of an invisible creature that has been attacking locals in the Wood. They've tracked the creature to its island den just 40ft from the shoreline of a poison lake. The lake is separated from the surrounding forest by heavy mud flats.
+> Вольфрам, Луций и Фрея расследуют слухи о невидимом существе, нападающем на местных жителей в Лесу. Они выследили существо до его логова на острове всего в 40 футах от берега ядовитого озера. Озеро отделено от окружающего леса тяжелыми грязевыми отмелями.
 
-**Warden**: _"The creature's footprints end at the shore of a roiling lake that bubbles and swirls violently. Knowing the history of the region, you realize that if the lake water doesn't kill you, the toxic fumes coming from its surface definitely will!"_
+**Хранитель**: _"Следы существа заканчиваются у берега бурлящего озера, которое кипит и кружится яростно. Зная историю региона, вы понимаете, что если вода озера не убьет вас, то токсичные пары, исходящие от его поверхности, точно сделают это!"_
 
-**Wolfram**: _"We know that the blasted thing makes its home on that pile of rocks out there. Obviously we can't swim across, but I have an idea about how we might draw it out! Lucius, I'm sorry but of the three of us, you're the most... soft. In other words, the perfect bait! Let's make it seem as if your cart is stuck in the mud. I've had a blanket rolled up in my pack for a while now. Perhaps Freya and I can hide under it, then pounce on the creature at just the right moment?"_
+**Вольфрам**: _"Мы знаем, что эта проклятая тварь живет на той куче камней. Очевидно, мы не можем переплыть, но у меня есть идея, как выманить ее! Луций, извини, но из нас троих ты самый... мягкий. Другими словами, идеальная приманка! Давай сделаем так, чтобы казалось, будто твоя телега застряла в грязи. У меня в рюкзаке давно лежит свернутое одеяло. Может, Фрея и я спрячемся под ним, а затем набросимся на существо в нужный момент?"_
 
-**Lucius**: _"I knew I shouldn't have sported my fancy hat today! Fine, let's proceed."_
+**Луций**: _"Я знал, что не стоило надевать мою модную шляпу сегодня! Ладно, давайте приступим."_
 
-**Warden**: _"The party executes their plan as described, creating the perfect bait for their unsuspecting quarry. I'm going to roll a Die of Fate to determine whether the creature even takes notice... a 5! Alright, that means that the creature definitely wants to investigate the situation, but there's a wrinkle as well: it's starting to get dark."_
+**Хранитель**: _"Группа выполняет план, как описано, создавая идеальную приманку для ничего не подозревающей добычи. Я брошу Кубик Судьбы, чтобы определить, заметит ли существо ситуацию... 5! Ладно, это значит, что существо определенно хочет расследовать, но есть закавыка: начинает темнеть."_
 
-**Freya**: _"Presumably this means that Wolfram and I are able to spy on the island while we hide, right? And that Lucius is still looking the opposite way, pretending to fuss over a stuck wheel?"_
+**Фрея**: _"Предполагаю, это значит, что Вольфрам и я можем шпионить за островом, пока прячемся, верно? И что Луций все еще смотрит в противоположную сторону, притворяясь, что возится с застрявшим колесом?"_
 
-**Warden**: _"Correct. Both Wolfram and Freya can still see through the cart slats that something clambered out from beneath the pile of rocks on the island, scattering them as it moves towards the water. You can't actually tell what moved the rocks, though. It really is invisible! As you watch, something slips into the toxic waters, making a quiet splash. And its ripples are heading in your direction!"_
+**Хранитель**: _"Верно. Вы оба можете видеть сквозь щели в телеге, что что-то вылезло из-под кучи камней на острове, разбрасывая их по мере движения. Вы не можете сказать, что именно сдвинуло камни. Оно действительно невидимо! Пока вы смотрите, что-то скользит в токсичные воды, издавая тихий плеск. Волны направляются в вашу сторону!"_
 
-**Wolfram**: _"Well, I guess this is as good a time as ever to bring out my Voidglass Shard! It lets me see invisible creatures but packs a wallop! I won't be able to see out of one eye for an hour, during which time my fighting skills will be... less effective. Might I be able to get a shot with the crossbow while looking through the glass?"_
+**Вольфрам**: _"Что ж, думаю, это подходящий момент, чтобы достать мой Осколок Пустотного Стекла! Оно позволяет видеть невидимые существа, но бьет по глазу! Я не смогу видеть одним глазом в течение часа, во время которого мои боевые навыки будут... менее эффективными. Могу ли я выстрелить из арбалета, глядя через стекло?"_
 
-**Warden**: _"You need two hands for the crossbow."_
+**Хранитель**: _"Тебе нужны две руки для арбалета."_
 
-**Freya**: _"I can hold the Voidglass Shard up to his eye."_
+**Фрея**: _"Я могу подержать Осколок Пустотного Стекла у его глаза."_
 
-**Warden**: _"That will work, but you won't have an action of your own until after the creature has a chance to react."_
+**Хранитель**: _"Это сработает, но у тебя не будет своего действия, пока существо не получит шанс отреагировать."_
 
-**Lucius**: _"Um, what about me? I won't be able to see the creature at all, let alone defend myself! I'd like to prepare an action for the moment Wolfram gets a shot off. I still have the large sack from our last caper. I wonder if I could leap on the creature when it approaches, trapping it like a giant fish?"_
+**Луций**: _"Эм, а как насчет меня? Я не смогу увидеть существо вообще, не говоря уже о защите! Я хотел бы подготовить действие на момент, когда Вольфрам выстрелит. У меня все еще есть большой мешок с нашего последнего дела. Интересно, смогу ли я набросить его на существо, когда оно приблизится, поймав его, как гигантскую рыбу?"_
 
-**Warden**: _"That works! You each prepare yourselves for what is to come. Freya and Wolfram, you wait in silence as the ripples come ever closer. Finally, they stop! Freya places the Voidglass Shard on Wolfram's eye as he raises his crossbow. Wolfram, you see a slimy, fish-like creature climbing out of the water, yellowed scales crisscrossing its multi-limbed body. There is a brief, breathless pause and then a loud TWANG as he lets loose a crossbow bolt."_
+**Хранитель**: _"Это работает! Вы все готовитесь к тому, что грядет. Фрея и Вольфрам, вы ждете в тишине, пока волны приближаются все ближе. Наконец, они останавливаются! Фрея прикладывает Осколок Пустотного Стекла к глазу Вольфрама, пока он поднимает арбалет. Вольфрам, ты видишь слизистое, похожее на рыбу существо, вылезающее из воды, желтые чешуйки пересекают его многоногое тело. Краткая, затаенная пауза, а затем громкий ТВАНГ, когда он выпускает болт арбалета."_
 
-> Wolfram rolls a d8, resulting in a 6! As the creature was unaware of its attackers, the damage goes directly to STR. It makes a Critical Damage save, and the result is a 3: a success. 
+> Вольфрам кидает d8, результат — 6! Поскольку существо не знало о нападающих, урон идет прямо в СИЛ. Оно делает спасбросок от Критического Урона, результат — 3: успех.
 
-**Warden**: _"The creature is impaled by the bolt, green fluid spurting out of its body. Where it lands, the surface hisses as if in contact with acid. It turns towards the cart, but before it can react, Lucius throws his large sack over it. The creature thrashes about inside the sack, twisting in every which way."_
+**Хранитель**: _"Существо пронзено болтом, зеленая жидкость брызжет из его тела. Где она падает, поверхность шипит, как будто в контакте с кислотой. Оно поворачивается к телеге, но прежде чем отреагировать, Луций набрасывает на него свой большой мешок. Существо бьется внутри мешка, извиваясь во все стороны."_
 
-> The Warden makes a DEX save for the creature to see if it can quickly break free from the sack. Out of water, it has only 8 DEX. It rolls a 12: a fail. Unable to defend itself, the creature is quickly tied up and placed in the cart, along with a jar of the toxic water for the journey. Working together, the party quickly heads back towards town.
+> Хранитель делает спасбросок ЛОВ для существа, чтобы увидеть, сможет ли оно быстро вырваться из мешка. Вне воды у него только 8 ЛОВ. Оно кидает 12: провал. Не в состоянии защитить себя, существо быстро связано и помещено в телегу вместе с банкой токсичной воды для путешествия. Работая вместе, группа быстро направляется обратно в город.
 
-### Character History
+### История Персонажа
 
-> The party are escorting an agent of the Alsace faction deep in enemy territory. Their destination is hidden in a small village protected by tall wooden walls. Their job is to sneak their client into the heavily guarded town and then into the ancient vault of Der Thunn. As they approach the village, the sun is just beginning to set, and Lucius has been sent ahead to investigate, posing as a troubadour from the South.
+> Группа сопровождает агента фракции Эльзас глубоко на вражеской территории. Их цель спрятана в маленькой деревне, защищенной высокими деревянными стенами. Их работа — тайно провести клиента в сильно охраняемый город, а затем в древнее хранилище Дер Тунн. Когда они приближаются к деревне, солнце только начинает садиться, и Луций послан вперед на разведку, выдавая себя за трубадура с Юга.
 
-**Warden**: _"You approach the walled village, following the dirt trail that leads directly to the town's front gate. Two guards stand on either side of the gate, which is closed. The guards are nearly identical save for a weak mustache sported by one."_
+**Хранитель**: _"Ты приближаешься к деревне с стенами, следуя по грунтовой тропе, ведущей прямо к главному входу. Два стражника стоят по обе стороны ворот, которые закрыты. Стражники почти идентичны, за исключением слабых усов у одного."_
 
-**Lucius**: _"Ho there, fine gentlemen! May one such as myself inquire as to whether entry to your village would be permissible on this fine evening? I've had a long journey but am flush with gold and would love to spread some of my good luck!"_
+**Луций**: _"Эй там, славные господа! Может ли такой, как я, поинтересоваться, разрешено ли входить в...(truncated 743 characters)...ить богатство с вами двумя сначала, если вы понимаете, о чем я. Может, я принесу вам по заслуженному пиву? Чтобы показать мою признательность, конечно."_
 
-**Warden**: _"The men exchange a look. The mustachioed guard replies, 'No entry after dark. That's the rule.'"_
+**Хранитель**: _"Двое мужчин снова обмениваются взглядами, но на этот раз другой отвечает, ухмыляясь. 'Что ж... пожалуй, на этот раз. Солнце еще не полностью село. И мы действительно очень жаждем.'"_
 
-> At this point, Lucius is putting on all his charm and is essentially trying to bribe the guards to gain entry. He is also the most at risk in this situation, as the two men are well-equipped to handle a lone traveler and have backup besides. If it were required, Lucius would make the WIL save and not the guards.
+> Хранитель принял решение на основе того, что известно об этих мужчинах: они простые деревенские стражники, они работали весь день и любят пиво. Возможно, с другим персонажем это не сработало бы, но Луций — Шарлатан, и его способность завоевывать доверие целей хорошо установлена. Стражники пропускают его.
 
-**Lucius**: _"Yes, I understand. But it isn't quite dark yet, is it? The Sun is only just setting. May I please enter? I'd happily start sharing my newfound wealth with you two first, if you catch my drift. Perhaps I could bring you each a well-earned beer? To show my appreciation, of course._"
+### Больший Риск За Большую Награду
 
-**Warden**: _"The two men exchange looks once more, but this time the other man replies, smirking. 'Well... perhaps this once. The Sun hasn't truly set just yet. And we are quite thirsty, after all.'"_
+> Группа послала Фрею под покровом темноты шпионить за вражеским лагерем. Ее цель — выяснить общее число врагов, а также какие опасности могут там поджидать.
 
-> The Warden made a ruling based on what was known about these men: they were simple village guards, they'd been working a long day, and they love beer. Perhaps with another character, this wouldn't have worked, but Lucius is a Mountebank, and his capacity for winning the confidence of his targets has been well established. The guards let him in. 
+**Хранитель**: _"На полпути к лагерю ты видишь мерцающий свет вдоль тропы. Кто-то идет к тебе! Что ты делаешь?"_
 
-### Greater Risk For Greater Reward 
+**Фрея**: _"Я скользю в листву сбоку от тропы, оставаясь как можно тише. Требуется ли спасбросок?"_
 
-> The party has sent Freya under the cover of darkness to spy on an enemy encampment. Her goal is to ascertain their enemy's total number as well as what sort of dangers might await there.
+**Хранитель**: _"Нет, потому что у тебя достаточно расстояния от этого человека, и у тебя нет зажженных источников света. Ты можешь спрятаться без риска быть обнаруженной."_
 
-**Warden**: _"Halfway to the camp, you see a light flickering along the trail. Someone is coming toward you! What do you do?"_
+**Фрея**: _"Если мне кажется, что этот человек может принадлежать к той же фракции, что и наш враг, я хотела бы устроить засаду и украсть его одежду. Я не хочу поднимать тревогу, так что мне нужно быть быстрой и яростной."_
 
-**Freya**: _"I slip into the foliage on the side of the trail, keeping as quiet as possible. Does that require a save?"_
+**Хранитель**: _"Хорошо. Ему нужно будет сделать спасбросок ЛОВ, чтобы отреагировать вовремя и отбить твою атаку. Это может не пройти так гладко, как ты надеешься!"_
 
-**Warden**: _"No, because you've got enough of a distance from this person and you don't have any light sources lit. You may hide without risk of being found."_
+**Фрея**: _"А если вместо этого я просто оглушу его, сбросив ветку дерева сверху? У меня где-то есть ручной топор."_
 
-**Freya**: _"If it seems to me like this person might belong to the same faction as our enemy, I would like to ambush them and steal their clothes. I don't want to raise the alarm, so I will need to be fast and furious."_
+**Хранитель**: _"Это может сработать. Тебе нужно будет пробежать назад немного, забраться на дерево, а затем спасбросок СИЛ, чтобы определить, сможешь ли ты срубить ветку в нужный момент, не уведомив цель. Если провалишь, ты упадешь вместе с веткой, потенциально получив урон и оказавшись в очень уязвимом положении."_
 
-**Warden**: _"OK. They will need to make a DEX save to react in time to fend off your attack, then. It might not go as cleanly as you hope!"_
+> Фрея бежит назад по тропе, забирается на дерево и начинает рубить одну из веток топором. Она кидает спасбросок СИЛ: 7, успех! Она ударяет по ветке в нужный момент, и она падает на одинокого путника под ней, оглушая его. Фрея крадет его одежду и факел, затем отправляется по тропе к лагерю.
 
-**Freya**: _"What if instead I just knock them unconscious by dropping a tree branch on top of them? I have a hand ax in here somewhere."_
+## Бой — Это Война
 
-**Warden**: _"That might work. You'll need to sprint back a bit, climb a tree, and then save STR to determine if you can cut the branch down at just the right moment, without notifying your target. If you fail, you will come down with the branch as well, potentially taking damage and putting yourself in a very vulnerable position."_
+> **Вольфрам**, **Луций** и **Фрея** бегут от _отряда_ двенадцати городских стражников [4 ОЗ, 1 Броня, 11 СИЛ, 14 ЛОВ, 12 ВОЛ, короткий меч (d6)], и они укрываются в сгоревшем старом аванпосте на краю леса, доступном только по одной лестнице. Солдаты каждый несут короткий меч и лук, кроме их лидера, высокого мужчины с ярко-синим эполетом на плече. Солдаты знают, что группа укрылась в аванпосте, и переговариваются между собой на безопасном расстоянии, к северу от места, где группа затаилась. _Отряд_ будет рассматриваться как единое существо, пока не получит Критический Урон.
 
-> Freya rushes back down the trail, climbs a tree, and begins hacking at one of the branches with her ax. She rolls a STR save: a 7, a success! She thwacks the branch at just the right moment, and it falls atop the lone traveler below her, knocking them unconscious. Freya steals their clothes and their torch, then sets off down the trail towards the camp. 
+**Хранитель**: _"Аванпост частично защищен остатками стен, и сквозь щели вы видите, как солдаты разделяются: шестеро направляются на юго-запад, рядом с кромкой деревьев, в то время как остальные (включая высокого мужчину) двигаются на юго-восток, где стены наиболее повреждены. Похоже, они планируют какой-то клещевой маневр. У вас меньше минуты на действие, прежде чем они достигнут открытой стороны защитной стены! Что вы делаете?"_
 
-## Combat Is War
+**Вольфрам**: _"Я был в армии, так что знаю, как это работает. Тот мужчина с модной кисточкой — их лидер. Если мы его устраним, остальные могут бежать. Я подожду, пока он подойдет как можно ближе, затем выстрелю в него из арбалета. Если это оставит меня открытым, то так тому и быть!"_
 
-> **Wolfram**, **Lucius**, and **Freya** are on the run from a _detachment_ of twelve city guards [4 HP, 1 Armor, 11 STR, 14 DEX, 12 WIL, short sword (d6)], and they are taking shelter in a burnt-out old outpost at the edge of a forest, accessible only by a single ladder. The soldiers each carry a short sword and bow, except for their leader, a tall man with a bright blue epaulet on his shoulder. The soldiers know that the party has taken refuge in the outpost, and are talking among themselves at a safe distance away, just North of where the party is hunkering down. The _detachment_ will be treated as a single entity until they take Critical Damage. 
+**Луций**: _"Ты всегда такой прямолинейный, Волфи! Я налью немного моего знаменитого Чудодейственного Масла на лестницу, ведущую сюда. Это должно быть и эффективно, и забавно!"_
 
-**Warden**: _"The outpost is partly shielded by what remains of its walls, and through the slats, you see the soldiers split off: six head towards the Southwest, adjacent to the treeline, while the rest (including the tall man) move Southeast, where the walls are the most damaged. It looks like they are planning some kind of pincer attack. You have less than a minute to act before they reach the open-side of the shield wall! What do you do?"_
+**Фрея**: _"А что именно помешает им просто стрелять в наше укрытие через гигантские дыры на южной стороне? В лучшем случае они просто подождут, пока мы не умрем с голоду. У меня есть другая идея: я высуну голову через люк и брошу Дымовые Бомбы на каждую сторону здания. Это даст нам преимущество, когда эти другие два плана неизбежно провалятся!"_
 
-**Wolfram**: _"I was in the military, so I know how this goes. That man with the fancy tassel is their leader. If we take him out, the rest might flee. I'm going to wait until he is as close as possible, then fire my crossbow at him. If that leaves me exposed, then so be it!"_
+**Луций**: _"Эм, я думаю, я использую масло сразу после того, как она бросит Дымовые Бомбы?"_
 
-**Lucius**: _"You're always so direct, Wolfie! I'm going to pour some of my famous Miracle Oil on the ladder leading up here. That should both prove effective and entertaining!"_
+**Хранитель**: _"Это должно быть нормально, да. Но будьте осведомлены, что бой официально начинается, как только Вольфрам встанет, чтобы выстрелить. И поскольку вы все наготове, нет нужды в спасброске ЛОВ: вы ходите первыми."_
 
-**Freya**: _"And what exactly will stop them from simply firing into our hiding spot from the giant holes on the South side? At the very best, they'll just wait until we run out of food. I have another idea: I'll poke my head through the trapdoor and toss  Smoke Bombs towards each side of the building. That'll give us an advantage for when these other two plans inevitably fail!_
+**Хранитель**: _"Солдаты продолжают траекторию, пока наконец лидер не поднимает меч в воздух и кричит: 'В атаку!' И солдаты бросаются к вам. Все происходит одновременно. Вольфрам встает и стреляет из арбалета в лидера. Поскольку лидер — часть отряда, Вольфрам может кидать только d4."_
 
-**Lucius**: _"Uh, I guess I’ll use my oil just after she tosses the Smoke Bombs, then?”_
+> Результат атаки Вольфрама — 3, и поскольку шлем лидера поглощает 1 очко урона, он теряет только 2 ОЗ.
 
-**Warden**: _"That should be fine, yes. But be aware that combat officially breaks out as soon as Wolfram stands to fire. And since you're all at the ready, there is no need to make a DEX save: you go first."_
+**Хранитель**: _"Стрела проносится мимо плеча лидера, разрывая его ярко-цветной эполет. Он морщится и бросается вперед к восточной стороне здания. Фрея в то же время выскакивает голову через люк и бросает Дымовые Бомбы на восточную и западную стороны здания — отметь 2 использования, пожалуйста. Луций, ты стоишь за ней, и в момент, когда она отходит, ты льешь немного Чудодейственного Масла на лестницу."_
 
-**Warden**: _"The soldiers continue their trajectory, until finally the leader draws his sword into the air and screams, 'Charge!' And the soldiers rush towards you. Everything happens at once. Wolfram stands and fires his crossbow at the leader. Since the leader is part of a detachment, Wolfram can only roll a d4."_
+**Хранитель**: _"Пока дым заполняет обе стороны здания, становится невозможно отличить друга от врага. Несколько мужчин пытаются взобраться по лестнице, но сразу соскальзывают, падая в кучу внизу. Ваши враги по сути потеряли свой ход, но дым начинает рассеиваться. Среди кашля и криков вы слышите голос: 'Сжечь это дотла!'"_
 
-> The result of Wofram's attack is a 3, and as the leader's helmet absorbs 1 point of damage, he loses only 2 HP.
+**Вольфрам**: _"Что ж, это дало нам немного времени, по крайней мере. Эй, Луций, насколько горючее твое масло?"_
 
-**Warden**: _"The arrow whizzes past the leader's shoulder, tearing his brightly-colored shoulder epaulet. He grimaces and rushes forward towards the East side of the building. Freya, at the same time, you pop your head through the trap door and toss Smoke Bombs on the East and West sides of the building - mark off 2 uses please. Lucius, you stand behind her, and the moment she moves away, you pour some Miracle Oil on the stepladder."_
+**Луций**: _"Очень. И кажется, у нас заканчиваются варианты."_
 
-**Warden**: _"As smoke fills either side of the building, it becomes impossible to tell friend from foe. A few of the men try to climb the ladder but immediately slide off, landing at the bottom in a heap. Your enemies have essentially lost their turn, but the smoke is starting to dissipate. Amidst coughing and shouts, you hear a voice cry, 'Burn it to the ground!'"_
+**Фрея**: _"Что ж, было весело, но я предпочту умереть в бою там внизу, чем сгореть заживо здесь с вами! Без обид."_
 
-**Wolfram**: _"Well that bought us some time, at least. Hey, Lucius, how flammable is that oil of yours?"_
+**Вольфрам**: _"Не обижаюсь. Посмотри, сможешь ли ты устранить их лидера, пока мы пытаемся открыть путь к отступлению."_
 
-**Lucius**: _"Very. And it seems we may be running out of options."_
+**Вольфрам**: _"Я собираюсь использовать Разборку на себе, затем крикнуть 'он оторвет мне руки!' Затем я спрыгну на землю и начну бегать кругами. Луций, когда мои руки будут сняты, я хочу, чтобы ты подобрал их и пошел за мной."_
 
-**Freya**: _"Well, it's been fun, but I'd rather die fighting down there than get burned alive up here with you lot! No offense."_
+**Луций**: _"Хорошо. Надеюсь, это сработает... А если нет, ну, по крайней мере, мы погибнем в бою! Или крича. Вероятно, последнее."_
 
-**Wolfram**: _"None taken. See if you can take out their leader while we try to open up an escape route."_
+**Хранитель**: _"Фрея, кто будет твоей целью и какое оружие?"_
 
-**Wolfram**: _"I'm going to cast Disassemble on myself, then scream 'he's going to tear my arms off!' I will then drop down to the ground and start running around in circles. Lucius, when my arms are removed, I want you to pick them up and come after me."_
+**Фрея**: _"Их лидер, и я буду использовать Близнецов."_
 
-**Lucius**: _"OK. I really hope this works... And if not, well at least we'll go down fighting! Or screaming. Probably the latter."_
+**Хранитель**: _"Хорошо. Фрея прыгает на дымную землю, направляясь прямиком к лидеру. Она достает свои двойные кинжалы, но поскольку она все еще атакует отряд, она должна кидать только d4 за каждый кинжал."_
 
-**Warden**: _"Freya, who will be your target and what weapon?"_
+> Фрея кидает два d4, 4 и 1. Она сохраняет высший, и шлем лидера снова поглощает 1 очко урона. Оставшиеся 3 урона достаточно, чтобы вызвать спасбросок от Критического Урона от имени отряда. Результат — 15 (провал), и с поражением лидера отряд и разбит, и обращен в бегство.
 
-**Freya**: _"Their leader, and I'll be using the Twins._"
+**Хранитель**: _"Фрея рубит лидера, но ее кинжал промахивается, когда он делает удачный шаг назад. Ему повезло меньше на второй атаке, однако, когда она пронзает его в грудь. Он оседает, и ближайшие к нему кричат от удивления; некоторые даже начинают отступать. Именно в этот момент вы слышите крик, а затем видите, как Вольфрам прыгает на землю из аванпоста и начинает бегать кругами, за ним следует Луций, держа обе руки друга. Остальные подхватывают лидера и бегут обратно к краю холма среди криков 'Колдовство!' и 'Нас не учили этому!'"_
 
-**Warden**: _"Alright. Freya leaps down to the smokey earth, making a beeline for the leader. She draws her twin daggers, but as she is still attacking a detachment, she must still roll only a d4 each dagger."_
+**Вольфрам**: _"Я знал, что это сработает!"_
 
-> Freya makes two d4 rolls, a 4 and a 1. She keeps the higher, and the leader's helmet again absorbs 1 point of damage. The remaining 3 damage is enough to trigger a Critical Damage save on the behalf of the detachment. The result is a 15 (a fail), and with the defeat of their leader, the detachment is both broken and routed.
+**Фрея**: _"Я довольно уверена, что это все я, но ладно."_
 
-**Warden**: _"Freya slashes at the leader, but her dagger misses as he takes a lucky step back. He is less fortunate on her second attack, however, as she stabs him in the chest. He slumps over, and those closest to him shout in surprise; some even begin backing away. It is at this moment that you hear a scream, and then see Wolfram leap onto the ground from the outpost and begin running in circles, followed by Lucius, holding both of his friend's arms. The others then pick up their leader and hightail it back to the edge of the hill amid screams of 'Sorcery!' and 'We weren't trained for this!'"_ 
+**Луций** _"Кому какое дело? Давайте просто убираться отсюда, пока есть возможность."_
 
-**Wolfram**: _"I knew that would work!"_
-
-**Freya**: _"I'm pretty sure this was all me, but whatever._"
-
-**Lucius** _"Who cares? Let's just get out of here while the getting's good._"
-
-**Warden** _"You have an opportunity to flee into the nearby Wood, or across the open fields if you think you can run fast enough. What do you do?"_
+**Хранитель** _"У вас есть возможность бежать в ближайший Лес или через открытые поля, если думаете, что сможете бежать достаточно быстро. Что вы делаете?"_

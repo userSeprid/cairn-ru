@@ -5,42 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Mountebank
+# Шарлатан
 
-> Wits are your sharpest weapon, a facade your strongest shield. But when you do lose, you lose badly. 
+> Ваш разум — ваше острейшее оружие, фасад — ваш сильнейший щит. Но когда вы проигрываете, вы проигрываете по-крупному.
 
-## Names
+## Имена
 
-Ambrose, Lucius, Beauregard, Cornelius, Aria, Toph, Indigo, Delphine, Solene, Noa
+Амброз, Люциус, Борегар, Корнелиус, Ария, Тоф, Индиго, Дельфина, Солен, Ноа
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Cart (+4 slots, _bulky_ when pulled)
-- Trick Playing Cards 
-- Fancy Hat (_petty_)
-- Cane Sword (d6)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Тележка (+4 слота, _громоздкая_ при тяге)
+- Трюковые игральные карты
+- Модная шляпа (_мелочь_)
+- Трость-меч (d6)
 
-## How was your fraud exposed? Roll 1d6:
+## Как ваш обман был раскрыт? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                                                                                                                                                                                                                                |
-| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | Your "patients" kept reporting miraculous recoveries, despite your lack of training. Start with **Bandages** (3 uses) and a knack for healing.                                                                                                                                                                                                                                                                 |
-| **2** | After seducing a wealthy patron, their family hired a criminal gang to retrieve you. You got away and need to lay low. Start with **Beauty Cream**, 2 uses. Apply to appear irresistibly beautiful for the next 12 hours.                                                                                                                                                                                      |
-| **3** | You were a peddler of fake prophesies, but when one turned out to be true, it drew unwanted attention. Roll on the **Omens** table, but keep the result to yourself. Start with a concealable **Knife** (d6, _petty_).                                                                                                                                                                                         |
-| **4** | Your latest stunt destroyed a priceless artifact and injured a dozen bystanders. Start with a **Captain's Uniform** (_petty_), a **Ceremonial Sword** (harmless, 60gp), and a **Bouquet of Flowers**.                                                                                                                                                                                                          |
-| **5** | You were cursed by a hedgewitch for fooling some innocent village folk. Magic acts unpredictably in your hands (_WIL save to avoid disaster_). If you are the target of magic, the same applies to its wielder.                                                                                                                                                                                                |
-| **6** | Your "seances" with the dead were in actuality a ruse involving a cleverly hidden spellbook of Auditory Illusion. Inevitably, a patron discovered your secret. Start with the **Spellbook** and a bundle of scarves. Auditory Illusion: You create illusory sounds that seem to come from a direction of your choice.Long-term possession can cause the reader to mistake the thoughts of others as their own. |
+|       |                                                                                                                                                                                                                                                                                                                                                                                      |
+|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | Ваши "пациенты" постоянно сообщали о чудесных выздоровлениях, несмотря на ваше отсутствие медицинского образования. Начните с **Бинтов** (3 использования) и таланта к исцелению.                                                                                                                                                                                                    |
+| **2** | После соблазнения богатого покровителя их семья наняла банду преступников, чтобы вернуть вас. Вы сбежали и должны залечь на дно. Начните с **Крема красоты**, 2 использования. Нанесение делает вас неотразимо красивым на следующие 12 часов.                                                                                                                                       |
+| **3** | Вы торговали фальшивыми пророчествами, но когда одно оказалось правдой, это привлекло нежелательное внимание. Бросьте на таблице **Знаков**, но держите результат при себе. Начните с потайного **Ножа** (d6, _мелочь_).                                                                                                                                                             |
+| **4** | Ваш последний трюк уничтожил бесценный артефакт и ранил дюжину зрителей. Начните с **Капитанского мундира** (_мелочь_), **Церемониального меча** (безвредный, 60зм) и **Букета цветов**.                                                                                                                                                                                             |
+| **5** | Вас прокляла деревенская ведьма за обман простых крестьян. Магия действует непредсказуемо в ваших руках (_проверка ВОЛ, чтобы избежать катастрофы_). Если вы цель магии, то же относится к ее носителю.                                                                                                                                                                              |
+| **6** | Ваши "сеансы" с мертвыми на деле были уловкой с использованием спрятанной книги заклинаний Звуковой Иллюзии. В итоге один из клиентов раскрыл ваш секрет. Начните с **Книги заклинаний** и связки шарфов. Звуковая Иллюзия: Вы создаете иллюзорные звуки, исходящие из выбранного вами направления. Долгое владение может привести к тому, что читатель примет мысли других за свои. |
 
-## What keepsake could always identify you? Roll 1d6:
+## Какая вещь всегда может вас выдать? Бросьте 1d6:
 
-|       |                       |                                                                                                                                                                                  |
-| ----- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **Royal Crest**       | Born into royalty, you chose a different life. The crest grants you access but also alerts your family of your whereabouts. _Petty_.                                            |
-| **2** | **Miracle Oil**       | A smelly, slippery concoction. 2 uses.                                                                                                                                           |
-| **3** | **Surgeon's Soap**    | A lye and ash block that makes skin temporarily transparent, revealing the anatomy within. 4 uses.                                                                               |
-| **4** | **Goat Powder**       | Derived from the placenta of a baby goat.  Temporarily cures any affliction, but symptoms return within hours.                                                                   |
-| **5** | **Cursed Sapphire**   | Worth **200gp**, it noticeably returns to your pocket shortly after you spend it. You can't seem to get rid of it.                                                             |
-| **6** | **Alchemical Tattoo** | A dog, cat, or bird that can leave your body on demand. It follows your commands to the best of its abilities and can pass its injuries (_as STR loss_) back onto you. _Petty_. |
+|       |                             |                                                                                                                                                                                         |
+|-------|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Королевский герб**        | Рожденный в королевской семье, вы выбрали другую жизнь. Герб дает доступ, но также сообщает вашей семье о вашем местонахождении. _Мелочь_.                                              |
+| **2** | **Чудо-масло**              | Вонючая, скользкая смесь. 2 использования.                                                                                                                                              |
+| **3** | **Хирургическое мыло**      | Брусок из щелочи и пепла, делающий кожу временно прозрачной, показывая анатомию внутри. 4 использования.                                                                                |
+| **4** | **Козий порошок**           | Получен из плаценты козленка. Временно лечит любое заболевание, но симптомы возвращаются через несколько часов.                                                                         |
+| **5** | **Проклятый сапфир**        | Стоимостью **200зм**, он заметно возвращается в ваш карман вскоре после траты. Вы не можете от него избавиться.                                                                         |
+| **6** | **Алхимическая татуировка** | Собака, кошка или птица, которая может покидать ваше тело по команде. Выполняет ваши приказы в меру своих возможностей и может передавать свои травмы (_как потерю СИЛ_) вам. _Мелочь_. |

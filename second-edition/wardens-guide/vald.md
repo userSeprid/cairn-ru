@@ -1,215 +1,212 @@
 ---
 title: Vald
 layout: default
-parent: Warden's Guide 
+parent: Warden's Guide
 grand_parent: Second Edition
 ---
 
-# Vald
+# Валд
 
-## Introduction
+## Введение
 
-The implied setting of Cairn is called _Vald_, encompassing all developed or settled lands, cities, towns, forests, etc. The specific ruler is irrelevant, as most adventures will take place in smaller towns and villages, the forest, and the margins of the realm. Most inhabitants (regardless of region) refer to the local centers of power as the _Cities_, occasionally as a pejorative.
+Подразумеваемый сеттинг Cairn называется _Валд_, охватывающий все освоенные или заселенные земли, города, поселки, леса и т.д. Конкретный правитель не имеет значения, поскольку большинство приключений происходят в небольших городках и деревнях, в лесу и на окраинах королевства. Большинство жителей (независимо от региона) называют местные центры власти _Городами_, иногда используя это слово в уничижительном смысле.
 
-Most towns and villages are built within a day's walk of one another, near sources of water and lumber. Larger villages try to be self-sufficient but may still rely on nearby farms and local hunters for food. Most settlements were originally organized around a specific industry such as lumber, brewing, fishing, or mining, and often a Fieldwarden or Beast Handler is posted to protect a community's most valuable assets.
+Большинство деревень и поселков построены в пределах одного дня пути друг от друга, рядом с источниками воды и древесины. Крупные деревни стремятся к самообеспечению, но все же могут зависеть от близлежащих ферм и местных охотников для продовольствия. Большинство поселений изначально организовывались вокруг определенной отрасли, такой как лесозаготовка, пивоварение, рыболовство или добыча полезных ископаемых, и часто в таких местах размещают Полевого Стража или Укротителя Зверей для защиты наиболее ценных активов сообщества.
 
-Larger towns will elect a Reeve responsible for the community's well-being and external relationships. In the event of a crime or violence, a constable is empowered to enforce the local laws. Taverns and inns are common in villages close to trade routes, while large settlements often boast at least one temple or shrine.   
+В крупных городах выбирают Рива, ответственного за благополучие сообщества и внешние связи. В случае преступления или насилия констебль уполномочен обеспечивать соблюдение местных законов. Таверны и постоялые дворы распространены в деревнях, расположенных недалеко от торговых путей, в то время как в крупных поселениях обычно есть хотя бы один храм или святилище.
 
-Established trails between larger towns are fairly common, while maintained roads are almost non-existent except to the distant cities. Itinerant merchants, Kettlewrights, and various peddlers pass through settlements on a semi-regular basis, sometimes hiring Outriders to protect and escort larger  caravans, or Rill Runners to help ferry passengers in the Riverlands.
+Между крупными городами существуют устоявшиеся тропы, тогда как ухоженные дороги практически отсутствуют, за исключением путей к далеким городам. Странствующие купцы, Котельщики и различные разносчики регулярно проходят через поселения, иногда нанимая Всадников для защиты и сопровождения крупных караванов или Речных Бегунов для перевозки пассажиров в Речных землях.
 
-Even the smallest village may play host to scholarly types from the cities: a Scrivener, Aurifex, or Greenwise with keen interest in nearby tombs, barrows, and Gates. Often a Bonekeeper or Fungal Forager will be hired for their expertise, while clever adventurers will ensure that a Barber-Surgeon is never far away, or a Cutpurse if there is unsavory business that needs tending to. Of course, Mountebanks and Jongleurs often accompany these sorts, riding their coattails in hopes that they too will benefit from the next major discovery.
+Даже в самой маленькой деревне могут гостить ученые из городов: Писарь, Золотых Дел Мастер или Зеленомудрый, проявляющие большой интерес к близлежащим гробницам, курганам и Вратам. Часто нанимают Хранителя Костей или Грибного Собирателя за их экспертизу, а умные искатели приключений следят за тем, чтобы Цирюльник-Хирург или Карманник были неподалеку, если требуется заняться чем-то неблаговидным. Конечно, Шарлатаны и Жонглеры часто сопровождают таких людей, надеясь извлечь выгоду из следующего крупного открытия.
 
-Those who enter the Wood hire a guide familiar with the territory, such as a Prowler or Fletchwind, while the truly determined traveler will seek the wisdom of a Half Witch or Foundling with some connection to its darker secrets. Closer to the border, the Marchguard work to keep the realm free of outside influence, while the Hexenbane seek to protect it from forces within.
+Те, кто отправляется в Лес, нанимают проводника, знакомого с местностью, например, Бродягу или Стрелка, а по-настоящему решительные путешественники ищут мудрости Полуведьмы или Найденыша, имеющих связь с более темными тайнами Леса. Ближе к границе Стражи Пограничья работают над тем, чтобы королевство оставалось свободным от внешнего влияния, в то время как Охотники на Ведьм стремятся защитить его от внутренних угроз.
 
-## Belief
+## Верования
 
-There are several major religions and spiritual beliefs popular among the smallfolk.
+Среди простого народа популярны несколько основных религий и духовных убеждений.
 
-### Tideborn
+### Рожденные Приливом
 
-A hierarchical religious sect that worships _Rivulus_, a petty god of rivers and lakes. Even the unaffiliated are familiar with the group’s initiation ceremony, a ritual drowning that occasionally kills participants. Survivors are dubbed _Tideborn_ and adopt a new, water-related moniker (Carp, Reed, Oxbow, and so on). Only clergy need participate in the ritual; however, in recent years, their following among rural folk has increased, especially in villages near bodies of water. Within the clergy, there is little hierarchy, save for the _Aqua Primaris_, whom all obey without question.
+Иерархическая религиозная секта, поклоняющаяся _Ривулусу_, мелкому богу рек и озер. Даже те, кто не связан с сектой, знакомы с их церемонией инициации — ритуальным утоплением, которое иногда приводит к гибели участников. Выжившие получают звание _Рожденных Приливом_ и принимают новое имя, связанное с водой (Карп, Тростник, Старица и т.д.). Участвовать в ритуале обязаны только священнослужители; однако в последние годы их популярность среди сельских жителей возросла, особенно в деревнях у водоемов. Внутри духовенства иерархия минимальна, за исключением _Аква Примарис_, которому все подчиняются беспрекословно.
 
-The Tideborn are hardly the only faith in the realm, but their steady growth and zealotry have earned them the respect of some other factions, particularly the _House of Burgesses_. The continued expansion of their membership has, in turn, earned them some enemies, particularly from other factions. Their enmity is such that today Tideborn clergy never attempt solitary travel through heavily wooded areas, lest they risk a beating or worse.
+Рожденные Приливом — не единственная вера в королевстве, но их стабильный рост и фанатизм заслужили уважение некоторых других фракций, особенно _Дома Буржуа_. Расширение их членства, в свою очередь, создало им врагов, особенно среди других фракций. Их вражда такова, что сегодня духовенство Рожденных Приливом никогда не путешествует в одиночку через густые леса, опасаясь избиения или чего похуже.
 
-### The White Raven
+### Белый Ворон
 
-Popular among those who live close to the Wood, the followers of the _White Raven_ (or "the Flock," as they prefer) believe strongly in the power of the Wood and in keeping its forests and creatures healthy. They are in awe of the Woodwose and obey the will of the Wood without question. They can be identified by tattoos of a white bird on their wrists, necks, or backs. Every settlement keeps a Flock unique to their community, and their devotees distrust organized religion as a whole.
+Популярная среди тех, кто живет рядом с Лесом, последователи _Белого Ворона_ (или «Стаи», как они предпочитают себя называть) твердо верят в силу Леса и в сохранение здоровья его лесов и существ. Они благоговеют перед Лесным Человеком и беспрекословно подчиняются воле Леса. Их можно узнать по татуировкам белой птицы на запястьях, шее или спине. В каждом поселении есть своя уникальная Стая, и ее приверженцы в целом не доверяют организованным религиям.
 
-### The Five-Pointed Star
+### Пятиконечная Звезда
 
-An older religion that owes its origin to the first peoples of the realm, who built stone structures to map the stars and constellations. Its worshipers adhere strictly to a set of religious principles that deny the legitimacy of all other beliefs, and local history is marked by its wars and forced conversions. Today, the _Five-Pointed Star_ keeps temples in every major settlement, which often provide needed services, particularly for the poor. In recent years, its prominence has waned as other faiths have risen, prompting some of its members to join a reactionary order known as the _Bleeding Star_.
+Более старая религия, берущая начало от первых народов королевства, которые строили каменные сооружения для отображения звезд и созвездий. Ее последователи строго придерживаются религиозных принципов, отрицающих легитимность всех других верований, и местная история отмечена их войнами и насильственными обращениями. Сегодня _Пятиконечная Звезда_ содержит храмы в каждом крупном поселении, которые часто предоставляют необходимые услуги, особенно для бедных. В последние годы ее влияние уменьшилось из-за роста других вер, что побудило некоторых членов присоединиться к реакционному ордену, известному как _Кровавая Звезда_.
 
-## Vald Principles
+## Принципы Валда
 
-- Keep it small. Adventures take place in smaller towns, villages, forests, and the margins of the realm.
-- Keep it local. Major rulers (kings, queens, etc.) are far-off, almost irrelevant entities. They have power, but distance diminishes their impact.
-- Most people are human. Some have a drop of Fae blood or are born of two worlds. But for the most part, everyone looks, sounds, and acts recognizably human.
-- Distance matters. Most villages are within a day's walk from one another to ensure the safety of travelers. Camping is a last resort, and those that journey far rarely return.
-- Language matters. Most towns and villages share a common tongue, but it loses intelligibility the farther one travels. Written, older forms are common in places people no longer tread.
-- There is only one Wood. It is not one forest, but _all_ forests. It is neither Good nor Evil but simply wishes to grow, to be free, and to protect itself.
-- The Wood is a porous dungeon. It has rooms and traps and hazards but can also be traversed in different ways: one can always climb a tree. This makes it no less dangerous.
-- The Roots are a foreign land. Time, logic, and matter operate by principles so alien as to make them unknowable.
-- Magic is rare and dangerous. Relics and Spellbooks are not well understood, and attempting to manipulate their power may lead to self-destruction.
-- Relics originate in the Roots. They cannot be created by humans, only found. They are ancient, and yet they sprout from rubble as if grown there.
-- Monsters and other creatures do not follow the rules. They speak and act differently than the PCs and have abilities and magic beyond the reach of regular characters.
+- Сохраняйте масштаб небольшим. Приключения происходят в небольших городках, деревнях, лесах и на окраинах королевства.
+- Сохраняйте локальность. Главные правители (короли, королевы и т.д.) — далекие, почти несущественные фигуры. Они обладают властью, но расстояние уменьшает их влияние.
+- Большинство людей — люди. У некоторых есть капля крови Фей или они рождены от двух миров. Но в основном все выглядят, говорят и действуют как обычные люди.
+- Расстояние имеет значение. Большинство деревень находятся в пределах одного дня пути друг от друга для безопасности путешественников. Кемпинг — это крайняя мера, и те, кто путешествует далеко, редко возвращаются.
+- Язык имеет значение. Большинство деревень и городов говорят на общем языке, но он становится менее понятным с увеличением расстояния. Письменные, старые формы языка распространены в местах, куда люди больше не ходят.
+- Лес един. Это не один лес, а _все_ леса. Он не Добро и не Зло, а просто хочет расти, быть свободным и защищать себя.
+- Лес — это проницаемое подземелье. В нем есть комнаты, ловушки и опасности, но его можно преодолевать разными способами: всегда можно забраться на дерево. Это не делает его менее опасным.
+- Корни — чужая земля. Время, логика и материя подчиняются столь чуждым принципам, что их невозможно познать.
+- Магия редка и опасна. Реликвии и Книги Заклинаний плохо изучены, и попытки манипулировать их силой могут привести к самоуничтожению.
+- Реликвии происходят из Корней. Их нельзя создать людям, их можно только найти. Они древние, но прорастают из руин, словно выросли там.
+- Монстры и другие существа не следуют правилам. Они говорят и действуют иначе, чем персонажи игроков, и обладают способностями и магией, недоступными обычным персонажам.
 
-## The Wood
+## Лес
 
-The **Wood** surrounds and divides the realm, representing not just one forest, but _all_ forests. Denizens of the Wood are fiercely independent, believing they are subject solely to its rules. Its various peoples, creatures, and unrelenting natural elements have kept the outside world at bay since time immemorial. The Wood is the spirit of all forests, and they in turn are its flesh, and the life they support a sign of its health.
+**Лес** окружает и разделяет королевство, представляя собой не просто один лес, а _все_ леса. Жители Леса крайне независимы, считая, что подчиняются только его законам. Его народы, существа и неумолимые природные элементы с незапамятных времен держат внешний мир на расстоянии. Лес — это дух всех лесов, а они, в свою очередь, — его плоть, и жизнь, которую они поддерживают, — признак его здоровья.
 
-At the core of each forest is a _Heart Tree_ and the place where the forest is at its most powerful as well as its most dangerous. Each Heart Tree is born from a single _Heartseed_, acquired exclusively from a Heart Tree that is dying or dead. The Heart Tree acts as a pinion to the plants, trees, and animals all around it, observing and reacting to any problematic incursions into its domain. In particular, Heart Trees _fear humans_.
+В центре каждого леса находится _Дерево Сердца_, место, где лес наиболее могуществен и опасен. Каждое Дерево Сердца рождается из единственного _Сердцевика_, добытого исключительно из умирающего или мертвого Дерева Сердца. Дерево Сердца служит стержнем для растений, деревьев и животных вокруг него, наблюдая и реагируя на любые проблемные вторжения в свои владения. В особенности Деревья Сердца _боятся людей_.
 
-Forests never live in isolation and will communicate with one another to give warning or ask for help. Aid can come in many forms, as the Heartseed has great reach. Raven Folk defenders may lay sap traps to capture stray hunters, while Dryads steal the hatchet from the lumberjack's toolbox. But none are more powerful (nor feared) than the Woodwose, the forest's true protector. A creature wrought from both plant and bone, the Woodwose lives for only one purpose: to protect the forest and any that live within its boundaries.
+Леса никогда не существуют изолированно и общаются друг с другом, чтобы предупреждать или просить о помощи. Помощь может приходить в разных формах, поскольку Сердцевик обладает большим влиянием. Защитники из Вороньего Народа могут устраивать ловушки из сока, чтобы поймать заблудившихся охотников, а Дриады крадут топор из ящика с инструментами дровосека. Но никто не сравнится по силе (и страху) с Лесным Человеком, истинным защитником леса. Существо, сотканное из растений и костей, Лесной Человек живет только ради одной цели: защищать лес и всех, кто живет в его границах.
 
-Despite its fearsome reputation, many tell tales of the wood's kindness as well. Green, muscular arms saving a child caught by a sudden rock slide. Will-o-Wisps revealing a hidden path once thought lost. Words of warning sung from a crow on a tree. And so, rangers and other outsiders will leave bowls of fruit and nuts alongside great rock piles as proof of their respect and admiration, in the hopes that they will be allowed to pass freely through a protected Wood.
+Несмотря на грозную репутацию, многие рассказывают о доброте Леса. Зеленые мускулистые руки спасают ребенка, застигнутого внезапным обвалом. Блуждающие Огни указывают на скрытую тропу, считавшуюся потерянной. Слова предупреждения, спетые вороном на дереве. Поэтому рейнджеры и другие чужаки оставляют миски с фруктами и орехами у больших каменных куч как знак уважения и восхищения, в надежде, что им разрешат свободно пройти через защищенный Лес.
 
-Of course, the Wood is not empty of people. Hidden in the boughs and in empty glades are populated villages, rustic cabins, and the odd tower. Those who can survive (or even thrive) in such places learn to live according to the rules of the forest, for those who ignore or foolishly oppose these rules often meet grisly ends. The Wood is populated by creatures strange and wondrous, such as Goblins, Spirits, Treants, Trolls, Werewolves, Witches, and even talking plants and animals. Most are openly hostile to outsiders (particularly humans), but others will (on occasion) parley with those that have shown respect for the Wood. Of course, all demonstrate utter respect for the Fae (sometimes called the Pale Folk, or the _Neighbors_).
+Конечно, Лес не пуст. В ветвях и на пустых полянах скрываются заселенные деревни, деревенские хижины и редкие башни. Те, кто может выжить (или даже процветать) в таких местах, учатся жить по законам леса, потому что те, кто игнорирует или глупо противостоит этим законам, часто встречают ужасный конец. Лес населен странными и чудесными существами, такими как Гоблины, Духи, Древни, Тролли, Оборотни, Ведьмы и даже говорящие растения и животные. Большинство из них открыто враждебны к чужакам (особенно людям), но некоторые иногда вступают в переговоры с теми, кто проявил уважение к Лесу. Конечно, все они демонстрируют полное уважение к Феям (иногда называемым Бледным Народом или _Соседями_).
 
-## The Neighbors
+## Соседи
 
-Through the bramble and over the bush, there is a liminal space where the realms of mortals and the Faerie touch. If you look for it, you will not find it. But if you need to pass over, you will. The creatures that inhabit this place may look and sound familiar, but make no mistake: they are not like us. Tall, slender, pale as ice, and eerily beautiful, the Fae obey no mortal law, nor do they submit to its morality. And yet they are crippled by sterility, lacking the ability to create their own kindred. For this deed, they must cross the threshold into the mortal realm to treat with mortals. There are many names for their kind, but only one has ever escaped their lips: Neighbors.
+Сквозь колючие заросли и кусты существует лимитрофное пространство, где миры смертных и Фей соприкасаются. Если искать его, не найдешь. Но если нужно пересечь границу, то получится. Существа, населяющие это место, могут казаться знакомыми по виду и голосу, но не ошибитесь: они не такие, как мы. Высокие, стройные, бледные, как лед, и пугающе красивые, Феи не подчиняются законам смертных и не следуют их морали. И все же они ограничены бесплодием, неспособностью создавать себе подобных. Для этого они должны пересечь порог в мир смертных, чтобы договориться с ними. У их рода много имен, но лишь одно сорвалось с их уст: Соседи.
 
-The Neighbors are continually shrouded in mystery, and it can often be difficult to separate fact from rumor. There are some who say the Neighbors steal babes from their cribs, replacing them with a Changeling child. Others claim that they will pay great sums of wealth or bestow enormous power to those willing to give away their own flesh and blood. There is one truth that all agree on: to make deals with their kind is to invite ill luck not only to your life but that of your descendants as well.
+Соседи постоянно окутаны тайной, и часто трудно отделить факты от слухов. Некоторые говорят, что Соседи крадут младенцев из колыбелей, заменяя их Подменышами. Другие утверждают, что они платят огромные суммы богатства или наделяют великой силой тех, кто готов отдать своих детей. Есть одна истина, с которой все согласны: сделки с их родом приносят несчастье не только в твою жизнь, но и в жизнь твоих потомков.
 
-Hunters swear that occasionally animals from the Faerie world will pass into ours, a white blaze burnt into their fur. They say that their meat is the sweetest you will ever taste and that afterward you will starve because of the lack of it. Worse, to be caught poaching these creatures invites a fate worse than death. Scholars have written that the Neighbors can spill magic as if it were water, having no need for Spellbooks or even Relics. They also claim that all magic has its origin in the land of the Pale Folk and that within each Spellbook are the trapped spirits of their most craven lawbreakers.
+Охотники клянутся, что иногда животные из мира Фей переходят в наш, с белым ожогом на шерсти. Говорят, их мясо — самое сладкое, что ты когда-либо пробовал, и после него ты будешь голодать из-за его отсутствия. Хуже того, быть пойманным за браконьерством этих существ означает судьбу хуже смерти. Ученые пишут, что Соседи могут лить магию, словно воду, не нуждаясь в Книгах Заклинаний или даже Реликвиях. Они также утверждают, что вся магия берет начало в земле Бледного Народа, и что в каждой Книге Заклинаний заключены духи их самых подлых преступников.
 
-Those who make their lives in the Wood know to carry charms, gifts, and similar items in case of a chance meeting. And though the Neighbors rarely trouble the borders to their kingdom, they have been known to deliver harsh punishment to those that cross their boundary uninvited. However, it is common knowledge that the Neighbors are terrified of the Roots and will avoid Gates whenever possible.
+Те, кто живет в Лесу, знают, что нужно носить с собой амулеты, подарки и подобные вещи на случай случайной встречи. И хотя Соседи редко беспокоят границы своего королевства, известно, что они сурово наказывают тех, кто пересекает их границу без приглашения. Однако общеизвестно, что Соседи боятся Корней и избегают Врат, когда это возможно.
 
-## The Roots
+## Корни
 
-The **Roots** is a realm of mystery and horror underground, indifferent to the arbitrary divisions of the aboveground civilizations. Below, labyrinthine hollows stretch for immeasurable distances, connecting humble town sewers to far-flung ruins beyond the borders. Only the brave or foolish dare enter the Roots in search of forgotten Relics or profound wealth, and the few that do return whisper of the indescribable horrors and evil intelligence guarding these lost treasures. Stories tell of adventurers lost for centuries in the depths, only to emerge claiming that just a few hours have passed. Others claim to have made a week-long journey above ground in just one day, traveling through the tunnels beneath.
+**Корни** — это подземный мир тайн и ужасов, равнодушный к произвольным разделениям надземных цивилизаций. Внизу лабиринты пещер простираются на невообразимые расстояния, соединяя скромные городские канализации с далекими руинами за границами. Только смелые или глупые осмеливаются войти в Корни в поисках забытых Реликвий или огромного богатства, и немногие из них возвращаются, шепча о неописуемых ужасах и злобном разуме, охраняющем эти потерянные сокровища. Истории рассказывают о приключенцах, потерянных на века в глубинах, которые возвращаются, утверждая, что прошло всего несколько часов. Другие утверждают, что совершили недельное путешествие над землей за один день, путешествуя через подземные туннели.
 
-Entrances to the Roots, known as _Gates_, are scattered across the lands and are usually hidden or protected by powerful forces. Further, Gates cannot be opened without a proper key or alchemical pattern, and once opened, _can never be shut again._ Folk histories recount their openings as omens of great misfortunes, where creatures more vile than the darkest nightmare slink through, devouring nearby homes and villages. Others tell of great heroes raising their swords against these terrors, sealing away the Gates beneath rubble, mountains, lakes, or other impenetrable barriers.
+Входы в Корни, известные как _Врата_, разбросаны по землям и обычно скрыты или защищены могущественными силами. Более того, Врата нельзя открыть без правильного ключа или алхимического узора, и, будучи открытыми, _никогда не закрываются снова_. Народные предания рассказывают об их открытии как о предзнаменовании великих несчастий, когда существа, более отвратительные, чем самый темный кошмар, проскальзывают через них, пожирая близлежащие дома и деревни. Другие рассказывают о великих героях, поднимающих мечи против этих ужасов, запечатывая Врата под обломками, горами, озерами или другими непроходимыми барьерами.
 
-What _is_ known is that the Roots are made of vast underground caves as large as an emptied ocean, without even a hint of sunlight. A variety of fungal growths provide weak light in some places, as do various minerals and strange, shallow pits of blue flame. Very little is known about these pits other than that they are tended to by terrible three-eyed Ogres who thirst for blood as if it were the sweetest wine. The various creatures and wild animals that survive in such harsh conditions have developed natural means to live in utter darkness, adapting their eyesight to function in even the dimmest light or eschewing vision altogether.
+Известно, что Корни состоят из огромных подземных пещер, размером с опустевший океан, без единого луча солнечного света. Различные грибковые наросты обеспечивают слабый свет в некоторых местах, как и различные минералы и странные мелкие ямы с голубым пламенем. О этих ямах известно мало, кроме того, что за ними ухаживают ужасные трехглазые Огры, жаждущие крови, словно самого сладкого вина. Различные существа и дикие животные, выживающие в таких суровых условиях, развили естественные способы существования в полной темноте, адаптировав зрение для работы даже при самом слабом свете или полностью отказавшись от зрения.
 
-Of the various peoples and tribes, it is said they speak a harsh, guttural speech, sprinkled with familiar words and phrases. Their warriors carry weapons that spin of their own volition, glowing brighter with each rotation. When the blades are finally released, their heated edges can split flesh and even rock with deadly ease. To date, no one has successfully parlayed with the _People Who Live Below_. Some contend that there are bustling towns, cities, and even great palaces in the Roots! Of course, few scholars believe them, and those that do have been ostracized into obscurity by their peers. Still, explorers cannot deny the ancient husks of impressive architecture found throughout the Roots, the ancient cities and enormous ships of an unimaginable world. Hazy reports claim that one such ruin, a gargantuan ziggurat boasting hundreds of levels, still flickers with light and life. These rumors have yet to be substantiated.
+О различных народах и племенах говорят, что они говорят на грубом, гортанном языке, приправленном знакомыми словами и фразами. Их воины носят оружие, которое вращается само по себе, светясь ярче с каждым оборотом. Когда лезвия наконец выпускаются, их раскаленные края могут с легкостью разрубить плоть и даже камень. На сегодняшний день никому не удалось успешно договориться с _Народом, Живущим Внизу_. Некоторые утверждают, что в Корнях есть оживленные города, поселения и даже великие дворцы! Конечно, мало ученых верят в это, и те, кто верит, были изгнаны в безвестность своими коллегами. Тем не менее, исследователи не могут отрицать древние остовы впечатляющей архитектуры, найденные по всем Корням, древние города и огромные корабли невообразимого мира. Смутные отчеты утверждают, что одна такая руина, гигантский зиккурат с сотнями уровней, все еще мерцает светом и жизнью. Эти слухи пока не подтверждены.
 
-Today, most know to avoid any mention of Gates, or keys, or related alchemy. But of course, there are always those that cannot resist its draw...
+Сегодня большинство знает, что следует избегать упоминаний о Вратах, ключах или связанной с ними алхимии. Но, конечно, всегда найдутся те, кто не может устоять перед их притяжением...
 
-## Factions
+## Фракции
 
-### The House of Burgesses
+### Дом Буржуа
 
-An assembly of wealthy, land-owning lords and ladies. Cunning, assertive, and convinced of their own superiority, they can accomplish great things when acting as a single body. Unfortunately, their efforts are often undermined by individual squabbles, petty disputes, and their never-ending lust for power and prestige. Although there is a healthy distrust of the _Order of Nine_ in the House, a _Burgess_ will rarely speak ill of them in public. For their part, the House are openly friendly with the Tideborn, although internally there is much consternation regarding the upstart religion's recent increase in popularity.
+Собрание богатых землевладельцев, лордов и леди. Хитрые, напористые и убежденные в своем превосходстве, они способны на великие дела, действуя как единое целое. К сожалению, их усилия часто подрываются индивидуальными ссорами, мелкими спорами и бесконечной жаждой власти и престижа. Хотя в Доме существует здоровое недоверие к _Ордену Девяти_, _Буржуа_ редко публично отзываются о них плохо. Со своей стороны, Дом открыто дружелюбен с Рожденными Приливом, хотя внутри существует много беспокойства по поводу недавнего роста популярности этой новой религии.
 
-### The Order of Nine
+### Орден Девяти
 
-A consortium of merchants, scholars, and the very powerful, the Order relies on their substantial wealth and a vast network of spies to accomplish their aims. Their primary focus is on the discovery, identification, and regulation of Relics. In recent years, they've turned their focus onto the Roots, as they believe this to be the origin of most Relics, and they pay handsomely for any information regarding Gates. The organization owes its name to the founding members of the Order, whose names and titles are kept secret. The Order detests Spellbooks and any that carry them. They see little reason to openly engage in politics, yet keep spies in nearly every faction.
+Консорциум купцов, ученых и очень влиятельных лиц, Орден полагается на свое значительное богатство и обширную сеть шпионов для достижения своих целей. Их основное внимание сосредоточено на обнаружении, идентификации и регулировании Реликвий. В последние годы они сосредоточились на Корнях, считая, что именно там зарождается большинство Реликвий, и они щедро платят за любую информацию о Вратах. Организация обязана своим названием основателям Ордена, чьи имена и титулы держатся в секрете. Орден презирает Книги Заклинаний и тех, кто их носит. Они не видят причин открыто заниматься политикой, но держат шпионов почти во всех фракциях.
 
-The Order employs several distinct ranks and titles (in order of primacy):
-- _Lector_: An initiate is deemed a _Junior Lector_ until they've proven themselves, after which they are awarded the title of _High Lector_. Only the latter may use Relics in their work.
-- _Keeper_: Protector of a Gate, akin to a typical soldier or mercenary.
-- _Archivist_: A highly respected researcher or librarian, led by the _Grand Archivist_.
-- _Chamberlain_: A master of Relics, charged with their protection, dispersal, and discovery.
-- _Inquisitor_: The highest-ranking position within the Order, sharing power as a triumvirate (called the _Three_) and answering only to the _Nine_.
+Орден использует несколько различных званий и титулов (в порядке значимости):
+- _Лектор_: Посвященный считается _Младшим Лектором_, пока не докажет свою состоятельность, после чего ему присваивается титул _Высшего Лектора_. Только последние могут использовать Реликвии в своей работе.
+- _Хранитель_: Защитник Врат, аналогичный обычному солдату или наемнику.
+- _Архивариус_: Уважаемый исследователь или библиотекарь, возглавляемый _Великим Архивариусом_.
+- _Камергер_: Мастер Реликвий, ответственный за их защиту, распределение и обнаружение.
+- _Инквизитор_: Высшая должность в Ордене, разделяющая власть в триумвирате (называемом _Трое_) и подчиняющаяся только _Девяти_.
 
-### The Marchguard
+### Стражи Пограничья
 
-At the margins of the realm and beyond the Wood lies a place so wild, so dangerous, that only the extremely brave or extremely foolish dare set foot. The borders of these lands are ever-shifting, growing, and changing along with the passage of time. And so the Marchguard was born. No one can remember when the Guard was formed nor who worked to create it, but all know their purpose: to protect the realm from any incursions that might cross the boundary and to prevent those attempting to cross without guidance.
+На окраинах королевства, за Лесом, лежит место настолько дикое и опасное, что только самые смелые или глупые осмеливаются туда ступить. Границы этих земель постоянно меняются, растут и изменяются с течением времени. Так родились Стражи Пограничья. Никто не помнит, когда была создана Стража и кто работал над ее созданием, но все знают их цель: защищать королевство от любых вторжений, которые могут пересечь границу, и предотвращать попытки пересечения без проводника.
 
-The Guard bends to no kings, knows no religion, and obeys no laws but their own. They lack even a central leadership, instead providing a masked volunteer to represent them in external negotiations. New members adopt a Blood Oath so powerful it is said to be inescapable by all but death itself. Of course, joining the Guard is rarely a choice, as their ranks are largely composed of ex-thugs, disgraced scholars, neglected knights, misbegotten rangers, and the like. This is how it must be, of course. For who else would willingly devote their lives to stand against such unknowable horrors?
+Стража не подчиняется королям, не знает религий и не следует никаким законам, кроме своих собственных. У них нет даже центрального руководства, вместо этого они предоставляют замаскированного добровольца для представления в переговорах с внешним миром. Новые члены принимают Кровавую Клятву, настолько мощную, что, говорят, от нее можно избавиться только смертью. Конечно, вступление в Стражу редко является выбором, поскольку их ряды в основном состоят из бывших головорезов, опозоренных ученых, забытых рыцарей, неудачливых рейнджеров и подобных. Так и должно быть, ведь кто еще добровольно посвятит свою жизнь противостоянию таким непостижимым ужасам?
 
-Bloodhounds are members of the Guard who have been awarded special commendations or have demonstrated true belief in their cause. These hunters have adopted a single purpose of duty: enforcing the Oath. Utilizing a network of spies, informants, and plants, they ensure that any who escape the Guard are forced to return or die.
+Ищейки — это члены Стражи, получившие особые награды или продемонстрировавшие истинную веру в их дело. Эти охотники приняли единственную цель: обеспечение соблюдения Клятвы. Используя сеть шпионов, информаторов и подставных лиц, они гарантируют, что любой, сбежавший из Стражи, будет вынужден вернуться или умереть.
 
-The Guard sees little reason to engage in politics or other such short-sighted quarrels with the other factions. However, decades of living near the borders have caused them to broker an uneasy friendship with those who call the Wood their home, and they will even treat with them on occasion. And although it is never discussed, on rare occasions the Guard will come the aid of those who live in the Wood as well.
+Стража не видит причин заниматься политикой или другими краткосрочными спорами с другими фракциями. Однако десятилетия жизни у границ заставили их установить непростую дружбу с теми, кто называет Лес своим домом, и иногда они даже ведут с ними переговоры. И хотя это никогда не обсуждается, в редких случаях Стража приходит на помощь тем, кто живет в Лесу.
 
-## The Vald Calendar
+## Календарь Валда
 
-### Overview
+### Обзор
 
-There are 24 hours in a day and 6 days in a week. Each month has 24 days (4 weeks), with 12 months in a year. The year is divided into 4 seasons (Dead, Dry, Wet, and Harvest), each lasting 72 days. Every 10 years, a 6-day "Leap Week" (_Reclamation_) is added, and does not belong to any particular month. This makes the average length of a year over a decade 288.6 days. Each year starts just before the _Dry_ season begins. The current year is 7728.
+В сутках 24 часа, в неделе 6 дней. Каждый месяц состоит из 24 дней (4 недели), в году 12 месяцев. Год делится на 4 сезона (Мертвый, Сухой, Влажный и Урожайный), каждый длится 72 дня. Каждые 10 лет добавляется 6-дневная «Восстановительная Неделя» (_Восстановление_), которая не принадлежит ни одному месяцу. Это делает среднюю длину года за десятилетие 288,6 дней. Год начинается перед началом _Сухого_ сезона. Текущий год — 7728.
 
-### Days of the Week
+### Дни недели
 
-1. Market Day
-2. Garden Day
-3. Song Day
-4. Tithe Day
-5. Bathing Day
-6. Resting Day
+1. Рыночный День
+2. Садовый День
+3. Песенный День
+4. Десятинный День
+5. Купальный День
+6. День Отдыха
 
-### Months
+### Месяца
 
-1. Mourning
-2. Silence
-3. Veil
-4. Sunrise
-5. Bright
-6. Ashfall
-7. Flood
-8. Highwater
-9. Rise
-10. Quell
-11. Bane
-12. Sunset
+1. Траур
+2. Тишина
+3. Завеса
+4. Восход
+5. Яркость
+6. Пеплопад
+7. Потоп
+8. Высокая Вода
+9. Подъем
+10. Затишье
+11. Проклятье
+12. Закат
 
-### Reclamation Week (Once per decade)
+### Восстановительная Неделя (раз в десятилетие)
 
-1. Recognize
-2. Remember
-3. Reward
-4. Rejoice
-5. Relinquish
-6. Renew
+1. Признание
+2. Память
+3. Награда
+4. Радость
+5. Отречение
+6. Обновление
 
-
-### Holidays, Festivals, & Events Sorted by Date
+### Праздники, фестивали и события, отсортированные по датам
 
 |               |                                                            |                                                                                                                                                                            |
 | ------------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Month**     | **Date**                                                   | **Event**                                                                                                                                                                  |
-| **Mourning**  |                                                            |                                                                                                                                                                            |
-|               | Midnight on the 4th (Tithe Day)                            | Dead season begins.                                                                                                                                                        |
-|               | Dusk on the 24th (Resting Day)                             | _First Light_: Commemorating the end of the first month of the new year. Torches and fire are lit all night, turning night to day.                                         |
-| **Silence**   |                                                            |                                                                                                                                                                            |
-|               | Midnight on the 10th (Tithe Day)                           | Dead Equinox: Marks the midpoint of the Dead season.                                                                                                                       |
-|               | Dawn to dusk on the 11th (Bathing Day)                     | _Whisper_: Speaking above a whisper is taboo. Silent auctions are common.                                                                                                  |
-| **Veil**      |                                                            |                                                                                                                                                                            |
-|               | Midnight on the 9th (Song Day)                             | _Lift the Veil_: The end of the Dead season is celebrated through solemn vows and humble gestures.                                                                         |
-|               | Afternoon to twilight on the 17th (Bathing Day)            | _Veil’s Edge_: A day for honoring ancestors with offerings and prayers at family altars.                                                                                   |
-| **Sunrise**   |                                                            |                                                                                                                                                                            |
-|               | Midnight on the 4th (Tithe Day)                            | Dry season begins.                                                                                                                                                         |
-|               | Morning on the 14th (Garden Day)                           | _Bartermoot_: Representatives from the smaller towns and villages trade steel for lumber in ritual arrangement with the denizens of the Wood.                              |
-| **Bright**    |                                                            |                                                                                                                                                                            |
-|               | Afternoon until midnight on the 9th (Song Day)             | _Dustset_: A carnival marked by parades and masquerades, where participants wear masks to protect from dust and wind.                                                      |
-|               | Midnight on the 10th (Tithe Day)                           | Dry Equinox: Marks the midpoint of the Dry season.                                                                                                                         |
-| **Ashfall**   |                                                            |                                                                                                                                                                            |
-|               | Dawn until the afternoon on the 16th (Tithe Day)           | _Boughmeal_: A market day held exclusively within the Wood, where artisans and merchants from all over the realm meet to trade their wares.                                |
-|               | Afternoon on the 24th (Resting Day)                        | _Parade of Ash_: In celebration of the final day of the Dry season, participants mark their faces with ash and play music. Most kinds of labor are frowned upon.           |
-| **Flood**     |                                                            |                                                                                                                                                                            |
-|               | Midnight on the 4th (Tithe Day)                            | Wet season begins.                                                                                                                                                         |
-|               | 3 days starting on the 5th (Bathing Day to Market Day)       | _Splash Festival_: Celebrates the abundance of water, with boat races, contests, gifts, and water blessings.                                                               |
-|               | All day on the 14th (Garden Day)                           | _Float_: Communities build and decorate enormous boats or rafts to float down rivers.                                                                                      |
-| **Highwater** |                                                            |                                                                                                                                                                            |
-|               | Dawn until midnight on the 1st (Market Day)                | _Highwater Fair_: A major trade event taking place when the waters are highest. Every major town and city celebrates with fairs and markets.                               |
-|               | Midnight on the 10th (Tithe Day)                           | Wet Equinox: Marks the midpoint of the Wet season.                                                                                                                         |
-|               | Afternoon of the 18th (Resting Day)                        | _First Plant_: A festival marking the beginning of planting season. Communities gather to plant the first seeds of the year together.                                      |
-| **Rise**      |                                                            |                                                                                                                                                                            |
-|               | Lunchtime on the 14th (Garden Day)                         | _Waterwish_: Participants write wishes on scrolls, place them into holes in a boulder, and roll it downhill. When it stops, any remaining wishes are thought to come true. |
-|               | Five days starting on the 19th (Market Day to Bathing Day) | _Storm Dance_: Dances and betrothals meant to please the masters of storm and rain for a fruitful Harvest season ahead.                                                    |
-| **Quell**     |                                                            |                                                                                                                                                                            |
-|               | Midnight on the 1st (Market Day)                           | Harvest season begins.                                                                                                                                                     |
-|               | Afternoon on the 4th (Tithe Day)                           | _Harvest Festival_: Celebrates the start of the harvest with feasting and communal gatherings to begin harvesting crops.                                                   |
-|               | Dusk on the 24th (Resting Day)                             | _Gathering Night_: Communities come together to collect and store the harvested crops, followed by a night of storytelling and music.                                      |
-| **Bane**      |                                                            |                                                                                                                                                                            |
-|               | Daylight hours of the 12th (Resting Day)                    | _The Golden Hind_: Hunters from far and wide join a great hunt in search of a mythical stag amid great revelry.                                                            |
-|               | All day on the 18th (Resting Day)                          | _Firelight_: A day of kite-flying, wind chimes, and noisemakers. At night, massive bonfires are lit as dancers perform impressive fire dances.                             |
-| **Sunset**    |                                                            |                                                                                                                                                                            |
-|               | Midnight on the 10th (Tithe Day)                           | Harvest Equinox: Marks the midpoint of the Harvest season.                                                                                                                 |
-|               | Evening on the 11th (Bathing Day)                          | _Ember_: Pays homage to the setting sun and the hard work ahead preparing for the Dead season. Lantern release ceremonies are a common practice.                          |
-|               | Evening of the 24th (Resting Day)                          | _Gloam_: The final grand feast of the year, celebrating gratitude for the harvest, with the sun as centerpiece. Pregnancies are common.                                |
+| **Месяц**     | **Дата**                                                   | **Событие**                                                                                                                                                                |
+| **Траур**     |                                                            |                                                                                                                                                                            |
+|               | Полночь 4-го (Десятинный День)                             | Начало Мертвого сезона.                                                                                                                                                   |
+|               | Закат 24-го (День Отдыха)                                  | _Первый Свет_: Празднование окончания первого месяца нового года. Всю ночь зажигают факелы и костры, превращая ночь в день.                                              |
+| **Тишина**    |                                                            |                                                                                                                                                                            |
+|               | Полночь 10-го (Десятинный День)                            | Мертвый Равноденствие: Отмечает середину Мертвого сезона.                                                                                                                  |
+|               | От рассвета до заката 11-го (Купальный День)                | _Шепот_: Говорить громче шепота — табу. Распространены тихие аукционы.                                                                                                     |
+| **Завеса**    |                                                            |                                                                                                                                                                            |
+|               | Полночь 9-го (Песенный День)                               | _Поднять Завесу_: Окончание Мертвого сезона празднуется торжественными клятвами и скромными жестами.                                                                       |
+|               | С полудня до сумерек 17-го (Купальный День)                 | _Край Завесы_: День чествования предков с подношениями и молитвами у семейных алтарей.                                                                                     |
+| **Восход**    |                                                            |                                                                                                                                                                            |
+|               | Полночь 4-го (Десятинный День)                             | Начало Сухого сезона.                                                                                                                                                      |
+|               | Утро 14-го (Садовый День)                                  | _Торговая Встреча_: Представители малых городов и деревень обменивают сталь на древесину в ритуальном соглашении с обитателями Леса.                                       |
+| **Яркость**   |                                                            |                                                                                                                                                                            |
+|               | С полудня до полуночи 9-го (Песенный День)                 | _Пыльный Закат_: Карнавал с парадами и маскарадами, где участники носят маски для защиты от пыли и ветра.                                                                   |
+|               | Полночь 10-го (Десятинный День)                            | Сухой Равноденствие: Отмечает середину Сухого сезона.                                                                                                                      |
+| **Пеплопад**  |                                                            |                                                                                                                                                                            |
+|               | От рассвета до полудня 16-го (Десятинный День)             | _Лесной Рынок_: Рыночный день, проводимый исключительно в Лесу, где ремесленники и купцы со всего королевства встречаются для торговли.                                     |
+|               | Полдень 24-го (День Отдыха)                                | _Парад Пепла_: В честь последнего дня Сухого сезона участники покрывают лица пеплом и играют музыку. Большинство видов труда не одобряются.                               |
+| **Потоп**     |                                                            |                                                                                                                                                                            |
+|               | Полночь 4-го (Десятинный День)                             | Начало Влажного сезона.                                                                                                                                                    |
+|               | 3 дня с 5-го (с Купального Дня по Рыночный День)            | _Фестиваль Брызг_: Празднует изобилие воды с гонками на лодках, соревнованиями, подарками и благословениями водой.                                                          |
+|               | Весь день 14-го (Садовый День)                             | _Плаванье_: Сообщества строят и украшают огромные лодки или плоты для сплава по рекам.                                                                                     |
+| **Высокая Вода** |                                                         |                                                                                                                                                                            |
+|               | От рассвета до полуночи 1-го (Рыночный День)               | _Ярмарка Высокой Воды_: Крупное торговое событие, происходящее в период самых высоких вод. Каждый крупный город и поселение празднует ярмарками и рынками.                  |
+|               | Полночь 10-го (Десятинный День)                            | Влажный Равноденствие: Отмечает середину Влажного сезона.                                                                                                                  |
+|               | Полдень 18-го (День Отдыха)                                | _Первое Растение_: Фестиваль, отмечающий начало сезона посадки. Сообщества собираются, чтобы вместе посадить первые семена года.                                          |
+| **Подъем**    |                                                            |                                                                                                                                                                            |
+|               | Обеденное время 14-го (Садовый День)                       | _Водное Желание_: Участники пишут желания на свитках, помещают их в отверстия валуна и катят его с холма. Оставшиеся желания считаются сбывшимися.                         |
+|               | Пять дней с 19-го (с Рыночного Дня по Купальный День)      | _Танец Бури_: Танцы и помолвки, предназначенные угодить хозяевам бурь и дождей для плодородного Урожайного сезона впереди.                                                |
+| **Затишье**   |                                                            |                                                                                                                                                                            |
+|               | Полночь 1-го (Рыночный День)                               | Начало Урожайного сезона.                                                                                                                                                  |
+|               | Полдень 4-го (Десятинный День)                             | _Фестиваль Урожая_: Празднует начало сбора урожая с пирами и общественными собраниями для начала уборки урожая.                                                            |
+|               | Закат 24-го (День Отдыха)                                  | _Ночь Сбора_: Сообщества собираются, чтобы собрать и хранить урожай, за чем следует ночь рассказов и музыки.                                                                |
+| **Проклятье** |                                                            |                                                                                                                                                                            |
+|               | Дневные часы 12-го (День Отдыха)                           | _Золотая Лань_: Охотники со всех сторон присоединяются к великой охоте в поисках мифического оленя среди великого веселья.                                                  |
+|               | Весь день 18-го (День Отдыха)                              | _Огненный Свет_: День запуска воздушных змеев, ветряных колокольчиков и шумовых игрушек. Ночью зажигают огромные костры, а танцоры исполняют впечатляющие огненные танцы.    |
+| **Закат**     |                                                            |                                                                                                                                                                            |
+|               | Полночь 10-го (Десятинный День)                            | Урожайное Равноденствие: Отмечает середину Урожайного сезона.                                                                                                              |
+|               | Вечер 11-го (Купальный День)                               | _Тлеющий Уголек_: Отдает дань уважения заходящему солнцу и тяжелой работе в подготовке к Мертвому сезону. Распространены церемонии запуска фонарей.                        |
+|               | Вечер 24-го (День Отдыха)                                  | _Сумрак_: Последний великий пир года, празднующий благодарность за урожай, с солнцем в центре. Беременности часты.                                                         |
 
-
-
-## Weather in Vald
+## Погода в Валде
 
 |        |                 |                     |                    |                 |
 | ------ | --------------- | ------------------- | ------------------ | --------------- |
-| **d6** | **Dead**        | **Dry**             | **Wet**            | **Harvest**     |
-| **1**  | Cold and clear  | Hot and sunny       | Light rain         | Mild and sunny  |
-| **2**  | Frosty mornings | Warm and sunny      | Overcast           | Cool and clear  |
-| **3**  | Overcast skies  | Warm and breezy     | Breezy             | Warm and sunny  |
-| **4**  | Light snow      | Hot and humid       | Heavy rain         | Warm and breezy |
-| **5**  | Snow showers    | Occasional heatwave | Thunderstorms      | Light rain      |
-| **6**  | Freezing rain   | Dry and windy       | Occasional showers | Heavy rain      |
+| **d6** | **Мертвый**     | **Сухой**           | **Влажный**        | **Урожайный**   |
+| **1**  | Холодно и ясно  | Жарко и солнечно    | Легкий дождь       | Мягко и солнечно|
+| **2**  | Морозное утро   | Тепло и солнечно    | Пасмурно           | Прохладно и ясно|
+| **3**  | Пасмурное небо  | Тепло и ветрено     | Ветрено            | Тепло и солнечно|
+| **4**  | Легкий снег     | Жарко и влажно      | Сильный дождь      | Тепло и ветрено |
+| **5**  | Снегопады       | Периодическая жара  | Грозы              | Легкий дождь    |
+| **6**  | Ледяной дождь   | Сухо и ветрено      | Периодические дожди| Сильный дождь   |

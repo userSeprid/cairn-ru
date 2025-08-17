@@ -5,41 +5,41 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Marchguard
+# Пограничный Страж
 
-> Bound by blood Oath to patrol the border and protect the realm. Once sworn, the Oath cannot be broken. The Guard always finds their own.
+> Связанный кровавой Клятвой патрулировать границы и защищать королевство. Однажды данная, Клятва не может быть нарушена. Стражи всегда находят своих.
 
-## Names
+## Имена
 
-Gann, Light, Saoirse, Frost, Thorn, Reed, Dirk, Ragnar, Brie, Aasim
+Ганн, Лайт, Сирша, Фрост, Торн, Рид, Дирк, Рагнар, Бри, Аасим
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Lantern
-- Oil Can (6 uses)
-- Long Sword (d10, _bulky_)
-- Boiled Leather (1 Armor)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Фонарь
+- Масляная канистра (6 использований)
+- Длинный меч (d10, _громоздкий_)
+- Вареная кожа (1 броня)
 
-## Why did you take the Oath?
+## Почему вы дали Клятву?
 
-|       |                                                                                                                                                                                                                                                                     |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | Your family has a long tradition of serving, and you were trained from an early age on how to survive in the wild. When taking the Supply action, your yield increases by one step (e.g. 1d4 > 1d6). |
-| **2** | As a convict, the Oath was simply a means of avoiding punishment. Take a set of **Lockpicks** and the **Key** (_petty_) to a safehouse.                                                                                                                                          |
-| **3** | Noble-born, you joined to escape family trouble. Take a **Goosefelt Tarp** (fits two) that you stole before leaving home.                                                                                                                                           |
-| **4** | When your family lost everything, you took the Oath to avoid becoming a burden. Take extra **Rations** (3 uses) and a brace of **Throwing Knives** (d6).                                                                                                               |
-| **5** | Your life was saved by a member of the **Marchguard**, and you were inspired to join their ranks. Take a **Snare Trap** and a **Sketchbook** filled with detailed drawings.                                                                                         |
-| **6** | You were in a dark place and decided that your life needed a little direction. You're still not so sure it was the right choice. Take an **Oilskin Coat** and **Mapping Paper**.                                                                                   |
+|       |                                                                                                                                                                                                  |
+|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | Ваша семья имеет долгую традицию службы, и вас с раннего возраста обучали выживанию в дикой местности. При выполнении действия Запас ваш урожай увеличивается на один шаг (например, 1d4 > 1d6). |
+| **2** | Как осужденный, Клятва была лишь способом избежать наказания. Возьмите набор **Отмычек** и **Ключ** (_мелочь_) к тайному убежищу.                                                                |
+| **3** | Дворянского происхождения, вы вступили, чтобы избежать семейных проблем. Возьмите **Гусиную палатку** (для двоих), украденную перед уходом из дома.                                              |
+| **4** | Когда ваша семья потеряла все, вы дали Клятву, чтобы не стать обузой. Возьмите дополнительную **Провизию** (3 использования) и набор **Метательных ножей** (d6).                                 |
+| **5** | Вашу жизнь спас член **Пограничной Стражи**, и это вдохновило вас присоединиться к их рядам. Возьмите **Капкан** и **Альбом для зарисовок**, полный детальных рисунков.                          |
+| **6** | Вы были в темном месте и решили, что вашей жизни нужна цель. Вы все еще не уверены, правильный ли это был выбор. Возьмите **Плащ из промасленной ткани** и **Картографическую бумагу**.          |
 
-## What do you carry as proof of your Oath?
+## Что вы несете как доказательство вашей Клятвы?
 
-|       |                    |                                                                                                                                                                          |
-| ----- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **1** | **Impressive Pin** | A metal badge of honor from the Guard. It can open doors but leaves a trail. _Petty_.                                                                                            |
-| **2** | **Oath Compass**   | Points not towards North, but instead to the nearest member of the Guard. It also lets you know when they're getting close.                                              |
-| **3** | **Pullstones**     | Two jet-black stones. When separated, the stones will always roll toward one another.                                                                         |
-| **4** | **Fireflask**      | Highly alcoholic, yet strangely delicious. When thrown, it creates a wall of flames 10ft high that burns out after a few minutes. 1 use.                                                                    |
-| **5** | **Pain Band**      | Touch an injured creature to transfer their wounds to you. (Exchange their lost STR with your own.) **Recharge**: Wear the ring while in perfect health. You will lose 1 STR, permanently. _Petty_. |
-| **6** | **Poacher's Woe**  | Strongly-scented arrows (3 uses). The scent is powerful enough to track with ease.                                                                                       |
+|       |                         |                                                                                                                                                                                                         |
+|-------|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Впечатляющий значок** | Металлический знак чести от Стражи. Он открывает двери, но оставляет след. _Мелочь_.                                                                                                                    |
+| **2** | **Клятвенный компас**   | Указывает не на север, а на ближайшего члена Стражи. Также сообщает, когда они приближаются.                                                                                                            |
+| **3** | **Тянущие камни**       | Два черных как смоль камня. Будучи разделенными, они всегда катятся друг к другу.                                                                                                                       |
+| **4** | **Огненный флакон**     | Крепкоалкогольный, но странно вкусный. При броске создает стену пламени высотой 10 футов, которая гаснет через несколько минут. 1 использование.                                                        |
+| **5** | **Кольцо боли**         | Коснитесь раненого существа, чтобы перенести его раны на себя. (Обменяйте их потерянную СИЛ на свою.) **Перезарядка**: Носите кольцо, будучи полностью здоровым. Вы навсегда потеряете 1 СИЛ. _Мелочь_. |
+| **6** | **Горе браконьера**     | Сильно пахнущие стрелы (3 использования). Запах достаточно силен, чтобы легко отслеживать.                                                                                                              |

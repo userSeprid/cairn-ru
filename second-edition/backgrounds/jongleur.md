@@ -5,42 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Jongleur
+# Жонглер
 
-> What inspires the soul more than song, words, and spectacle? Why practice for years to master the arcane when you've already got real magic inside? 
+> Что вдохновляет душу больше, чем песня, слова и зрелище? Зачем годами практиковаться в освоении таинств, когда у вас уже есть настоящая магия внутри?
 
-## Names
+## Имена
 
-Jax, Selene, Baladria, Ada, Mort, Saylor, Tripp, Lantos, Echo, Jubilo   
+Джакс, Селена, Баладрия, Ада, Морт, Сейлор, Трипп, Лантос, Эхо, Джубило
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Costume
-- Simple Instrument (Pipes, Lute, etc.)
-- Lucky Jerkin (+1 Armor)
-- Sling (d6)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Костюм
+- Простой инструмент (флейта, лютня и т.д.)
+- Счастливый жакет (+1 броня)
+- Праща (d6)
 
-## What happened at your final performance? Roll 1d6:
+## Что произошло на вашем последнем выступлении? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                                                                        |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **1** | Despite your training in the deadly arts, an actor died and you were blamed. Take a light-weight **Rapier** (d6) and a false identity.                                                                                                                 |
-| **2** | The crowd loved your catchy tune about a noble and his romantic failings. The noble in question, not so much. Take the _Read Mind_ **Spellbook** and a warrant for your arrest. Read Mind: You can hear the surface thoughts of nearby creatures. _Long-term possession can cause the reader to mistake the thoughts of others as their own._                                                                        |
-| **3** | Your debut composition reduced the audience to a gibbering mess, murmuring of bright creatures descending from the night sky. Later you noticed that the notes resembled stellar constellations. Take a **Book On Astronomy**, and a lot of questions. |
-| **4** | You mocked a forgotten trickster god and were cursed for it. You speak only in perfect rhyme. Ironically, this has only made you more popular among your peers. Take a **Thesaurus** (20gp). Without it, you are _deprived_.               |
-| **5** | You were scarred in an on-stage accident. The crowd cheered, thinking it was part of the act. Take well-worn **Stage Mail** (1 Armor), a memorable scar, and a fear of applause.                                                                       |
-| **6** | Your respectable puppeteering skills were matched only by your mimicry. You were so good you were branded a witch (literally) and banished. Take an **Uncanny Hand-Puppet** and a **Rabbit Skull** (_petty_) that protects against charms.     |
+|       |                                                                                                                                                                                                                                                                                                                               |
+|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | Несмотря на ваше обучение смертоносным искусствам, актер погиб, и вас обвинили. Возьмите легкую **Рапиру** (d6) и фальшивую личность.                                                                                                                                                                                         |
+| **2** | Толпа обожала вашу запоминающуюся мелодию о дворянине и его любовных неудачах. Сам дворянин — не очень. Возьмите книгу заклинаний **Чтение мыслей** и ордер на ваш арест. Чтение мыслей: Вы слышите поверхностные мысли ближайших существ. _Долгое владение может привести к тому, что читатель примет мысли других за свои._ |
+| **3** | Ваша дебютная композиция свела публику с ума, они бормотали о ярких существах, спускающихся с ночного неба. Позже вы заметили, что ноты напоминали звездные созвездия. Возьмите **Книгу по астрономии** и множество вопросов.                                                                                                 |
+| **4** | Вы высмеяли забытого бога-трикстера и были прокляты. Вы говорите только в идеальных рифмах. По иронии, это только сделало вас популярнее среди сверстников. Возьмите **Тезаурус** (20зм). Без него вы _истощенны_.                                                                                                            |
+| **5** | Вы получили шрам в результате сценического несчастного случая. Толпа аплодировала, думая, что это часть шоу. Возьмите поношенную **Сценическую кольчугу** (1 броня), запоминающийся шрам и страх перед аплодисментами.                                                                                                        |
+| **6** | Ваши респектабельные навыки кукловода соперничали только с вашим умением подражать. Вы были так хороши, что вас заклеймили ведьмой (буквально) и изгнали. Возьмите **Жуткую ручную куклу** и **Кролчий череп** (_мелочь_), защищающий от чар.                                                                                 |
 
-## What trinket were you unable to leave behind? Roll 1d6:
+## Какую безделушку вы не смогли оставить? Бросьте 1d6:
 
-|       |                    |                                                                                                             |
-| ----- | ------------------ | ----------------------------------------------------------------------------------------------------------- |
-| **1** | **False Cuffs**    | Comfortable, realistic-looking cuffs. Only you know the trick to get out of them.                           |
-| **2** | **Pocket Theatre** | A set of small puppets and a folding stage. Good for quick distractions.                                    |
-| **3** | **Ghost Violin**   | A dark-gray violin that plays a haunting tune, mirrored by an invisible, distant twin.                      |
-| **4** | **Tragic Tales**   | Banned in proper company, this book becomes less bawdy and more harrowing towards the end. Worth **100gp**. |
-| **5** | **Mythos Mask**    | A plaster mask that allows one to take on a monster's countenance. Once it comes off, add a **Fatigue**.    |
-| **6** | **Rebreak Glass**  | A wine flute that can be broken multiple times, reforming after 24 hours. Makes a really loud noise.        |
+|       |                                 |                                                                                                                 |
+|-------|---------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| **1** | **Фальшивые наручники**         | Удобные, реалистично выглядящие наручники. Только вы знаете, как из них выбраться.                              |
+| **2** | **Карманный театр**             | Набор маленьких кукол и складная сцена. Хорош для быстрых отвлечений.                                           |
+| **3** | **Призрачная скрипка**          | Темно-серая скрипка, играющая жуткую мелодию, повторяемую невидимым дальним близнецом.                          |
+| **4** | **Трагические сказки**          | Запрещена в приличном обществе, эта книга становится менее похабной и более ужасающей к концу. Стоит **100зм**. |
+| **5** | **Маска мифов**                 | Гипсовая маска, позволяющая принять облик монстра. После снятия добавьте **Усталость**.                         |
+| **6** | **Многократно бьющееся стекло** | Винный бокал, который можно разбить несколько раз, восстанавливаясь через 24 часа. Издает очень громкий звук.   |

@@ -1,167 +1,167 @@
 ---
 layout: default
-title: Core Rules
-parent: Player's Guide
-grand_parent: Second Edition
+title: Основные правила
+parent: Руководство игрока
+grand_parent: Второе издание
 ---
 
-# Core Rules
+# Основные правила
 
-## Attributes
+## Атрибуты
 
-Each of the three **Attributes** are used in different circumstances. (See **Saves**, below.)
+Каждый из трёх **Атрибутов** используется в разных обстоятельствах. (См. **Спасброски** ниже.)
 
-- **Strength (STR)**: Used for saves requiring physical power, like lifting gates, bending bars, resisting poison, etc.
-- **Dexterity (DEX)**: Used for saves requiring poise, speed, reflexes, dodging, climbing, sneaking, balancing, etc.
-- **Willpower (WIL)**: Used for saves to persuade, deceive, interrogate, intimidate, charm, provoke, manipulate spells, etc.
+- **Сила (STR)**: Используется для спасбросков, требующих физической мощи, таких как поднятие ворот, сгибание прутьев, сопротивление яду и т.д.
+- **Ловкость (DEX)**: Используется для спасбросков, требующих равновесия, скорости, рефлексов, уклонения, лазания, скрытности, балансировки и т.д.
+- **Воля (WIL)**: Используется для спасбросков, связанных с убеждением, обманом, допросом, запугиванием, обаянием, провокацией, манипуляцией заклинаниями и т.д.
 
-## Saves
+## Спасброски
 
-- A save is a roll to avoid negative outcomes from risky choices. Characters roll a d20 and compare the results to the appropriate attribute. If they roll equal to or under that attribute, they succeed. Otherwise, they fail. A 1 is always a success, and a 20 is always a failure.
-- If two opponents are each trying to overcome the other, whoever is most at risk should save.
-- If two characters need to take an action together, whoever is most at risk should save (usually the character with the lowest relevant Attribute).
+- Спасбросок — это бросок для избежания негативных последствий рискованных действий. Персонажи бросают d20 и сравнивают результат с соответствующим атрибутом. Если результат равен или ниже значения атрибута, спасбросок успешен. В противном случае он провален. 1 всегда означает успех, а 20 — всегда провал.
+- Если два противника пытаются преодолеть друг друга, спасбросок должен сделать тот, кто находится в большей опасности.
+- Если два персонажа должны действовать вместе, спасбросок делает тот, кто находится в большей опасности (обычно персонаж с наименьшим значением соответствующего атрибута).
 
-## Healing & Recovery
+## Лечение и восстановление
 
-- Resting for a few moments and having a drink of water restores lost HP but may leave the party exposed. Bandages can stabilize a character that has taken critical damage.
-- Attribute loss (see **Critical Damage**) can usually be restored with a week's rest, facilitated by a healer or other appropriate source of expertise. 
-- Some healing services are free, while magical or more expedient means of recovery may come at a cost. 
+- Короткий отдых и глоток воды восстанавливают потерянные HP, но могут оставить группу уязвимой. Бинты могут стабилизировать персонажа, получившего критический урон.
+- Потеря атрибутов (см. **Критический урон**) обычно восстанавливается за неделю отдыха при помощи целителя или другого подходящего специалиста.
+- Некоторые услуги по лечению бесплатны, тогда как магические или более быстрые способы восстановления могут потребовать платы.
 
-## Deprivation & Fatigue
+## Истощение и усталость
 
-- A PC that lacks a crucial need (such as food or rest) is **Deprived**. Anyone **Deprived** for more than a day adds **Fatigue** to their inventory, one for each day. A **Deprived** PC cannot recover HP, Attributes, or item slots from **Fatigue**.
-- A PC may also be forced to add **Fatigue** after casting spells or due to events occurring in the fiction. Each Fatigue occupies one slot and lasts until the PC is able to recuperate (such as with a full night’s rest in a safe spot).
-- If a character is forced to add **Fatigue** to their inventory but they have no free slots, they must drop an item from their inventory.
+- Персонаж, лишённый жизненно важных потребностей (таких как еда или отдых), считается **Истощенным**. Если персонаж **Истощен** более одного дня, он добавляет **Усталость** в свой инвентарь, по одной за каждый день. **Истощенный** персонаж не может восстанавливать HP, атрибуты или ячейки инвентаря, занятые **Усталостью**.
+- Персонажу также может быть добавлена **Усталость** после произнесения заклинаний или из-за событий в игровом мире. Каждая **Усталость** занимает одну ячейку и длится, пока персонаж не сможет восстановиться (например, после полноценного ночного отдыха в безопасном месте).
+- Если персонажу нужно добавить **Усталость**, но у него нет свободных ячеек, он должен выбросить один предмет из инвентаря.
 
-## Armor
+## Броня
 
-- Before calculating damage to HP, subtract the target's **Armor** value from the result of damage rolls. 
-- Shields and similar armor provide a bonus defense (e.g. +1 Armor), but only while the item is held or worn. Some may also provide additional benefits, depending on the fiction.
-- A PC, NPC, or monster cannot have more than 3 Armor.  
+- Перед подсчётом урона по HP вычтите значение **Брони** цели из результата броска урона.
+- Щиты и подобная броня дают бонус к защите (например, +1 к броне), но только пока предмет держат или носят. Некоторые виды брони могут предоставлять дополнительные преимущества в зависимости от игрового мира.
+- У персонажа, NPC или монстра не может быть больше 3 единиц брони.
 
-## Reactions
+## Реакции
 
-When the PCs encounter an NPC whose reaction to the party is not obvious, the Warden may roll 2d6 and consult the following table:
+Когда персонажи встречают NPC, чья реакция на группу неочевидна, Хранитель может бросить 2d6 и обратиться к следующей таблице:
 
-|         |      |         |      |         |
-| :-----: | :--: | :-----: | :--: | :-----: |
-|    2    | 3-5  |   6-8   | 9-11 |   12    |
-| Hostile | Wary | Curious | Kind | Helpful |
+|            |            |            |             |          |
+|:----------:|:----------:|:----------:|:-----------:|:--------:|
+|     2      |    3-5     |    6-8     |    9-11     |    12    |
+| Враждебная | Осторожная | Любопытная | Дружелюбная | Полезная |
 
-## Morale
+## Мораль
 
-- Enemies must pass a WIL save to avoid fleeing when they take their first casualty and again when they lose half their number. 
-- Some groups may use their leader's WIL in place of their own. Lone foes must save when they're reduced to 0 HP. 
-- Morale does not affect PCs.
+- Враги должны пройти спасбросок Воли, чтобы не сбежать, когда получают первую потерю и снова, когда теряют половину своих сил.
+- Некоторые группы могут использовать значение Воли своего лидера вместо своего. Одиночные враги делают спасбросок, когда их HP падает до 0.
+- Мораль не влияет на персонажей игроков.
 
-## Hirelings
+## Наёмники
 
-- Adventuring parties can recruit hirelings, relying on their unique skills, knowledge, and training to aid in expeditions.  
-- To create a hireling, choose an appropriate role from the [Hirelings](/second-edition/players-guide/marketplace#hirelings-per-day) table in the Marketplace. Roll 3d6 for each attribute and 1d6 for their HP. Give them **equipment** appropriate to their station, then roll on the Character Traits tables to further flesh them out.
-- Alternatively, choose an appropriate [**background**](/second-edition/players-guide/character-creation#backgrounds) and **name** from the [Character Creation](/second-edition/players-guide/character-creation) guide. Roll (or choose from) the tables for that background. Then roll for Rations, Gold Pieces, Attributes, HP, and age. 
+- Группы искателей приключений могут нанимать наёмников, полагаясь на их уникальные навыки, знания и подготовку для помощи в экспедициях.
+- Чтобы создать наёмника, выберите подходящую роль из таблицы [Наёмники](/second-edition/players-guide/marketplace#hirelings-per-day) в разделе Рынок. Бросьте 3d6 для каждого атрибута и 1d6 для их HP. Дайте им **снаряжение**, соответствующее их роли, затем бросьте кубик на таблицах Черт персонажа, чтобы дополнить их описание.
+- В качестве альтернативы выберите подходящее [**происхождение**](/second-edition/players-guide/character-creation#backgrounds) и **имя** из руководства [Создание персонажа](/second-edition/players-guide/character-creation). Бросьте кубик (или выберите) на таблицах для этого происхождения. Затем определите рацион, золотые монеты, атрибуты, HP и возраст.
 
-## Die of Fate  
+## Кубик судьбы
 
-- Optionally, roll 1d6 whenever the outcome of an event is uncertain or to simulate an element of randomness and chance.
-- A roll of 4 or more generally favors the PCs, while a roll of 3 or under usually means bad luck for the PCs.
+- При желании бросьте 1d6, когда исход события неопределён или для имитации элемента случайности.
+- Результат 4 и выше обычно благоприятен для персонажей, а 3 и ниже обычно означает неудачу.
 
-## Combat
+## Бой
 
-### Rounds
+### Раунды
 
-- A **Round** is roughly ten seconds of in-game time and and proceeds with each side taking turns. Each round starts with any PC that is able to act, followed by their opponents. _The result of each side's actions occur simultaneously_. 
-- During the _first round of combat_, each PC must make a DEX save in order to act. Special circumstances, abilities, items, or skills may negate this requirement. PCs that fail their save _lose their turn_ for this round.
-- Their opponents then take their turn, and the first round ends. The next round begins with the PCs taking their turn, followed by their opponents, and so on until combat has ended with one side defeated or fled.
+- **Раунд** длится примерно десять секунд игрового времени, и стороны действуют по очереди. Каждый раунд начинается с действий персонажей, способных действовать, затем ходят их противники. _Результаты действий обеих сторон происходят одновременно_.
+- В _первом раунде боя_ каждый персонаж должен пройти спасбросок Ловкости, чтобы действовать. Особые обстоятельства, способности, предметы или навыки могут отменить это требование. Персонажи, провалившие спасбросок, _теряют свой ход_ в этом раунде.
+- Затем ходят их противники, и первый раунд заканчивается. Следующий раунд начинается с хода персонажей, за которыми следуют противники, и так далее, пока бой не завершится победой одной из сторон или бегством.
 
-### Actions
+### Действия
 
-On their turn, a character may move up to 40ft and take up to one action. This may be casting a spell, attacking, moving for a second time, or some other reasonable action. Each round, the PCs declare what they are doing before dice are rolled. If a character attempts something risky, the Warden calls for a save for appropriate players or NPCs. 
+В свой ход персонаж может переместиться на расстояние до 40 футов и совершить одно действие. Это может быть произнесение заклинания, атака, повторное перемещение или другое разумное действие. В каждом раунде персонажи объявляют, что они делают, до того, как будут брошены кубики. Если персонаж пытается сделать что-то рискованное, Хранитель требует спасбросок для соответствующих игроков или NPC.
 
-### Attacking & Damage
+### Атака и урон
 
-- The attacker rolls their weapon die and subtracts the target's armor, then deals the remaining total to their opponent's HP. Attacks in combat automatically hit.
-- If multiple attackers target the same foe, roll all damage dice and keep the single highest result. All actions are declared before being resolved.
-- If an attack would take a PC's HP exactly to 0, refer to the [Scars](#scars-table) table to see how they are uniquely impacted.
+- Атакующий бросает кубик урона своего оружия, вычитает броню цели, а затем наносит оставшийся урон по HP противника. Атаки в бою автоматически попадают.
+- Если несколько атакующих целятся в одного врага, бросьте все кубики урона и оставьте наивысший результат. Все действия объявляются до их разрешения.
+- Если атака доводит HP персонажа ровно до 0, обратитесь к таблице [Шрамы](#таблица-шрамов), чтобы узнать, как это уникально влияет на персонажа.
 
-### Attack Modifiers
+### Модификаторы атаки
 
-- If fighting from a position of weakness (such as through cover or with bound hands), the attack is _Impaired_, and the attacker must roll 1d4 damage regardless of the attacks damage die. Unarmed attacks always do d4 damage.
-- If fighting from a position of advantage (such as against a helpless foe or through a daring maneuver), the attack is _Enhanced_, allowing the attacker to roll 1d12 damage instead of their normal die.
-- Attacks with the _Blast_ quality affect all targets in the noted area, rolling separately for each affected character. This can be anything from explosions to a dragon’s breath or the impact of a meteorite. If unsure how many targets can be affected, _roll the related damage die for a result_.
-- If attacking with two weapons at the same time, roll both damage dice and keep the single highest result (denoted with a plus symbol, e.g. d8+d8).
+- Если атака проводится из слабой позиции (например, из укрытия или со связанными руками), она считается _ослабленной_, и атакующий должен бросить 1d4 урона независимо от кубика урона атаки. Безоружные атаки всегда наносят d4 урона.
+- Если атака проводится из выгодной позиции (например, против беспомощного врага или через смелый манёвр), она считается _усиленной_, позволяя атакующему бросить 1d12 урона вместо обычного кубика.
+- Атаки с качеством _Взрыв_ поражают всех целей в указанной области, бросая кубик отдельно для каждого поражённого персонажа. Это может быть что угодно, от взрывов до дыхания дракона или удара метеорита. Если неясно, сколько целей может быть поражено, _бросьте соответствующий кубик урона для результата_.
+- При атаке двумя оружиями одновременно бросьте оба кубика урона и оставьте наивысший результат (обозначается символом плюс, например, d8+d8).
 
-### Critical Damage
+### Критический урон
 
-- Damage that reduces a target's HP below zero is subtracted _from their STR_ by the amount of damage remaining. The target must then immediately make a STR save to avoid taking **Critical Damage**, using their _new STR score_. On a success, the target is still in the fight (albeit with a lower STR score) and must continue to make critical damage saves when incurring damage.
-- Any PC that suffers Critical Damage cannot do anything but crawl weakly, grasping for life. If given aid (such as bandages), they will stabilize. If left untreated, they die within the hour. NPCs and monsters that fail a Critical Damage save are considered dead, per the **Warden's** discretion. Additionally, some enemies will have special abilities or effects that are triggered when their target fails a critical damage save. 
+- Урон, который снижает HP цели ниже нуля, вычитается _из её Силы_ на оставшуюся величину урона. Цель должна немедленно сделать спасбросок Силы, чтобы избежать **Критического урона**, используя _новое значение Силы_. При успехе цель остаётся в бою (хотя с пониженной Силой) и должна продолжать делать спасброски на критический урон при получении урона.
+- Любой персонаж, получивший критический урон, не может ничего делать, кроме как слабо ползти, цепляясь за жизнь. Если ему окажут помощь (например, бинты), он стабилизируется. Без лечения он умирает в течение часа. NPC и монстры, провалившие спасбросок на критический урон, считаются мёртвыми по усмотрению **Хранителя**. Кроме того, некоторые враги могут иметь особые способности или эффекты, которые активируются, когда их цель проваливает спасбросок на критический урон.
 
-### Attribute Loss
+### Потеря атрибутов
 
-- If a PC takes damage outside of combat, they should instead receive damage to an Attribute, typically STR.
-- If a PC's STR is reduced to 0, they die. If their DEX is reduced to 0, they are paralyzed. If their WIL is reduced to 0, they are delirious. Complete DEX and WIL loss renders the character unable to act until they are restored through extended rest or by extraordinary means.
+- Если персонаж получает урон вне боя, он вместо этого теряет значение атрибута, обычно Силы.
+- Если Сила персонажа падает до 0, он умирает. Если Ловкость падает до 0, он парализован. Если Воля падает до 0, он впадает в бред. Полная потеря Ловкости или Воли делает персонажа неспособным действовать, пока атрибуты не восстановятся через длительный отдых или исключительные средства.
 
-### Character Death
+### Смерть персонажа
 
-- When a character dies, the player should create a new character or take control of a hireling. They immediately join the party in order to reduce downtime.
+- Когда персонаж умирает, игрок должен создать нового персонажа или взять под контроль наёмника. Они немедленно присоединяются к группе, чтобы сократить время простоя.
 
-### Detachments
+### Отряды
 
-- Large groups of similar combatants fighting together are treated as a single _Detachment_. When a _detachment_ takes **Critical Damage**, it is routed or significantly weakened. When it reaches 0 STR, it is destroyed.
-- Attacks against detachments by individuals are _impaired_ (excluding _blast_ damage). Attacks against individuals by detachments are _enhanced_ and deal _blast_ damage.
+- Большие группы похожих бойцов, сражающихся вместе, считаются единым _Отрядом_. Когда _отряд_ получает **Критический урон**, он разбит или значительно ослаблен. Когда его Сила падает до 0, он уничтожен.
+- Атаки против отрядов отдельными бойцами _ослаблены_ (за исключением урона _взрыва_). Атаки отрядов против отдельных бойцов _усилены_ и наносят урон _взрыва_.
 
-### Retreat
+### Отступление
 
-- Running away from a dire situation always requires a successful DEX save, as well as a safe destination to run to.
+- Бегство из опасной ситуации всегда требует успешного спасброска Ловкости, а также безопасного места, куда можно убежать.
 
-### Ranged Attacks
+### Дальний бой
 
-- Ranged weapons can target any enemy near enough to see the whites of their eyes. Attacks against especially distant targets are _Impaired_.
-- Ammunition is not tracked unless otherwise specified. 
+- Дальний бой возможен против врагов, достаточно близких, чтобы видеть белки их глаз. Атаки на особо удалённые цели _ослаблены_.
+- Боеприпасы не отслеживаются, если не указано иное.
 
-## Scars
+## Таблица шрамов
 
-If damage to a PC would reduce their HP to exactly 0, look up the result on the table below based on the _amount of HP lost in the attack_. For example, if a PC went from 3 HP to 0 HP, they would look at entry #3 (Walloped). 
+Если урон снижает HP персонажа ровно до 0, найдите результат в таблице ниже, основываясь на _количестве потерянных HP в атаке_. Например, если персонаж перешёл с 3 HP на 0 HP, смотрите пункт №3 (Сокрушённый удар).
 
-### Scars Table
+### Таблица шрамов
 
-|             |                                                                                                                                                                                                                           |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **HP Lost** | **Result**                                                                                                                                                                                                                |
-| 1           | Lasting Scar: Roll 1d6. 1: Neck, 2: Hands, 3: Eye, 4: Chest, 5: Legs, 6: Ear. Roll 1d6. If the total is higher than your max HP, take the new result.                                                                     |
-| 2           | Rattling Blow: You’re disoriented and shaken. Describe how you refocus. Roll 1d6. If the total is higher than your max HP, take the new result.                                                                           |
-| 3           | Walloped: You’re sent flying and land flat on your face, winded. You are deprived until you rest for a few hours. Then, roll 1d6. Add that amount to your max HP.                                                         |
-| 4           | Broken Limb: Roll 1d6. 1-2: Leg, 3-4: Arm, 5: Rib, 6: Skull. Once mended, roll 2d6. If the total is higher than your max HP, take the new result.                                                                         |
-| 5           | Diseased: You’re afflicted with a gross, uncomfortable infection. When you get over it, roll 2d6. If the total is higher than your max HP, take the new result.                                                           |
-| 6           | Reorienting Head Wound: Roll 1d6. 1-2: STR, 3-4: DEX, 5-6: WIL. Roll 3d6. If the total is higher than your current attribute, take the new result.                                                                        |
-| 7           | Hamstrung: You can barely move until you get serious help and rest. After recovery, roll 3d6. If the total is higher than your max DEX, take the new result.                                                              |
-| 8           | Deafened: You cannot hear anything until you find extraordinary aid. Regardless, make a WIL save. If you pass, increase your max WIL by 1d4.                                                                              |
-| 9           | Re-brained: Some hidden part of your psyche is knocked loose. Roll 3d6. If the total is higher than your max WIL, take the new result.                                                                                    |
-| 10          | Sundered: An appendage is torn off, crippled, or useless. (The Warden will tell you which.) Then make a WIL save. If you pass, increase your max WIL by 1d6.                                                                |
-| 11          | Mortal Wound: You are deprived and out of action. You die in one hour unless healed. Upon recovery, roll 2d6. Take the new result as your max HP.                                                                         |
-| 12          | Doomed: Death seemed ever so close, but somehow you survived. If your next save against critical damage is a fail, you die horribly. If you pass, roll 3d6. If the total is higher than your max HP, take the new result. |
+|                   |                                                                                                                                                                                                                                                                  |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Потерянные HP** | **Результат**                                                                                                                                                                                                                                                    |
+| 1                 | Постоянный шрам: Бросьте 1d6. 1: Шея, 2: Руки, 3: Глаз, 4: Грудь, 5: Ноги, 6: Ухо. Бросьте 1d6. Если сумма выше вашего максимального HP, возьмите новый результат.                                                                                               |
+| 2                 | Ошеломляющий удар: Вы дезориентированы и потрясены. Опишите, как вы приходите в себя. Бросьте 1d6. Если сумма выше вашего максимального HP, возьмите новый результат.                                                                                            |
+| 3                 | Сокрушённый удар: Вас отбрасывает назад, и вы падаете лицом вниз, задыхаясь. Вы истощенны до тех пор, пока не отдохнёте несколько часов. Затем бросьте 1d6. Добавьте это количество к вашему максимальному HP.                                                   |
+| 4                 | Сломанная конечность: Бросьте 1d6. 1-2: Нога, 3-4: Рука, 5: Ребро, 6: Череп. После восстановления бросьте 2d6. Если сумма выше вашего максимального HP, возьмите новый результат.                                                                                |
+| 5                 | Заражение: Вас поражает мерзкая, неприятная инфекция. Когда вы её преодолеете, бросьте 2d6. Если сумма выше вашего максимального HP, возьмите новый результат.                                                                                                   |
+| 6                 | Травма головы: Бросьте 1d6. 1-2: Сила, 3-4: Ловкость, 5-6: Воля. Бросьте 3d6. Если сумма выше текущего значения атрибута, возьмите новый результат.                                                                                                              |
+| 7                 | Подрезанные сухожилия: Вы едва можете двигаться, пока не получите серьёзную помощь и отдых. После восстановления бросьте 3d6. Если сумма выше вашего максимального значения Ловкости, возьмите новый результат.                                                  |
+| 8                 | Оглохший: Вы ничего не слышите, пока не найдёте исключительную помощь. В любом случае сделайте спасбросок Воли. При успехе увеличьте максимальное значение Воли на 1d4.                                                                                          |
+| 9                 | Повреждённый разум: Какая-то скрытая часть вашей психики выбита. Бросьте 3d6. Если сумма выше вашего максимального значения Воли, возьмите новый результат.                                                                                                      |
+| 10                | Отсечённая конечность: Конечность оторвана, искалечена или бесполезна. (Хранитель скажет, какая именно.) Затем сделайте спасбросок Воли. При успехе увеличьте максимальное значение Воли на 1d6.                                                                 |
+| 11                | Смертельная рана: Вы истощенны и выведены из строя. Вы умираете через час, если не будете исцелены. После восстановления бросьте 2d6. Возьмите новый результат как ваше максимальное HP.                                                                         |
+| 12                | Обречённый: Смерть казалась так близко, но вы каким-то образом выжили. Если ваш следующий спасбросок против критического урона провален, вы умираете ужасной смертью. При успехе бросьте 3d6. Если сумма выше вашего максимального HP, возьмите новый результат. |
 
-## Magic
+## Магия
 
-### Spellbooks 
+### Книги заклинаний
 
-- **Spellbooks** contain a single spell and take up one slot. They cannot be easily transcribed or created; instead they are recovered from places like tombs, dungeons, and manors.
-- Spellbooks sometimes display unusual properties or limitations, such as producing a foul or unearthly smell when opened, possessing an innate intelligence, or being legible only when held in moonlight.
-- Spellbooks will attract the attention of those who seek the arcane power within, and it is considered dangerous to display them openly.
+- **Книги заклинаний** содержат одно заклинание и занимают одну ячейку. Их нельзя легко переписать или создать; они добываются в таких местах, как гробницы, подземелья и поместья.
+- Книги заклинаний иногда обладают необычными свойствами или ограничениями, например, издают неприятный или неземной запах при открытии, обладают собственным разумом или читаются только при свете луны.
+- Книги заклинаний привлекают внимание тех, кто жаждет их магической силы, и считается опасным открыто их демонстрировать.
 
-### Casting Spells
+### Произнесение заклинаний
 
-- Anyone can cast a spell by holding a Spellbook in both hands and reading its contents aloud. They must then add a **Fatigue** to inventory. 
-- Given time and safety, PCs can _enhance_ a spell's impact (e.g., affecting multiple targets, increasing its power, etc.) without any additional cost. 
-- If the PC is _deprived_ or in danger (such as during combat), the Warden may require a PC to make a WIL save to avoid any ill-effects from casting the spell. Consequences of failure are on par with the intended effect and may result in added **Fatigue**, the destruction of the Spellbook, injury, and even death.
+- Любой может произнести заклинание, держа Книгу заклинаний обеими руками и читая её содержимое вслух. После этого нужно добавить **Усталость** в инвентарь.
+- При наличии времени и безопасности персонажи могут _усилить_ эффект заклинания (например, поражая несколько целей, увеличивая мощь и т.д.) без дополнительных затрат.
+- Если персонаж _истощен_ или находится в опасности (например, во время боя), Хранитель может потребовать спасбросок Воли, чтобы избежать негативных эффектов от произнесения заклинания. Последствия провала соответствуют предполагаемому эффекту и могут включать дополнительную **Усталость**, уничтожение Книги заклинаний, травмы и даже смерть.
 
-### Scrolls
+### Свитки
 
-**Scrolls** are similar to Spellbooks, however:
+**Свитки** похожи на Книги заклинаний, но:
 
-- They are _petty_.
-- They do not cause **Fatigue**.
-- They disappear after one use.
+- Они _мелкие_.
+- Не вызывают **Усталость**.
+- Исчезают после одного использования.
 
-### Relics
+### Реликвии
 
-**Relics** are items imbued with a magical spell or power. They do not cause Fatigue. Relics usually have limited use, as well as a **Recharge** condition.
+**Реликвии** — это предметы, наделённые магическим заклинанием или силой. Они не вызывают Усталость. Реликвии обычно имеют ограниченное число использований и условие **Перезарядки**.

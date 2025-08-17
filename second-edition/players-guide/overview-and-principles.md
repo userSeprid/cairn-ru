@@ -1,138 +1,138 @@
 ---
 layout: default
-title: Overview & Principles
-parent: Player's Guide
-grand_parent: Second Edition
+title: Обзор и принципы
+parent: Руководство игрока
+grand_parent: Второе издание
 ---
 
-# Overview & Principles
+# Обзор и принципы
 
-## Overview
+## Обзор
 
-### Neutrality
+### Нейтралитет
 
-The Warden's role is to act as a neutral arbiter and portray the rules, situations, non-player characters (NPCs), and narrative clearly.
+Роль Хранителя — быть нейтральным арбитром и ясно описывать правила, ситуации, неигровых персонажей (NPC) и повествование.
 
-### Classless
+### Бесклассовая система
 
-A character's role or skills are not limited by a single class. Instead, the equipment they carry and their experiences define their specialty.
+Роль или навыки персонажа не ограничены одним классом. Вместо этого их специализация определяется экипировкой, которую они носят, и их опытом.
 
-### Death
+### Смерть
 
-Characters may be powerful, but they are also vulnerable to harm in its many forms. Death is always around the corner, but it is never random or without warning.
+Персонажи могут быть могущественными, но они также уязвимы к вреду во всех его проявлениях. Смерть всегда рядом, но она никогда не бывает случайной или без предупреждения.
 
-### Fiction First
+### Приоритет нарратива
 
-Dice do not always reflect an obstacle's difficulty or its outcome. Instead, success and failure are based on in-world elements and arbitrated by the Warden in dialogue with the players.
+Кубики не всегда отражают сложность препятствия или его исход. Вместо этого успех или неудача зависят от элементов игрового мира и определяются Хранителем в диалоге с игроками.
 
-### Growth
+### Развитие
 
-Characters are changed through in-world advancement, gaining new skills and abilities by surviving dangerous events and overcoming obstacles.
+Персонажи изменяются через прогресс в игровом мире, приобретая новые навыки и способности, выживая в опасных событиях и преодолевая препятствия.
 
-### Player Choice
+### Выбор игрока
 
-Players should always understand the reasons behind the choices they've made, and information about potential risks should be provided freely and frequently.
+Игроки должны всегда понимать причины своих решений, а информация о потенциальных рисках должна предоставляться свободно и часто.
 
-### Principles
+### Принципы
 
-The Warden and the players each have guidelines that help foster a specific play experience defined by critical thinking, exploration, and an emergent narrative.
+Хранитель и игроки следуют рекомендациям, которые способствуют созданию игрового опыта, основанного на критическом мышлении, исследовании и формирующемся повествовании.
 
-### Shared Objectives
+### Общие цели
 
-Players trust one another to engage with the shared setting, character goals, and party challenges. Therefore the party is typically working together towards a common goal, as a team.
+Игроки доверяют друг другу в взаимодействии с общим миром, целями персонажей и вызовами для группы. Поэтому отряд обычно работает вместе ради общей цели, как команда.
 
-## Principles for Players
+## Принципы для игроков
 
-### Agency
+### Свобода действий
 
-- Attributes and related saves do not define your character. They are tools.
-- Don't ask only what your character would do; ask what you would do, too.
-- Be creative with your intuition, items, and connections.
+- Атрибуты и связанные с ними спасброски не определяют вашего персонажа. Это инструменты.
+- Не спрашивайте только, что бы сделал ваш персонаж; спрашивайте также, что бы сделали вы.
+- Будьте креативны, используя свою интуицию, предметы и связи.
 
-### Teamwork
+### Командная работа
 
-- Seek consensus from the other players before barreling forward.
-- Stay on the same page about goals and limits, respecting each other and accomplishing more as a group than alone.
+- Добивайтесь согласия с другими игроками, прежде чем действовать напролом.
+- Будьте на одной волне в отношении целей и ограничений, уважайте друг друга и достигайте большего вместе, чем в одиночку.
 
-### Exploration
+### Исследование
 
-- Asking questions and listening to detail is more useful than any stats, items, or skills you have.
-- Take the Warden's description without suspicion, but don't shy away from seeking more information.
-- There is no single correct way forward.
+- Задавать вопросы и внимательно слушать детали полезнее, чем любые характеристики, предметы или навыки.
+- Принимайте описание Хранителя без подозрений, но не бойтесь запрашивать больше информации.
+- Нет единственно верного пути вперед.
 
-### Talking
+### Диалог
 
-- Treat NPCs as if they were real people, and rely on your curiosity to safely gain information and solve problems.
-- You'll find that most people are interesting and will want to talk things through before getting violent.
+- Относитесь к NPC как к реальным людям и полагайтесь на свое любопытство, чтобы безопасно получать информацию и решать проблемы.
+- Вы обнаружите, что большинство людей интересны и захотят обсудить вопросы, прежде чем прибегать к насилию.
 
-### Caution
+### Осторожность
 
-- Fighting is a choice and rarely a wise one; consider whether violence is the best way to achieve your goals.
-- Try to stack the odds in your favor, and retreat when things seem unfavorable.
+- Бой — это выбор, и редко он является мудрым; подумайте, действительно ли насилие — лучший способ достичь ваших целей.
+- Старайтесь склонить шансы в свою пользу и отступайте, когда ситуация кажется неблагоприятной.
 
-### Planning
+### Планирование
 
-- Think of ways to avoid your obstacles through reconnaissance, subtlety, and fact-finding.
-- Do some research, and ask around about your objectives.
+- Ищите способы обойти препятствия с помощью разведки, хитрости и сбора фактов.
+- Проведите исследование и расспросите о ваших целях.
 
-### Ambition
+### Амбиции
 
-- Set goals, and use your meager means to take steps forward.
-- Expect nothing. Earn your reputation.
-- Keep things moving forward, and play to see what happens.
+- Ставьте цели и используйте свои скромные ресурсы, чтобы двигаться вперед.
+- Ничего не ждите даром. Заслужите свою репутацию.
+- Продолжайте двигаться вперед и играйте, чтобы увидеть, что произойдет.
 
-## Principles for Wardens
+## Принципы для Хранителей
 
-### Information
+### Информация
 
-- Provide useful information about the game world as the characters explore it.
-- Players do not need to roll dice to learn about their circumstances.
-- Be helpful and direct with your answers to their questions.
-- Respond honestly, describe consistently, and always let them know they can keep asking questions.
+- Предоставляйте полезную информацию о игровом мире по мере его исследования персонажами.
+- Игрокам не нужно бросать кубики, чтобы узнать о своем окружении.
+- Будьте полезны и прямолинейны в ответах на их вопросы.
+- Отвечайте честно, описывайте последовательно и всегда напоминайте, что они могут продолжать задавать вопросы.
 
-### Difficulty
+### Сложность
 
-- Default to context and realism rather than numbers and mechanics.
-- If something the players want to do is sincerely impossible, no roll will allow them to do it.
-- Is what the player describes and how they leverage the situation sensible? Let it happen.
-- Saves cover a great deal of uncertain situations and are often all that is necessary for risky actions.
+- Ориентируйтесь на контекст и реализм, а не на числа и механики.
+- Если то, что хотят сделать игроки, действительно невозможно, никакой бросок не позволит этого добиться.
+- Разумно ли то, что описывает игрок, и как он использует ситуацию? Позвольте этому случиться.
+- Спасброски покрывают множество неопределенных ситуаций и часто являются всем, что нужно для рискованных действий.
 
-### Preparation
+### Подготовка
 
-- The game world is organic, malleable and random. It intuits and makes sharp turns.
-- Use random tables and generators to develop situations, not stories or plots.
-- NPCs remember what the PCs say and do, and how they affect the world.
-- NPCs don't want to die. Infuse their own self-interest and will to live into every personality.
+- Игровой мир органичен, податлив и случаен. Он интуитивно реагирует и резко меняется.
+- Используйте случайные таблицы и генераторы для создания ситуаций, а не историй или сюжетов.
+- NPC помнят, что говорят и делают персонажи, и как они влияют на мир.
+- NPC не хотят умирать. Вкладывайте в каждую личность их собственные интересы и волю к жизни.
 
-### Narrative Focus
+### Нарративный фокус
 
-- Emergent experience of play is what matters, not math or character abilities. Give the players weapon trainers and personal quests to facilitate improvement and specialization.
-- Pay attention to the needs and wants of the players, then put realistic opportunities in their path.
-- A dagger to your throat will kill you, regardless of your expensive armor and impressive training.
+- Важна возникающая в процессе игры история, а не математика или способности персонажей. Давайте игрокам наставников по оружию и личные квесты, чтобы способствовать улучшению и специализации.
+- Обращайте внимание на потребности и желания игроков, затем предоставляйте реалистичные возможности на их пути.
+- Кинжал у горла убьет вас, независимо от дорогих доспехов и впечатляющей подготовки.
 
-### Danger
+### Опасность
 
-- The game world produces real risk of pain and death for the player characters.
-- Telegraph serious danger to players when it is present. The more dangerous, the more obvious.
-- Put traps in plain sight and let the players take time to figure out a solution.
-- Give players opportunities to solve problems and interact with the world.
+- Игровой мир создает реальный риск боли и смерти для персонажей игроков.
+- Явно сигнализируйте о серьезной опасности, когда она присутствует. Чем опаснее, тем очевиднее.
+- Размещайте ловушки на виду и дайте игрокам время найти решение.
+- Предоставляйте игрокам возможности решать проблемы и взаимодействовать с миром.
 
-### Treasure
+### Сокровища
 
-- A Treasure is specific to the environment from where it is recovered. It tells a story.
-- Treasure is highly valuable, almost always bulky, and rarely useful beyond its worth and prestige.
-- Relics are not Treasure, though they are useful and interesting.
-- Use Treasure as a lure to exotic locations under the protection of intimidating foes.
+- Сокровище уникально для окружения, из которого оно добыто. Оно рассказывает историю.
+- Сокровища очень ценны, почти всегда громоздки и редко полезны, кроме их стоимости и престижа.
+- Реликвии — это не сокровища, хотя они полезны и интересны.
+- Используйте сокровища как приманку для экзотических мест, охраняемых устрашающими врагами.
 
-### Choice
+### Выбор
 
-- Give players a solid choice to force outcomes when the situation lulls.
-- Use binary "so, A or B?" responses when their intentions are vague.
-- Work together using this conversational method to keep the game moving.
-- Ensure that the player character's actions leave their mark on the game world.
+- Давайте игрокам четкий выбор, чтобы подтолкнуть к действиям, когда ситуация застаивается.
+- Используйте бинарные вопросы «итак, А или Б?» в ответах, если их намерения неясны.
+- Работайте вместе, используя этот разговорный метод, чтобы игра продолжала двигаться.
+- Убедитесь, что действия персонажей игроков оставляют след в игровом мире.
 
-### Die of Fate
+### Кубик судьбы
 
-- Occasionally you will want an element of randomness (e.g. the weather, unique character knowledge, etc.).
-- In these situations, roll 1d6. A roll of 4 or more generally favors the players.
-- A roll of 3 or under tends to mean bad luck for the PCs or their allies.
+- Иногда вам понадобится элемент случайности (например, погода, уникальные знания персонажа и т.д.).
+- В таких ситуациях бросайте 1d6. Результат 4 или выше обычно благоприятен для игроков.
+- Результат 3 или ниже обычно означает неудачу для персонажей или их союзников.

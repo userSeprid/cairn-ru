@@ -5,42 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Prowler
+# Охотник
 
-> You are a specter in the night, a fleeting shadow that slips by its prey, unseen. Each kill is a test of cunning and animal determination, a contest between life and death. You know that one day you will lose. You look forward to it. 
+> Вы — призрак в ночи, мимолетная тень, скользящая мимо добычи незамеченной. Каждое убийство — это испытание хитрости и звериной решимости, соревнование между жизнью и смертью. Вы знаете, что однажды проиграете. И ждете этого.
 
-## Names
+## Имена
 
-Winda, Brielle, Theron, Chayse, Nuja, Dev, Raven, Arawan, Sable, Baruani
+Винда, Бриель, Терон, Чейс, Нуджа, Дев, Равен, Араван, Сейбл, Баруани
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Tarp
-- Boiled Leather (1 Armor)
-- Short Sword (d6)
-- Spring-Loaded trap (4 STR damage)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Брезент
+- Вареная кожа (1 броня)
+- Короткий меч (d6)
+- Пружинный капкан (4 урона СИЛ)
 
-## What did you last hunt? Roll 1d6:
+## Что вы охотились в последний раз? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                                                           |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | A _mock firefly_, baiting water carriers with its glowing lure. Take an **Alchemical Limb** (d8, _petty_ when worn) to replace the one it tore off and an **Oil Can** (6 uses). The limb is immune to heat and poison. Needs to be oiled daily. |
-| **2** | An _ice nettle_, trapping and draining sheep. You lost your commission when the fungus you introduced killed half the flock. Take a **Rime Seed** (1 use). It freezes any body of water, no matter the size. Don't eat it.                |
-| **3** | A _silver marsh crawler_ that killed someone close to you. You now carry its **Tooth** (_petty_) on a chain around your neck as a warning to others of its kind. _The tooth hums softly when something is stalking you_.                  |
-| **4** | A malicious _forest spirit_ that poisoned a homestead. You saved a **Heartseed** from the roots of a dying tree. (Plant it to create a new forest.) Also, take **Iron Bracers** (+1 Armor, _bulky_).                                        |
-| **5** | A _hollow wolf_ that had been frightening travelers. You took pity on the half-starved creature and nursed it back to health. Now it is loyal to you unto death. It is also a great tunneler. 5 HP, 11 STR, 13 DEX, 8 WIL, teeth (d6).  |
-| **6** | An _azure warbler_. The gametes attract a sizeable profit, if properly extracted. You succeeded but left its nest to the wolves. Take a **Paring Knife** (d6), **an extra 20gp**, and a pang of regret.                                  |                                                               |
+|       |                                                                                                                                                                                                                                                                           |
+|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | _Ложный светлячок_, заманивающий водоносов своим светящимся приманкой. Возьмите **Алхимическую конечность** (d8, _мелочь_ при ношении) на замену оторванной и **Масляную канистру** (6 использований). Конечность невосприимчива к жару и яду. Требует ежедневной смазки. |
+| **2** | _Ледяная крапива_, ловящая и иссушающая овец. Вы потеряли заказ, когда введенный вами грибок убил половину стада. Возьмите **Семя инея** (1 использование). Замораживает любой водоем, независимо от размера. Не ешьте его.                                               |
+| **3** | _Серебряный болотный ползун_, убивший близкого вам человека. Теперь вы носите его **Зуб** (_мелочь_) на цепочке на шее как предупреждение другим его сородичам. _Зуб тихо гудит, когда что-то вас выслеживает_.                                                           |
+| **4** | Злобный _лесной дух_, отравивший усадьбу. Вы спасли **Сердцесемя** из корней умирающего дерева. (Посадите его, чтобы создать новый лес.) Также возьмите **Железные наручи** (+1 броня, _громоздкие_).                                                                     |
+| **5** | _Пустой волк_, пугавший путешественников. Вы пожалели полуголодное существо и выходили его. Теперь оно преданно вам до смерти. Также отличный землекоп. 5 ОЗ, 11 СИЛ, 13 ЛОВ, 8 ВОЛ, зубы (d6).                                                                           |
+| **6** | _Лазурный певун_. Гаметы приносят хорошую прибыль, если правильно извлечены. Вы преуспели, но оставили его гнездо волкам. Возьмите **Нож для чистки** (d6), **дополнительные 20зм** и чувство сожаления.                                                                  |
 
-## What tool is always in your pack? Roll 1d6:
+## Какой инструмент всегда в вашем рюкзаке? Бросьте 1d6:
 
-|       |                       |                                                                                                     |
-| ----- | --------------------- | --------------------------------------------------------------------------------------------------- |
-| **1** | **Fermented Spirits** | Keeps you warm at the best of times and as an explosive at the worst. 3 Uses.                       |
-| **2** | **Trail Shaker**      | A noisy instrument that reveals nearby trails, even when deeply hidden.                             |
-| **3** | **Drowse Balm**       | A wax bar. If boiled in water, the steam acts as a soporific agent.                                 |
-| **4** | **Spike and Cord**    | For traversing difficult terrain or for creating makeshift traps and structures.      |
-| **5** | **Iron Rattle**       | A noisemaker for distracting or scaring your quarry. Sounds convincingly like a snake.              |
-| **6** | **Hardening Glue**    | Makes any flat material (cloth, leather, sand) as hard as stone. Expensive (20gp a bottle, 3 uses). |
+|       |                             |                                                                                                                    |
+|-------|-----------------------------|--------------------------------------------------------------------------------------------------------------------|
+| **1** | **Ферментированные спирты** | Согревают в лучшие времена и служат взрывчаткой в худшие. 3 использования.                                         |
+| **2** | **Тропяной шейкер**         | Шумный инструмент, выявляющий ближайшие тропы, даже глубоко скрытые.                                               |
+| **3** | **Усыпляющий бальзам**      | Восковой брусок. При кипячении в воде пар действует как усыпляющее средство.                                       |
+| **4** | **Шип и шнур**              | Для преодоления сложной местности или создания временных ловушек и конструкций.                                    |
+| **5** | **Железная трещотка**       | Шумелка для отвлечения или отпугивания добычи. Убедительно звучит как змея.                                        |
+| **6** | **Отвердевающий клей**      | Делает любой плоский материал (ткань, кожу, песок) твердым как камень. Дорогой (20зм за бутылку, 3 использования). |

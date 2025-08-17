@@ -5,42 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Scrivener
+# Писец
 
-> You copy ancient texts and illuminate manuscripts, recording the voices of the clever, the great, and the powerful. You will prove that the pen truly is mightier than the sword.
+> Вы переписываете древние тексты и иллюминируете манускрипты, записывая голоса умных, великих и могущественных. Вы докажете, что перо действительно сильнее меча.
 
-## Names
+## Имена
 
-Lazlo, Stilo, Akshara, Pisa, Ji-Yun, Kalamos, Hugo, Shui, Kalam, Julius
+Лазло, Стило, Акшара, Пиза, Джи-Юн, Каламос, Хьюго, Шуй, Калам, Юлий
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Quill & Ink
-- Blank Book
-- Awl (d6)
-- Badge (_petty_)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Перо и чернила
+- Пустая книга
+- Шило (d6)
+- Значок (_мелочь_)
 
-## What work did you keep for yourself? Roll 1d6.
+## Какую работу вы оставили для себя? Бросьте 1d6:
 
 |       |                                                                                                                                                                                                           |
-| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **The Wild Tongue**. A bundle of leather-bound scrolls. A seminal work, cataloging the hidden languages of beasts and how to understand them.                                                            |
-| **2** | **The Silent Symphony**. Bound in fluorescent wrap. Very rare, it chronicles the subtle signs used by those employing invisibility magic.                                                                 |
-| **3** | **A Treatise on the Abyss**. A nondescript black book. An in-depth, largely theoretical text describing the **Roots**, as well as information about the location of a nearby **Gate**.                  |
-| **4** | **The Star Waltz**. A comet-shaped clasp bound in a fine leather cover. Detailed astronomical charts, celestial movements, and stellar festivals. Highly valued (100gp) for its usefulness to travelers. |
-| **5** | **The Cathedral and the Canopy**. Large-leaf binding over vellum. Nominally a children's storybook, the margins detail information about traveling, eating, and sleeping in the cloud forests.            |
-| **6** | **Garden of Glass**. Bound in the cover of another book. A heretical work, it describes the materials, procedures, and optimal locations required to open a **Gate**.                                     |
+|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Дикий Язык**. Связка свитков в кожаном переплете. Важный труд, каталогизирующий скрытые языки зверей и способы их понимания.                                                                            |
+| **2** | **Безмолвная Симфония**. Переплетена в флуоресцентную обложку. Очень редкая, описывает тонкие знаки, используемые теми, кто применяет магию невидимости.                                                  |
+| **3** | **Трактат об Абиссе**. Невзрачная черная книга. Подробный, в основном теоретический текст, описывающий **Корни**, а также информацию о местоположении ближайших **Врат**.                                 |
+| **4** | **Звездный Вальс**. Застежка в форме кометы в тонкой кожаной обложке. Подробные астрономические карты, небесные движения и звездные фестивали. Высоко ценится (100зм) за полезность для путешественников. |
+| **5** | **Собор и Навес**. Переплет из больших листьев поверх пергамента. Номинально детская книга, на полях содержится информация о путешествиях, еде и сне в облачных лесах.                                    |
+| **6** | **Сад Стекла**. Переплетена в обложку другой книги. Еретический труд, описывающий материалы, процедуры и оптимальные места для открытия **Врат**.                                                         |
 
-## How do you transcribe sensitive information? Roll 1d6.
+## Как вы записываете секретную информацию? Бросьте 1d6:
 
-|       |                   |                                                                                                                           |
-| ----- | ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **Fib Ink**       | Glows when used to write true statements but fades if used to write false ones.                                           |
-| **2** | **Cipher Stone**  | A pair of sharp black stones. Each one decrypts any message written by the other.                                         |
-| **3** | **Everquill**     | A quill that writes on any surface. You still need ink. _Petty_.                                                          |
-| **4** | **Whisper Vial**  | Whisper a message into the vial, and it will play it back to whoever opens it next.                                      |
-| **5** | **Sanguine Lens** | Extracts blood from a target without their knowledge. A stolen drop placed on the eye reveals memories from the past day. |
-| **6** | **Echo Leaf**     | A blank parchment. Whomever unfurls it sees their actions of the day slowly revealed in a tight scrawl. _Petty_.          |
+|       |                         |                                                                                                                           |
+|-------|-------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Лживые чернила**      | Светятся, когда пишут правдивые утверждения, но исчезают, если пишут ложные.                                              |
+| **2** | **Шифровальный камень** | Пара острых черных камней. Каждый расшифровывает любое сообщение, написанное другим.                                      |
+| **3** | **Вечное перо**         | Перо, которое пишет на любой поверхности. Чернила все еще нужны. _Мелочь_.                                                |
+| **4** | **Флакон шепота**       | Прошепчите сообщение во флакон, и оно воспроизведется для того, кто откроет его следующим.                                |
+| **5** | **Кровавые линзы**      | Извлекают кровь из цели без ее ведома. Капля, помещенная на глаз, раскрывает воспоминания за последний день.              |
+| **6** | **Лист эха**            | Пустой пергамент. Тот, кто его развернет, видит свои действия за день, медленно проявляющиеся в тесном почерке. _Мелочь_. |

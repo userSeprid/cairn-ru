@@ -5,42 +5,42 @@ parent: Backgrounds
 grand_parent: Second Edition
 ---
 
-# Fletchwind
+# Стрелок
 
-> You strike from afar, but that does not make you a coward. You are a musician, the song of your bowstring nought but a warning, singing the silent promise of a quick death. 
+> Вы бьете издалека, но это не делает вас трусом. Вы — музыкант, песня вашей тетивы — лишь предупреждение, тихо обещающее быструю смерть.
 
-## Names
+## Имена
 
-Flint, Feather, Crier, Thunder, Falcon, Pluck, Needle, Warsong, Hawk, Cai
+Кремень, Перо, Плакальщик, Гром, Фалкон, Щипок, Игла, Песнь войны, Ястреб, Кай
 
-## Starting Gear
+## Стартовое снаряжение
 
-- 3d6 Gold Pieces
-- Rations (3 uses)
-- Torch (3 uses) 
-- Bow (see table)
-- Serrated Knife (d6)
-- Boiled Leather (1 Armor)
-- Heartroot Salve (restores 1d4 STR, 1 use)
+- 3d6 золотых монет
+- Провизия (3 использования)
+- Факел (3 использования)
+- Лук (см. таблицу)
+- Зубчатый нож (d6)
+- Вареная кожа (1 броня)
+- Мазь из сердечного корня (восстанавливает 1d4 СИЛ, 1 использование)
 
-## How did you earn your bow? Roll 1d6:
+## Как вы заслужили свой лук? Бросьте 1d6:
 
-|       |                                                                                                                                                                                                             |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **War**. If you are first to attack, your bow gains the _blast_ property for the first round.                                                                                                               |
-| **2** | **Falconry**. You keep a falcon [3 hp, 5 STR, 16 DEX, 4 WIL, claws (d6+d6), bite (d8)]. It only eats live game.                                                                                             |
-| **3** | **Hunting**. When taking the Supply action, your ability to secure **Rations** increases by **one step** (e.g. 1d4 becomes 1d6).          |
-| **4** | **Tournaments**. Attacks with your bow are _enhanced_ if the target is immobile.                                                                                                                            |
-| **5** | **Training**. If you are the first to attack, melee attacks against you are _impaired_ until you take STR damage.                                                                                           |
-| **6** | **Scouting**. When taking the Travel action, your presence decreases the chance of getting lost by one step (e.g. 4-in-6 becomes 3-in-6). |
+|       |                                                                                                                                                 |
+|-------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Война**. Если вы атакуете первым, ваш лук получает свойство _взрыв_ на первый раунд.                                                          |
+| **2** | **Соколиная охота**. Вы держите сокола [3 ОЗ, 5 СИЛ, 16 ЛОВ, 4 ВОЛ, когти (d6+d6), укус (d8)]. Он ест только живую дичь.                        |
+| **3** | **Охота**. При выполнении действия Запас ваши шансы добыть **Провизию** увеличиваются на **один шаг** (например, 1d4 становится 1d6).           |
+| **4** | **Турниры**. Атаки вашим луком _усилены_, если цель неподвижна.                                                                                 |
+| **5** | **Тренировка**. Если вы атакуете первым, атаки ближнего боя против вас _ослаблены_, пока вы не получите урон по СИЛ.                            |
+| **6** | **Разведка**. При выполнении действия Путешествие ваше присутствие уменьшает шанс заблудиться на один шаг (например, 4 из 6 становится 3 из 6). |
 
-## What kind of wood is your bow made from? Roll 1d6:
+## Из какого дерева сделан ваш лук? Бросьте 1d6:
 
-|       |                                                                                                          |
-| ----- | -------------------------------------------------------------------------------------------------------- |
-| **1** | **Western Yew** (d6, _bulky_). Can be wielded as a blunt weapon (d6). Noisy.                             |
-| **2** | **Sessile Oak** (d8, _bulky_). Slams into targets. On **Critical Damage** something is torn off.         |
-| **3** | **Stone Pine** (d6, _bulky_). Produces one use of **Sticky Sap** per day. The sap is highly explosive.   |
-| **4** | **White Ash** (d6, _bulky_). Can be used in place of a shield in melee combat (+1 Armor).                |
-| **5** | **Striped Bamboo** (d6). Collapsible, it only requires one slot (but still requires both hands).         |
-| **6** | **Wych Elm** (d6, _bulky_). Protects the bearer from poisons and toxins, so long as they are holding it. |
+|       |                                                                                                                        |
+|-------|------------------------------------------------------------------------------------------------------------------------|
+| **1** | **Западный тис** (d6, _громоздкий_). Может использоваться как тупое оружие (d6). Шумный.                               |
+| **2** | **Дуб черешчатый** (d8, _громоздкий_). Сильно бьет по целям. При **Критическом уроне** что-то отрывается.              |
+| **3** | **Каменная сосна** (d6, _громоздкий_). Производит одно использование **Липкого сока** в день. Сок крайне взрывоопасен. |
+| **4** | **Белый ясень** (d6, _громоздкий_). Может использоваться вместо щита в ближнем бою (+1 броня).                         |
+| **5** | **Полосатый бамбук** (d6). Складной, занимает только один слот (но все еще требует обеих рук).                         |
+| **6** | **Вяз ведьмин** (d6, _громоздкий_). Защищает носителя от ядов и токсинов, пока он держит лук.                          |
